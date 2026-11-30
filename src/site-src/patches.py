@@ -200,7 +200,7 @@ def common(body, full=None):
             g0 = body.find('<div style="display: grid;', a); g1 = body.rfind('</article>', g0, b) + len('</article></div>')
             assert a < g0 < g1 < b and body[g1 - 6:g1] == '</div>', ('recent grid', full)
             is_prov = full.startswith('Province')
-            body = body[:g0] + portfolio.grid(cars, 'h3', portfolio.prov_meta if is_prov else portfolio.brand_meta) + body[g1:]
+            body = body[:g0] + portfolio.carousel(cars, 'h3', portfolio.prov_meta if is_prov else portfolio.brand_meta) + body[g1:]
             P = '<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #55534E; ">{}</p>'
             if is_prov:   # ดีไซน์มี <p> ใต้หัวข้ออยู่แล้ว → แทนข้อความ · หัวข้อยังเป็น "เชียงใหม่" จากต้นแบบ (provinces.transform ไม่แตะเซกชันนี้) → ใส่ชื่อจังหวัดจริง
                 import provinces
@@ -211,7 +211,8 @@ def common(body, full=None):
                 body = body[:a] + body[a:h2e].replace(h2, f'รถที่รับซื้อใน{short}ล่าสุด') + body[h2e:]
                 h2e = body.find('</h2>', a) + len('</h2>')
                 p0 = body.find('<p ', h2e); p1 = body.find('</p>', p0) + len('</p>')
-                assert h2e <= p0 < p1 < body.find('<div style="display: grid;', a), ('recent intro', full)
+                gs = [x for x in (body.find('<div style="display: grid;', a), body.find('<div class="kc"', a)) if x >= 0]
+                assert gs and h2e <= p0 < p1 < min(gs), ('recent intro', full)
                 body = body[:p0] + P.format(portfolio.intro(cars, 'ใน' + short)) + body[p1:]
             else:
                 h2e = body.find('</h2>', a) + len('</h2>')

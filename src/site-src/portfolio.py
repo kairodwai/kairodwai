@@ -28,12 +28,35 @@ def card(c, h='h3', meta=None):
                        meta=META.format(html.escape(m)) if m else '')
 
 
-def by_brand(slug, n=3):
+def by_brand(slug, n=8):
     return [c for c in CARS if c['bslug'] == slug][:n]
 
 
-def by_prov(slug, n=6):
+def by_prov(slug, n=12):
     return [c for c in CARS if c['pslug'] == slug][:n]
+
+
+CAR_ITEM = '<div class="kc-i" style="flex: 0 0 86%; min-width: 0; scroll-snap-align: start; display: flex;">{}</div>'
+CAR_JS = ('<script>(function(){document.querySelectorAll(".kc").forEach(function(w){var s=w.querySelector(".kc-s"),d=w.querySelectorAll(".kc-d");'
+          'if(!s||!d.length)return;function u(){var it=s.children,b=0,m=1e9;for(var i=0;i<it.length;i++){var x=Math.abs(it[i].offsetLeft-s.offsetLeft-s.scrollLeft);if(x<m){m=x;b=i}}'
+          'd.forEach(function(e,i){e.style.background=i===b?"#141414":"#CFCBC2";e.style.width=i===b?"20px":"8px"})}'
+          's.addEventListener("scroll",function(){window.requestAnimationFrame(u)},{passive:true});u()})})();</script>')
+
+
+def carousel(cars, h='h3', meta=None):
+    """รถที่รับซื้อล่าสุด (Moss 30 พ.ย. 69): ปัดซ้าย-ขวา ใหม่สุดซ้าย มีจุดบอกตำแหน่ง · คันเดียว = การ์ดเต็มกว้างแบบเดิม"""
+    if len(cars) < 2:
+        return grid(cars, h, meta)
+    items = []
+    for i, c in enumerate(cars):
+        a = card(c, h, meta(c) if callable(meta) else meta).replace('<article style="', '<article style="width: 100%; ', 1)
+        if i: a = a.replace('<img src=', '<img loading="lazy" decoding="async" src=', 1)
+        items.append(CAR_ITEM.format(a))
+    dots = ''.join('<span class="kc-d" style="display: block; height: 8px; width: 8px; border-radius: 4px; background: #CFCBC2; transition: width .2s;"></span>' for _ in cars)
+    return ('<div class="kc" style="display: flex; flex-direction: column; gap: 14px; min-width: 0;">'
+            '<div class="kc-s" style="display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px;">'
+            + ''.join(items) + '</div>'
+            f'<div aria-hidden="true" style="display: flex; justify-content: center; gap: 6px;">{dots}</div></div>' + CAR_JS)
 
 
 def grid(cars, h='h3', meta=None):
