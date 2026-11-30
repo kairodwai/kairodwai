@@ -50,6 +50,20 @@ label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px
 .prog{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
 .note{font-size:13px;color:var(--mut);text-align:center;margin:0}
 </style>
+<div id="gate" style="position:fixed;inset:0;z-index:50;background:#141312;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px max(24px,env(safe-area-inset-right,0px)) 24px max(24px,env(safe-area-inset-left,0px));font-family:Kanit,system-ui,sans-serif;color:#F5F4F0;text-align:center">
+<h1 style="margin:0;font-size:24px;font-weight:600">รูปส่งมอบ</h1>
+<p style="margin:0;color:#B9B6AE;font-size:16px">ใส่รหัสทีมเพื่อเข้าใช้</p>
+<form id="gf" style="width:100%;max-width:320px;display:flex;flex-direction:column;gap:12px">
+<input id="gp" type="password" autocomplete="current-password" placeholder="รหัสทีม" style="height:52px;border-radius:12px;border:1px solid #2E2B28;background:#1E1C1A;color:#F5F4F0;font:400 17px Kanit,system-ui,sans-serif;padding:0 16px">
+<button style="height:52px">เข้าใช้</button>
+<p id="ge" style="margin:0;color:#F2B233;font-size:15px;min-height:22px"></p></form></div>
+<script>(function(){var H="b749698f5421420ddbf30d5d018e91db619285004bdd06b52c798f7479da3d66",g=document.getElementById('gate');
+function ok(){g.remove();try{localStorage.setItem('pu_ok',H)}catch(e){}}
+try{if(localStorage.getItem('pu_ok')===H){ok();return}}catch(e){}
+document.getElementById('gf').addEventListener('submit',async function(e){e.preventDefault();
+var v=document.getElementById('gp').value,b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
+var x=[...new Uint8Array(b)].map(function(n){return n.toString(16).padStart(2,'0')}).join('');
+if(x===H)ok();else document.getElementById('ge').textContent='รหัสไม่ถูก ลองใหม่'});})();</script>
 <div class="wrap">
  <div class="col"><p class="cap">หน้า 1 · รวมทุกจังหวัด สกรอลลง</p>
   <div class="phone"><div class="hdr"><h1>รูปส่งมอบ</h1><p>ขึ้นเว็บแล้ว 30 รูป · 12 จังหวัด · รอเบลอ 2</p><div class="search">🔍 ค้นหาจังหวัดอื่น</div></div>
