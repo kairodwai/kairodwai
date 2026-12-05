@@ -1,3 +1,4 @@
+import os
 # หน้าจังหวัด (SEO ขั้น 2, Moss 6 พ.ย. 69): หัวเมืองที่ทีมขับไปหรือบินไปได้สะดวก · ไม่ทำเกาะ/พื้นที่ทุรกันดาร (ภูเก็ตตัดออก)
 # ทุกหน้าสร้างจาก design/project/Province.dc.html (ต้นแบบเชียงใหม่) แล้วแทนข้อความเฉพาะจังหวัด
 # กฎ: เนื้อหาต้องไม่ซ้ำกันจริง (ย่าน/อำเภอ, ประโยคเปิด, คำถาม) · ห้ามอ้างว่าไป "ทุกอำเภอ" · คนพูด "โคราช" มากกว่า "นครราชสีมา" ใช้ทั้งสองคำ
@@ -216,6 +217,16 @@ OFFICES = {
 }
 
 
+def cover_block(slug):
+    """SEO รูปภาพ 5 ธ.ค. 69 (Moss "100% กูเอาหมด" — อยากติดกล่อง Images): รูปปกที่มีคำค้นบนรูป ให้เห็นบนหน้าจริง ไม่ใช่แค่ og:image"""
+    d = BY[slug]
+    if not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'img', 'og', slug + '.jpg')):
+        return ''
+    return ('<section><div style="max-width: 1120px; margin: 0 auto; padding: 24px 20px 0;">'
+            f'<img src="/img/og/{slug}.jpg" alt="รับซื้อรถมือสอง {d["prov"]} ขายรถไว ทีมไปดูรถถึงบ้าน" width="1200" height="630" loading="lazy" decoding="async" '
+            'style="display: block; width: 100%; max-width: 760px; height: auto; border-radius: 16px;"></div></section>')
+
+
 def local_block(slug):
     d = BY[slug]
     H2 = '<h2 style="margin: 0; font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: clamp(26px, 3.5vw, 32px); line-height: 1.3;">{}</h2>'
@@ -287,7 +298,7 @@ def _areas(body, d, slug, _r=None):
     else:
         body = body[:a] + body[a:body.index('>', a) + 1] + ''.join(li + pre + x + '</li>' for x in d['areas']) + body[b:]
     e = body.index('</section>', a) + len('</section>')
-    body = body[:e] + local_block(slug) + near_block(slug) + metro_block(slug) + body[e:]
+    body = body[:e] + cover_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + body[e:]
     return body
 
 
