@@ -427,8 +427,32 @@ def extras():
         '<p><a href="/" style="color:#141414">กลับหน้าแรก ขายรถไว</a></p></div></body></html>')
 
 
+def image_sitemap():
+    """SEO 5 ธ.ค. 69 (Moss อยากติดกล่อง Images ใน Google): sitemap ใส่รูปของแต่ละหน้า (image:image) — รูปปก og ที่มีคำค้นบนรูป + รูปส่งมอบจริงที่โชว์บนหน้า
+    อ่านจาก HTML รอบ --prerender = รูปที่คนเห็นจริงบนหน้าเท่านั้น"""
+    import re
+    rows = []
+    for k, v in PAGES.items():
+        if k in HIDDEN: continue
+        f = os.path.join(OUT, v[0].strip('/'), 'index.html') if v[0] != '/' else os.path.join(OUT, 'index.html')
+        imgs = []
+        try: html = open(f, encoding='utf-8').read()
+        except OSError: html = ''
+        m = re.search(r'property="og:image" content="([^"]+)"', html)
+        if m: imgs.append(m.group(1))
+        for src in re.findall(r'<img[^>]+src="(/img/[^"]+)"', html):
+            if '/logo' in src or '/ico/' in src: continue
+            u = DOMAIN + src
+            if u not in imgs: imgs.append(u)
+        d = lastmod(k)
+        rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:20]) + '</url>\n')
+    open(os.path.join(OUT, 'sitemap.xml'), 'w').write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + ''.join(rows) + '</urlset>\n')
+
+
 if __name__ == '__main__':
     build_line(); extras()
 
     sys.path.insert(0, HERE)
     main()
+    if '--prerender' in sys.argv: image_sitemap()
