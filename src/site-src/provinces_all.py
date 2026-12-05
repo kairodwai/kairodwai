@@ -22,7 +22,7 @@ NEW = [
 SHORT = {'พระนครศรีอยุธยา': 'อยุธยา'}
 REGION_OF_HUB = {'bangkok':'c','nonthaburi':'c','samut-prakan':'c','samut-sakhon':'c','chonburi':'c','rayong':'c','saraburi':'c',
                  'korat':'ne','khon-kaen':'ne','ubon':'ne','chiang-mai':'n','chiang-rai':'n','phitsanulok':'n','hat-yai':'s',
-                 'ayutthaya':'c','udon-thani':'ne','buriram':'ne','prachuap':'c'}
+                 'ayutthaya':'c','udon-thani':'ne','buriram':'ne','prachuap':'c','lopburi':'c','chanthaburi':'c'}
 # สำนักงานขนส่งในจังหวัด (ชื่อ) รวบรวมจาก 9carthai.com/dlt-dealers-all 6 พ.ย. 69 · ตัดสาขาบนเกาะ (เกาะสมุย) ออก
 OFF = {
  'กระบี่':['อ่าวลึก'],'กาญจนบุรี':['ผาภูมิ','ท่ามะกา'],'กาฬสินธุ์':['กุฉินารายณ์'],'กำแพงเพชร':['ขาณุวรลักษบุรี'],'จันทบุรี':['สอยดาว'],
