@@ -31,6 +31,7 @@
   function store(k, v) { try { if (v == null) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
 
   // จำที่มาจากคลิกแอดล่าสุด (last paid click — แบบที่ Google/Meta นับ) ไว้ 30 วัน; เปิดตรงๆ ไม่มีพารามิเตอร์ = ไม่ทับ
+  try { var old = JSON.parse(store('kr_src') || 'null'); if (old && (!old.at || Date.now() - old.at > 30 * 864e5)) localStorage.removeItem('kr_src'); } catch (e) {}   // เกิน 30 วัน = ทิ้ง (เดิมจำตลอดไป ลีดที่กลับมาเองโดนนับเป็นแอด)
   var q = new URLSearchParams(location.search), src = {};
   KEYS.forEach(function (k) { if (q.get(k)) src[k] = q.get(k).slice(0, 200); });
   if (Object.keys(src).length) {
