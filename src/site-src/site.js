@@ -31,13 +31,14 @@
   function store(k, v) { try { if (v == null) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
 
   // จำที่มาจากคลิกแอดล่าสุด (last paid click — แบบที่ Google/Meta นับ) ไว้ 30 วัน; เปิดตรงๆ ไม่มีพารามิเตอร์ = ไม่ทับ
-  try { var old = JSON.parse(store('kr_src') || 'null'); if (old && (!old.at || Date.now() - old.at > 30 * 864e5)) localStorage.removeItem('kr_src'); } catch (e) {}   // เกิน 30 วัน = ทิ้ง (เดิมจำตลอดไป ลีดที่กลับมาเองโดนนับเป็นแอด)
+  try { var old = JSON.parse(store('kr_src') || 'null'); if (old && (!old.at || Date.now() - old.at > 7 * 864e5)) localStorage.removeItem('kr_src'); } catch (e) {}   // เกิน 7 วัน = ทิ้ง (แบบ Meta นับคลิก 7 วัน; Moss 6 ธ.ค.)
   var q = new URLSearchParams(location.search), src = {};
   KEYS.forEach(function (k) { if (q.get(k)) src[k] = q.get(k).slice(0, 200); });
   if (Object.keys(src).length) {
     src.landing = location.pathname; src.ref = document.referrer.slice(0, 200); src.at = Date.now(); if (VIA_LIFF) src.via = 'liff';
     store('kr_src', JSON.stringify(src));
-  } else if (!store('kr_src') && document.referrer && document.referrer.indexOf(location.host) < 0) {
+  } else if (document.referrer && document.referrer.indexOf(location.host) < 0 && (!store('kr_src') || /\/\/(www\.)?(google|bing|yahoo|duckduckgo)\.|chatgpt\.com|perplexity\.ai|gemini\.google/.test(document.referrer))) {
+    // ค้นเจอเองรอบใหม่ (Google/AI) ทับคลิกแอดเก่า — แบบ GA นับ "คลิกล่าสุดที่ไม่ใช่เข้าตรง" (last non-direct click)
     store('kr_src', JSON.stringify({ ref: document.referrer.slice(0, 200), landing: location.pathname, at: Date.now() }));
   }
 
