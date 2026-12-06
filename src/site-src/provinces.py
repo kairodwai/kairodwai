@@ -171,7 +171,7 @@ P = [
 ]
 import provinces_all
 # Moss 7 พ.ย. 69 ลบหน้าที่เสี่ยงออก: 3 จังหวัดปริมณฑลนี้ไม่มีตัวเลขรถ (ข้อมูลขนส่งต่ำผิดปกติ) → เนื้อหาซ้ำแม่แบบเกิน 55% · ยังยิงแอดได้ตามปกติ
-HOLD_HUBS = {'nonthaburi', 'samut-prakan', 'samut-sakhon'}
+HOLD_HUBS = {'nonthaburi', 'samut-prakan', 'samut-sakhon', 'hat-yai'}   # hat-yai: Moss 6 ธ.ค. 69 'ภาคใต้ไปไม่ไหว' → ซ่อน (ไม่ลบข้อมูล เอากลับได้โดยเอาออกจากชุดนี้)
 P = [d for d in P if d['slug'] not in HOLD_HUBS]
 for _d in P:
     _d['near'] = [x for x in _d['near'] if x not in HOLD_HUBS]
