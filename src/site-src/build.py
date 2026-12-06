@@ -292,7 +292,7 @@ def json_ld(name, pre_html):
     url = DOMAIN + path
     org = {'@type': 'Organization', '@id': DOMAIN + '/#org', 'name': 'ขายรถไว', 'alternateName': 'Kairodwai', 'url': DOMAIN + '/',
            'logo': DOMAIN + '/icon-512.png', 'areaServed': {'@type': 'Country', 'name': 'Thailand'},
-           'telephone': '+66914922662', 'sameAs': ['https://www.facebook.com/buycar24hr', 'https://line.me/R/ti/p/@kairodwai', 'https://www.instagram.com/kairodwai/', 'https://www.youtube.com/@kairodwai']}   # โปรไฟล์ทางการของแบรนด์ (Google/AI เชื่อมว่าเป็นธุรกิจเดียวกัน)
+           'telephone': '+66914922662', 'sameAs': ['https://www.facebook.com/Kairodwai', 'https://line.me/R/ti/p/@kairodwai', 'https://www.instagram.com/kairodwai/', 'https://www.youtube.com/@kairodwai', 'https://www.tiktok.com/@kairodwai']}   # โปรไฟล์ทางการของแบรนด์ (Google/AI เชื่อมว่าเป็นธุรกิจเดียวกัน)
     g = [org, {'@type': 'WebSite', '@id': DOMAIN + '/#site', 'url': DOMAIN + '/', 'name': 'ขายรถไว', 'inLanguage': 'th', 'publisher': {'@id': DOMAIN + '/#org'}},
          {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'th', 'isPartOf': {'@id': DOMAIN + '/#site'}}]
     base = name.split('@')[0]
