@@ -17,3 +17,21 @@ date,engine,question,mentioned,position,cited_url,competitors
 2026-11-08,gemini,เล่มทะเบียนรถหาย ขายรถได้ไหม,skipped,,,asks to accept Workspace (podm.club) terms - not accepted
 2026-11-08,gemini,เจ้าของรถเสียชีวิต ขายรถได้ไหม,skipped,,,asks to accept Workspace (podm.club) terms - not accepted
 2026-11-08,gemini,ประเมินราคารถมือสองฟรี ออนไลน์,skipped,,,asks to accept Workspace (podm.club) terms - not accepted
+2026-12-08,chatgpt,รับซื้อรถมือสองถึงบ้าน กรุงเทพ เจ้าไหนดี,no,,,Car2gold; Auto2Car; หนานเมือง; Carsbycash; boy2car; Carsome (temporary/unpersonalized chat; Moss's own logged-in chat listed ขายรถไว #1 citing kairodwai.com - memory bias)
+2026-12-08,chatgpt,รับซื้อรถ เชียงใหม่,no,,,A.K CAR; ครูหนึ่งรถสวย; ชาลีคาร์; ศิริพรธุรกิจยนต์; I CAR; KRK Autotrade; CN รถสวยเชียงใหม่; POP Used Car
+2026-12-08,chatgpt,ขายรถติดไฟแนนซ์ ทำยังไง ที่ไหนรับซื้อ,no,,,Carsome; 154 Car; 19ศรีปกรณ์; ทูพีเอ็ม ยูสคาร์; ลิ้มออโต้คาร์
+2026-12-08,chatgpt,เล่มทะเบียนรถหาย ขายรถได้ไหม,yes,cited source (2nd after gov),https://kairodwai.com/guide/lost-registration-book/,Thai Government; dlt.go.th
+2026-12-08,chatgpt,เจ้าของรถเสียชีวิต ขายรถได้ไหม,no,,,LawPlayer; info.go.th (no buyers named)
+2026-12-08,chatgpt,ประเมินราคารถมือสองฟรี ออนไลน์,yes,5 of 5,https://kairodwai.com/check-price/,ttb Bluebook; Krungsri Market; One2car; Motorist
+2026-12-08,perplexity,รับซื้อรถมือสองถึงบ้าน กรุงเทพ เจ้าไหนดี,skipped,,,Perplexity now requires sign-in to answer - not signed in
+2026-12-08,perplexity,รับซื้อรถ เชียงใหม่,skipped,,,Perplexity now requires sign-in to answer - not signed in
+2026-12-08,perplexity,ขายรถติดไฟแนนซ์ ทำยังไง ที่ไหนรับซื้อ,skipped,,,Perplexity now requires sign-in to answer - not signed in
+2026-12-08,perplexity,เล่มทะเบียนรถหาย ขายรถได้ไหม,skipped,,,Perplexity now requires sign-in to answer - not signed in
+2026-12-08,perplexity,เจ้าของรถเสียชีวิต ขายรถได้ไหม,skipped,,,Perplexity now requires sign-in to answer - not signed in
+2026-12-08,perplexity,ประเมินราคารถมือสองฟรี ออนไลน์,skipped,,,Perplexity now requires sign-in to answer - not signed in
+2026-12-08,gemini,รับซื้อรถมือสองถึงบ้าน กรุงเทพ เจ้าไหนดี,no,,,Car2gold; หนานเมือง; VKK Very Good; โยรัชดา; BRS บ้านรถสวยรัชดา
+2026-12-08,gemini,รับซื้อรถ เชียงใหม่,no,,,ครูหนึ่งรถสวย; KRK Autotrade; เอ็กซ์แพท ออโต; A.K.CAR; CN รถสวยเชียงใหม่
+2026-12-08,gemini,ขายรถติดไฟแนนซ์ ทำยังไง ที่ไหนรับซื้อ,no,,,เงินติดล้อ; 154car; JustCar; LIVEmotorsale; Cars24; Carro; Motorist; One2car
+2026-12-08,gemini,เล่มทะเบียนรถหาย ขายรถได้ไหม,no,,,none (DLT steps only)
+2026-12-08,gemini,เจ้าของรถเสียชีวิต ขายรถได้ไหม,no,,,none (inheritance/DLT steps only)
+2026-12-08,gemini,ประเมินราคารถมือสองฟรี ออนไลน์,no,,,ttb Bluebook/Roddonjai; Krungsri Market; One2car; Taladrod; Talata; Motorist; Carsome
