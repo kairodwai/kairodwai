@@ -6,7 +6,7 @@
 หน้า: /check-price/ 232 imp pos 41.5 · /guide/transfer-fee/ 807/43.1 · /guide/car-color-change/ 221/49.6 · /finance/ 96/41.9 · /lopburi/ 21/8.4 (2 คลิก).
 ลีดจาก SEO: 7 ธ.ค. KR-1209 Mazda2 (หน้า /chonburi/) = รถคันแรกที่ซื้อได้จาก SEO · 7 ธ.ค. KR-1211 (หน้า /korat/).
 
-## ทำแล้ว
+## ทำแล้ว (10 บรรทัดล่าสุด · ที่เก่ากว่าอยู่ src/docs/claude/seo-done-archive.md)
 - 9 ธ.ค.: ตัดจำนวนวันนัดออกทั้งเว็บ → "นัดวันเวลาที่คุณสะดวก" (f5a6086) — ติ๊ดสั่ง ห้ามระบุว่านัดล่วงหน้ากี่วัน
 - 7 ธ.ค. (7d23e4e): หน้าแรกเพิ่ม FAQ 2 ข้อ (ใกล้ฉัน / ขายให้ได้ราคาสูง) ขอ index แล้ว
 - 6 ธ.ค.: ซ่อนหน้าหาดใหญ่ · เพจ FB = facebook.com/Kairodwai · sameAs เพิ่ม TikTok @kairodwai
