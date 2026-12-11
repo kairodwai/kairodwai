@@ -22,3 +22,4 @@
 - 2026-12-11 16:40 GBP verification watch (check สุดท้าย): Gmail (เมล tpvcar) ค้นเคส 5-2526000042390 + เมลจาก Google เรื่อง business/verification 5 วันล่าสุด = ไม่เจอ · ไม่มีเมลที่ต้องให้ Moss ทำ · จบ chain
 - 2026-12-11 18:03 Apple Business: Moss กดส่งตรวจพิจารณาแล้ว (วิธี 1 = บิลสาธารณูปโภค PDF, วิธี 2 = โดเมน kairodwai.com ยืนยันแล้ว) · Apple แจ้งผลทางเมล kairodwai@gmail.com ใช้เวลาถึง 5 วันทำการ · ผ่านแล้วค่อยไปหน้าอ้างสิทธิ์ตำแหน่งที่ตั้ง (Maps) ที่ 468
 - 2026-12-11 18:34 Apple Business: Apple ปฏิเสธ (ไม่สามารถลงทะเบียน + บล็อกบัญชี kairodwai@gmail.com) · ติ๊ดสั่งข้าม ไม่ทำต่อ · งานเฝ้า Apple 12 ธ.ค. 10:41 (trig_01KtQ7ZVEcNPBKUDUDHceaCq) ถ้ารันให้จบเงียบๆ ไม่ต้องเช็กต่อ ไม่ตั้งรอบใหม่ · GBP เก่าสถานะ 'Verification not successful — submit another recording' (ไม่ได้ถูกระงับ) รอติ๊ดกด Review issues เอาเหตุผล
+- 2026-12-11 18:33 Google Business Profile: ติ๊ดสั่งข้าม ('จบแล้ว ไม่ได้ อย่าฝืน') — ไม่ไล่ ไม่ถามซ้ำ ไม่รายงานเป็นงานค้าง
