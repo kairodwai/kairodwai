@@ -328,7 +328,7 @@ def json_ld(name, pre_html):
 
 
 def og_img(name):   # รูปแชร์แยกต่อหน้า (src/tools/og.js) ถ้ามี ไม่งั้นใช้รูปกลาง
-    slug = PAGES[name][0].strip('/')
+    slug = PAGES[name][0].strip('/').replace('/', '-')   # ต้องตรงกับ src/tools/og.js
     return f'og/{slug}.jpg' if slug and os.path.exists(os.path.join(ROOT, 'img', 'og', slug + '.jpg')) else 'og.jpg'
 
 
