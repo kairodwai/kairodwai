@@ -14,3 +14,4 @@
 
 2026-12-12 22:50 เช็ครายหน้า 8-9 ธ.ค. (spam update) + AI Mode: ไม่มีทั้งเว็บตก หน้าที่ตกจริง car-tax/lost-registration-book/finance (impr น้อย ไม่แก้); AI Mode อ้าง kairodwai.com 2/7 คำถาม (ชลบุรี, โคราช); Meta Advantage+ ภาพนิ่ง→คลิป: ยังไม่เปิดใช้ ต้องรอ Moss
 - 2026-12-16 09:00 summary
+- 2026-12-16 10:14 Pantip retry: คอมยังออฟไลน์ · ลองใหม่ 11:17
