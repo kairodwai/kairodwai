@@ -1,0 +1,27 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="canonical" href="https://kairodwai.com/guide/transfer-fee/"><title>คำนวณค่าโอนรถยนต์ | ขายรถไว</title><style>body{margin:0;padding:12px;background:transparent;font-family:system-ui,-apple-system,"Noto Sans Thai",sans-serif;color:#141414}input{font:inherit}</style></head><body><div style="margin-top: 8px; background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 16px;"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500;">ราคาประเมินรถ (บาท)<input id="kr-tf-value" type="text" inputmode="numeric" autocomplete="off" placeholder="เช่น 400000" style="height: 52px; padding: 0 16px; box-sizing: border-box; border: 1px solid #D6D3CC; border-radius: 12px; font-size: 18px; font-family: inherit; color: #141414; background: #F5F4F0; width: 100%;"><span style="font-size: 13px; font-weight: 400; color: #55534E;">ถ้ายังไม่รู้ราคาประเมิน ใส่ราคาที่ตกลงซื้อขายไว้ก่อน ยอดจริงอาจต่างเล็กน้อย</span></label><label style="display: flex; gap: 10px; align-items: center; font-size: 15px;"><input id="kr-tf-plate" type="checkbox" style="width: 22px; height: 22px; accent-color: #141414;"> เปลี่ยนป้ายทะเบียนใหม่ด้วย</label><div><div style="display: flex; justify-content: space-between; gap: 12px; font-size: 16px; color: #3D3B37; padding: 8px 0; border-bottom: 1px solid #ECEAE4;"><span>ค่าคำขอ</span><span id="kr-tf-req" style="font-weight: 600; color: #141414; text-align: right;">5 บาท</span></div><div style="display: flex; justify-content: space-between; gap: 12px; font-size: 16px; color: #3D3B37; padding: 8px 0; border-bottom: 1px solid #ECEAE4;"><span>ค่าธรรมเนียมโอน</span><span id="kr-tf-fee" style="font-weight: 600; color: #141414; text-align: right;">100 บาท</span></div><div style="display: flex; justify-content: space-between; gap: 12px; font-size: 16px; color: #3D3B37; padding: 8px 0; border-bottom: 1px solid #ECEAE4;"><span>ค่าอากรแสตมป์ (0.5%)</span><span id="kr-tf-stamp" style="font-weight: 600; color: #141414; text-align: right;">-</span></div><div style="display: flex; justify-content: space-between; gap: 12px; font-size: 16px; color: #3D3B37; padding: 8px 0; border-bottom: 1px solid #ECEAE4;"><span>ค่าเปลี่ยนป้าย</span><span id="kr-tf-plate-out" style="font-weight: 600; color: #141414; text-align: right;">0 บาท</span></div></div><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-top: 4px;"><span style="font-family: 'Kanit', sans-serif; font-weight: 600; font-size: 20px;">รวมจ่ายที่ขนส่ง</span><span id="kr-tf-total" style="font-family: 'Kanit', sans-serif; font-weight: 600; font-size: 26px; color: #0B7A36;">-</span></div></div><p style="margin:10px 4px 0;font-size:13px;color:#6B6862">คำนวณค่าโอนรถยนต์ โดย <a href="https://kairodwai.com/guide/transfer-fee/" target="_blank" rel="noopener" style="color:#141414">ขายรถไว (kairodwai.com)</a></p><script>/* เครื่องคิดเลขในหน้าคู่มือ (/guide/transfer-fee/, /guide/car-tax/) — ฟังจาก document เพราะ dc.js วาดหน้าใหม่ทั้งหน้า */
+(function () {
+  function num(id) { var e = document.getElementById(id); return e ? Number(String(e.value).replace(/[^\d.]/g, '')) || 0 : 0; }
+  function out(id, v) { var e = document.getElementById(id); if (e) e.textContent = v; }
+  function baht(n) { return Math.round(n).toLocaleString('th-TH') + ' บาท'; }
+  function calc() {
+    if (document.getElementById('kr-tf-value')) {
+      var v = num('kr-tf-value'), plate = document.getElementById('kr-tf-plate');
+      var stamp = Math.ceil(v / 200), extra = plate && plate.checked ? 200 : 0;
+      out('kr-tf-stamp', baht(stamp)); out('kr-tf-plate-out', baht(extra));
+      out('kr-tf-total', v ? baht(5 + 100 + stamp + extra) : '-');
+    }
+    if (document.getElementById('kr-tax-cc')) {
+      var cc = num('kr-tax-cc'), reg = num('kr-tax-year');
+      var base = Math.min(cc, 600) * 0.5 + Math.max(0, Math.min(cc, 1800) - 600) * 1.5 + Math.max(0, cc - 1800) * 4;
+      var now = new Date().getFullYear() + 543;
+      if (reg && reg < 2400) reg += 543;   // กรอกปี ค.ศ. มาก็รับ
+      var n = reg ? now - reg + 1 : 1, cut = n >= 10 ? 50 : n >= 6 ? (n - 5) * 10 : 0;
+      out('kr-tax-base', cc ? baht(base) : '-');
+      out('kr-tax-cut', cut ? 'ลด ' + cut + '% (ปีที่ ' + n + ')' : 'ยังไม่ได้ลด (ปีที่ ' + n + ')');
+      out('kr-tax-total', cc ? baht(base * (100 - cut) / 100) : '-');
+    }
+  }
+  document.addEventListener('input', calc);
+  document.addEventListener('change', calc);
+})();
+</script></body></html>

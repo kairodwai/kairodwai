@@ -444,6 +444,18 @@ def extras():
         _llms.append(f"- [{re.sub('<[^>]+>', '', _g['crumb'])}]({DOMAIN}/guide/{_g['slug']}/)")
     # IndexNow key (Bing/Yandex/Naver รู้ว่าหน้าเปลี่ยน · Bing ป้อน ChatGPT search) 18 ธ.ค. 2026
     open(os.path.join(OUT, '14b0a4129aa94f2a8e95524602f54086.txt'), 'w').write('14b0a4129aa94f2a8e95524602f54086')
+    # หน้าเครื่องคิดเลขแบบฝังเว็บอื่น (iframe) ลิงก์กลับหน้าเต็ม · noindex · 18 ธ.ค. 2026
+    _calcjs = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site.js')).read()
+    _calcjs = _calcjs[_calcjs.index('/* เครื่องคิดเลขในหน้าคู่มือ'):]
+    for _e, _box, _title, _guide in [('transfer-fee', guides.TF_BOX, 'คำนวณค่าโอนรถยนต์', 'transfer-fee'), ('car-tax', guides.TAX_BOX, 'คำนวณภาษีรถยนต์ประจำปี', 'car-tax')]:
+        os.makedirs(os.path.join(OUT, 'embed', _e), exist_ok=True)
+        open(os.path.join(OUT, 'embed', _e, 'index.html'), 'w').write(
+            '<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<meta name="robots" content="noindex"><link rel="canonical" href="{DOMAIN}/guide/{_guide}/"><title>{_title} | ขายรถไว</title>'
+            '<style>body{margin:0;padding:12px;background:transparent;font-family:system-ui,-apple-system,"Noto Sans Thai",sans-serif;color:#141414}input{font:inherit}</style></head><body>'
+            + _box
+            + f'<p style="margin:10px 4px 0;font-size:13px;color:#6B6862">{_title} โดย <a href="{DOMAIN}/guide/{_guide}/" target="_blank" rel="noopener" style="color:#141414">ขายรถไว (kairodwai.com)</a></p>'
+            + '<script>' + _calcjs + '</script></body></html>')
     open(os.path.join(OUT, 'llms.txt'), 'w').write('\n'.join(_llms) + '\n')
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(
         '<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
