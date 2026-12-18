@@ -1,0 +1,53 @@
+# ขายรถไว (kairodwai.com)
+
+> ขายรถไว รับซื้อรถยนต์มือสองถึงบ้านเจ้าของรถ ในกรุงเทพฯ ปริมณฑล และหัวเมืองหลัก รับซื้อเองไม่ผ่านนายหน้า ประเมินจากรูป 5 มุมและสภาพจริง ตรวจเสร็จรับเงินทันที รถติดไฟแนนซ์ก็ขายได้ ทีมพาไปปิดยอด
+
+- เวลาทำการ: ทุกวัน 8:00–20:00
+- เกณฑ์รับซื้อ: รถปี 2016 ขึ้นไป ทั้งเก๋ง SUV และรถตู้ เลขไมล์ไม่เกิน 150,000 กม.
+- ไม่รับ: รถกระบะ รถบรรทุก รถแท็กซี่ รถป้ายฟ้าหรือป้ายเขียว รถจมน้ำ รถชนหนัก รถหลุดจำนำ
+- ติดต่อ: LINE @kairodwai หรือกรอกข้อมูลที่ https://kairodwai.com/check-price/
+
+## หน้าหลัก
+- [ประเมินราคารถมือสองฟรี](https://kairodwai.com/check-price/)
+- [ขายรถติดไฟแนนซ์](https://kairodwai.com/finance/)
+- [เอกสารขายรถ โอนรถ](https://kairodwai.com/documents/)
+- [รถที่รับซื้อแล้ว (รูปส่งมอบจริง)](https://kairodwai.com/portfolio/)
+- [เกี่ยวกับเรา วิธีประเมิน เกณฑ์รับซื้อ](https://kairodwai.com/about/)
+
+## รับซื้อรถมือสองรายจังหวัด
+- [กรุงเทพฯ](https://kairodwai.com/bangkok/)
+- [ชลบุรี พัทยา](https://kairodwai.com/chonburi/)
+- [ระยอง](https://kairodwai.com/rayong/)
+- [สระบุรี](https://kairodwai.com/saraburi/)
+- [โคราช นครราชสีมา](https://kairodwai.com/korat/)
+- [ขอนแก่น](https://kairodwai.com/khon-kaen/)
+- [อุบลราชธานี](https://kairodwai.com/ubon/)
+- [เชียงใหม่](https://kairodwai.com/chiang-mai/)
+- [เชียงราย](https://kairodwai.com/chiang-rai/)
+- [พิษณุโลก](https://kairodwai.com/phitsanulok/)
+- [อยุธยา](https://kairodwai.com/ayutthaya/)
+- [ลพบุรี](https://kairodwai.com/lopburi/)
+- [จันทบุรี](https://kairodwai.com/chanthaburi/)
+- [อุดรธานี](https://kairodwai.com/udon-thani/)
+- [บุรีรัมย์](https://kairodwai.com/buriram/)
+- [ประจวบคีรีขันธ์ หัวหิน](https://kairodwai.com/prachuap/)
+
+## บทความและเครื่องคิดเลข
+- [เล่มทะเบียนหาย ขายรถได้ไหม](https://kairodwai.com/guide/lost-registration-book/)
+- [เจ้าของรถเสียชีวิต ขายรถได้ไหม](https://kairodwai.com/guide/deceased-owner-car/)
+- [คำนวณค่าโอนรถยนต์](https://kairodwai.com/guide/transfer-fee/)
+- [คำนวณภาษีรถยนต์ประจำปี](https://kairodwai.com/guide/car-tax/)
+- [ขายรถแล้ว ประกันรถทำยังไง](https://kairodwai.com/guide/sell-car-insurance/)
+- [เปลี่ยนสีรถ ต้องแจ้งขนส่งก่อนขายไหม](https://kairodwai.com/guide/car-color-change/)
+- [ขายรถที่มีใบสั่งค้าง](https://kairodwai.com/guide/sell-car-traffic-fines/)
+- [ขายรถติดแก๊ส LPG / NGV](https://kairodwai.com/guide/sell-gas-car/)
+- [อยากขายรถ ขายที่ไหนดี](https://kairodwai.com/guide/where-to-sell-car/)
+- [ขายรถป้ายทะเบียนต่างจังหวัด](https://kairodwai.com/guide/sell-car-other-province/)
+- [รถยังเป็นชื่อเจ้าของเดิม ขายต่อได้ไหม](https://kairodwai.com/guide/sell-car-not-in-my-name/)
+- [ขายรถชื่อบริษัท ใช้เอกสารอะไร](https://kairodwai.com/guide/sell-company-car/)
+- [ป้ายทะเบียนหาย ขายรถได้ไหม](https://kairodwai.com/guide/lost-license-plate/)
+- [รถเปลี่ยนเครื่อง แต่งรถ ขายได้ไหม](https://kairodwai.com/guide/sell-modified-car/)
+- [ขายรถแต่อยากเก็บเลขทะเบียน](https://kairodwai.com/guide/sell-car-keep-plate-number/)
+- [ขายรถ ต้องเสียภาษีเงินได้ไหม](https://kairodwai.com/guide/sell-car-income-tax/)
+- [ผ่อนรถหมดแล้ว ทำอะไรต่อ](https://kairodwai.com/guide/car-loan-paid-off-transfer/)
+- [รายงานคำขอขายรถมือสอง 2569](https://kairodwai.com/guide/used-car-sell-requests-report-2026/)

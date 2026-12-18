@@ -421,6 +421,30 @@ def extras():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         ''.join(f'  <url><loc>{u}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + '</url>\n' for u, d in urls) + '</urlset>\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nDisallow: /line/\nDisallow: /photo-update/\nSitemap: {DOMAIN}/sitemap.xml\n')
+    # llms.txt (ข้อมูลสรุปให้ AI อ่าน · 18 ธ.ค. 2026) ใช้แต่ข้อเท็จจริงที่มีบนเว็บแล้ว
+    _llms = ['# ขายรถไว (kairodwai.com)', '',
+             '> ขายรถไว รับซื้อรถยนต์มือสองถึงบ้านเจ้าของรถ ในกรุงเทพฯ ปริมณฑล และหัวเมืองหลัก รับซื้อเองไม่ผ่านนายหน้า ประเมินจากรูป 5 มุมและสภาพจริง ตรวจเสร็จรับเงินทันที รถติดไฟแนนซ์ก็ขายได้ ทีมพาไปปิดยอด', '',
+             '- เวลาทำการ: ทุกวัน 8:00–20:00',
+             '- เกณฑ์รับซื้อ: รถปี 2016 ขึ้นไป ทั้งเก๋ง SUV และรถตู้ เลขไมล์ไม่เกิน 150,000 กม.',
+             '- ไม่รับ: รถกระบะ รถบรรทุก รถแท็กซี่ รถป้ายฟ้าหรือป้ายเขียว รถจมน้ำ รถชนหนัก รถหลุดจำนำ',
+             '- ติดต่อ: LINE @kairodwai หรือกรอกข้อมูลที่ https://kairodwai.com/check-price/', '',
+             '## หน้าหลัก',
+             '- [ประเมินราคารถมือสองฟรี](https://kairodwai.com/check-price/)',
+             '- [ขายรถติดไฟแนนซ์](https://kairodwai.com/finance/)',
+             '- [เอกสารขายรถ โอนรถ](https://kairodwai.com/documents/)',
+             '- [รถที่รับซื้อแล้ว (รูปส่งมอบจริง)](https://kairodwai.com/portfolio/)',
+             '- [เกี่ยวกับเรา วิธีประเมิน เกณฑ์รับซื้อ](https://kairodwai.com/about/)', '',
+             '## รับซื้อรถมือสองรายจังหวัด']
+    for _h in provinces.HUBS:
+        if _h['slug'] in provinces.HOLD_HUBS: continue
+        _llms.append(f"- [{_h['h1'].replace('<br>',' ')}]({DOMAIN}/{_h['slug']}/)")
+    _llms += ['', '## บทความและเครื่องคิดเลข']
+    for _g in guides.G:
+        if _g.get('path') or not _g.get('slug'): continue
+        _llms.append(f"- [{re.sub('<[^>]+>', '', _g['crumb'])}]({DOMAIN}/guide/{_g['slug']}/)")
+    # IndexNow key (Bing/Yandex/Naver รู้ว่าหน้าเปลี่ยน · Bing ป้อน ChatGPT search) 18 ธ.ค. 2026
+    open(os.path.join(OUT, '14b0a4129aa94f2a8e95524602f54086.txt'), 'w').write('14b0a4129aa94f2a8e95524602f54086')
+    open(os.path.join(OUT, 'llms.txt'), 'w').write('\n'.join(_llms) + '\n')
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(
         '<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<title>ไม่พบหน้านี้ | ขายรถไว</title><body style="margin:0;font-family:system-ui,sans-serif;background:#F5F4F0;color:#141414;'
