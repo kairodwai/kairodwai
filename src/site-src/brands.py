@@ -10,7 +10,7 @@ _MAIN = os.path.join(os.path.dirname(HERE), 'design', 'project', 'Main.dc.html')
 B = [
     dict(slug='toyota', key='Toyota', name='Toyota', th='โตโยต้า', page='Brand',
          more=('ขาย Yaris, Vios หรือ Corolla Cross มือสอง ที่ไหนดี', 'ส่งรูปรถ 5 รูปพร้อมรุ่นย่อย ปี และไมล์ ทางไลน์ @kairodwai หรือกรอกฟอร์มด้านบน ทีมประเมินราคาให้ ตกลงราคาแล้วทีมไปตรวจรถถึงบ้าน โอนเงินเต็มจำนวนทันทีหลังตรวจรถ ถ้ายังผ่อนอยู่ ทีมพาไปปิดยอดไฟแนนซ์ แล้วโอนส่วนต่างเข้าบัญชีคุณ ถ้าเป็นรุ่นไฮบริด เลือกรุ่นย่อยที่มีคำว่า HEV ในฟอร์ม ราคาจะต่างจากรุ่นเบนซินพอสมควร')),
-    dict(slug='honda', key='Honda', name='Honda', th='ฮอนด้า',
+    dict(slug='honda', key='Honda', name='Honda', th='ฮอนด้า', deliv=True,
          intro='City, Civic, Accord, HR-V, CR-V, Jazz และ Honda รุ่นอื่นๆ รวมรุ่นไฮบริด e:HEV รับทั้งรถติดไฟแนนซ์ ทีมไปดูรถถึงบ้านคุณ',
          more=('ขาย City, Civic หรือ HR-V มือสอง ที่ไหนดี', 'ส่งรูปรถ 5 รูปพร้อมรุ่นย่อย ปี และไมล์ ทางไลน์ @kairodwai หรือกรอกฟอร์มด้านบน ทีมประเมินราคาให้ ตกลงราคาแล้วทีมไปตรวจรถถึงบ้าน โอนเงินเต็มจำนวนทันทีหลังตรวจรถ ถ้ายังผ่อนอยู่ ทีมพาไปปิดยอดไฟแนนซ์ แล้วโอนส่วนต่างเข้าบัญชีคุณ ถ้าเป็นรุ่นไฮบริด เลือกรุ่นย่อยที่มีคำว่า e:HEV ในฟอร์ม ราคาจะต่างจากรุ่นเบนซินพอสมควร'),   # GEO 29 พ.ย. 69: ลีดจาก ChatGPT เข้าหน้ายี่ห้อ → ตอบคำถาม 'ขายที่ไหนดี' ให้จบในตัว
          q=('Honda ไฮบริด e:HEV รับไหม', 'รับ City, Civic, Accord, HR-V และ CR-V รุ่น e:HEV ตามรุ่นในรายการด้านบน ราคาคิดจากรุ่นย่อย ปี ไมล์ และสภาพรถจริง')),
@@ -127,6 +127,17 @@ def _facts_block(body, d):
     add += H3.format(f'{n} รุ่นไหนมีรุ่นย่อยเยอะ') + P.format(txt + ' เลือกให้ตรงรุ่นย่อยในฟอร์ม ราคาที่ประเมินจะใกล้ความจริงที่สุด')
     if d.get('more'):
         add += H3.format(d['more'][0]) + P.format(d['more'][1])
+    if d.get('deliv'):   # SEO 21 ธ.ค. 69: คำ "รับซื้อรถ <ยี่ห้อ>" — สรุปจากรูปส่งมอบจริง (data/portfolio.json) ลิงก์หน้าจังหวัด
+        import portfolio, collections
+        got = [c for c in portfolio.CARS if c.get('bslug') == d['slug']]
+        if len(got) >= 3:
+            mods = collections.Counter(c['model'].replace(d['key'] + ' ', '').split(' ')[0] for c in got)
+            provs = []
+            for c in got:
+                if c.get('pslug') and (c['prov'], c['pslug']) not in provs: provs.append((c['prov'], c['pslug']))
+            ptxt = ' '.join(f'<a href="/{s}/" style="color: #141414;">{pv}</a>' for pv, s in provs)
+            mtxt = ' '.join(f'{m} {k} คัน' for m, k in mods.most_common())
+            add += H3.format(f'{n} ที่ทีมรับซื้อไปแล้ว') + P.format(f'จากรูปส่งมอบรถที่ลงไว้ในหน้าผลงาน ทีมรับซื้อ {n} ไปแล้ว {len(got)} คัน ได้แก่ {mtxt} จากหลายจังหวัด เช่น {ptxt} ดูรูปจริงได้ที่ <a href="/portfolio/" style="color: #141414;">ผลงานรับซื้อ</a>')
     if green:
         add += H3.format(f'{n} ไฮบริดและไฟฟ้าที่รับซื้อ') + P.format(', '.join(green))
     if diesel:
