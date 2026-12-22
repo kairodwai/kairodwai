@@ -27,6 +27,6 @@ git add -A
 git diff --cached --quiet && { echo "ไม่มีอะไรเปลี่ยน"; exit 0; }
 git commit -q -m "${1:-release}
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_016ApbNuWGkd5qjRpkoGMv7a"
 git push -q origin main && echo "PASS + pushed: $(git log --oneline -1)"
