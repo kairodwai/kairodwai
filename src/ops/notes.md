@@ -20,3 +20,4 @@
 - 2026-12-22 12:43 Pantip check: คอมเมนต์ 3 วันล่าสุดอยู่ครบ (44313638, 44312633) status 1 ไม่มีคนตอบใหม่ · 20 กระทู้ล่าสุดอยู่ครบ
 - 2026-12-22 12:5x วัดผลหลัง core update ธ.ค. → seo-queue.md ข้อ 0d
 - 2026-12-22 13:41 บทความใหม่: /guide/sell-car-scams/ ขายรถเองยังไงไม่ให้โดนโกง (7 แหล่ง อ่านรอบนี้) + ลิงก์จาก /guide/where-to-sell-car/ (54d7b9c) · ขอ index Google แล้ว · IndexNow 200
+- 2026-12-22 19:21 แอด+ลีด: ลีดใหม่วันนี้ 1 = KR-1218 (/udon-thani/, ไม่ทราบที่มา ไม่มี referrer, 18:50, รูปครบ แอดไลน์แล้ว รอให้ราคา) · ไม่มีรอโทรค้าง · KR-1217 ยังโทรไม่ติด · ซื้อแล้ว 1/5 · groupCheck ผ่าน (Kairodwai Report, สมาชิก 3) · โควตาไลน์ 303/15,000 · โปรเจกต์ Apps Script ตัวจริง: script.google.com/u/2/home/projects/1nxvIfqrz5A3mzlnWH0CWTKQ1V9mWL9aofvWPJDcyD8J3XRtpSwikHHwg/edit (บัญชี tpvcar)
