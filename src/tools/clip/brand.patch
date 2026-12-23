@@ -1,0 +1,132 @@
+--- "kit/\340\271\200\340\270\204\340\270\243\340\270\267\340\271\210\340\270\255\340\270\207\340\270\241\340\270\267\340\270\255/make_clip.py"	2026-12-23 20:06:04.000000000 +0700
++++ kw/tools/make_clip.py	2026-12-23 20:21:56.400448386 +0700
+@@ -32,7 +32,7 @@
+ def zoomed(fr,z):
+     w2,h2=int(1080*z/2)*2,int(1920*z/2)*2; fr=fr.resize((w2,h2),PI.LANCZOS); x0=(w2-1080)//2; y0=int((h2-1920)*0.42); return fr.crop((x0,y0,x0+1080,y0+1920))
+ TOPC,BELOW,GAP=190,70,40      # card top on screen, card bottom = head top + BELOW, bar >= GAP above the head
+-BORDER="box-shadow:inset 0 0 0 4px #2945DF,0 12px 40px rgba(0,0,0,.45);"
++BORDER="box-shadow:inset 0 0 0 4px #2BCE6E,0 12px 40px rgba(0,0,0,.45);"
+ if PLANB: BORDER="box-shadow:0 12px 40px rgba(0,0,0,.45);"   # no cobalt frame (mOs 6 Dec 00:22 "กรอบน้ำเงินไม่ต้องมีแล้ว")
+ _CE=json.load(open(os.environ["CARD_ENDS"])) if os.environ.get("CARD_ENDS") else {}
+ def _cu(s):
+@@ -59,7 +59,7 @@
+             _cache[cid]["hts"]=_h; json.dump(_cache,open(W+"/fg.json","w"))
+         _h=_cache[cid]["hts"]
+         if _h:
+-            med=float(np.median(_h)); good=[h for h in _h if abs(h-med)<160]; HT[cid]=min(good); HL[cid]=int(np.percentile(good,85))
++            med=float(np.median(_h)); good=[h for h in _h if abs(h-med)<130]; HT[cid]=min(good); HL[cid]=int(np.percentile(good,85))
+         else: HT[cid]=HL[cid]=_cache[cid]["ht"]
+         FG[cid]=(_cache[cid]["f0"],_cache[cid]["nf"]); print("head top",cid,HT[cid],"low",HL[cid],"(cached)"); continue
+     _shu.rmtree(d,ignore_errors=True); os.makedirs(d)
+@@ -110,7 +110,7 @@
+             x,y,w,h=max(fcs,key=lambda r:r[2]*r[3]); col=hm[:,x+w//4:x+3*w//4]>128; rows=np.where(col.sum(1)>w//8)[0]; rows=rows[rows<y+h//2]
+             hts.append(int(rows.min()) if len(rows) else int(y-0.35*h))
+     if hts:
+-        med=float(np.median(hts)); good=[h for h in hts if abs(h-med)<160]; HT[cid]=min(good); HL[cid]=int(np.percentile(good,85))   # highest head sets the bar, the usual (85th pct) head sets the card bottom
++        med=float(np.median(hts)); good=[h for h in hts if abs(h-med)<130]; HT[cid]=min(good); HL[cid]=int(np.percentile(good,85))   # highest head sets the bar, the usual (85th pct) head sets the card bottom
+     else:
+         HT[cid]=HL[cid]=700; print("WARN no face found for",cid,"-> head top 700")
+     FG[cid]=(f0,nf); _cache[cid]=dict(win=[t0,t1],ht=HT[cid],f0=f0,nf=nf,hts=hts); json.dump(_cache,open(W+"/fg.json","w"))
+@@ -132,9 +132,9 @@
+     return _score_css(n,ht,N,PB)
+ def _score_css(n,ht,N,PB=0):
+     hl=HL["s%d"%n]; H=(ht-GAP-TOPC) if PLANB else max(ht,hl)+BELOW-TOPC   # card runs down behind the usual head; content centred in the whole card (mOs 5 Dec 14:56 "ควรจะสมดุล"), pushed up only as far as the bar needs to clear the highest head
+-    return ('#s{n}{{top:{T}px}}#s{n} .card{{height:{H}px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 48px {PBX}px;{BD}}}#s{n} .top{{display:contents}}#s{n} .l{{order:1;font-size:58px}}#s{n} .v{{order:2;font-size:{N}px;margin-top:8px}}#s{n} .v small{{font-size:{S}px}}#s{n} .bar{{order:3;width:100%;margin:26px 0 0}}#s{n} .bar i{{height:32px}}#s{n} .why{{'+('order:4;display:block;font-size:40px;line-height:1.45;color:#D5D9DE;margin-top:20px;text-align:center;white-space:nowrap' if PLANB else 'display:none')+'}}').format(n=n,T=TOPC+90,H=H,PBX=PB,N=N,S=int(N*.315),BD=BORDER)
++    return ('#s{n}{{top:{T}px}}#s{n} .card{{height:{H}px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 48px {PBX}px;{BD}}}#s{n} .top{{display:contents}}#s{n} .l{{order:1;font-size:58px}}#s{n} .v{{order:2;font-size:{N}px;margin-top:8px}}#s{n} .v small{{font-size:{S}px}}#s{n} .bar{{order:3;width:100%;margin:26px 0 0}}#s{n} .bar i{{height:32px}}#s{n} .why{{'+('order:4;display:block;font-size:40px;line-height:1.45;color:#D5D9DE;margin-top:46px;text-align:center;white-space:nowrap' if PLANB else 'display:none')+'}}').format(n=n,T=TOPC+90,H=H,PBX=PB,N=N,S=int(N*.315),BD=BORDER)
+ def end_css(ht):
+-    if PLANB: return ('#end{top:%dpx}'%(CTOP.get('end',80)+90)+'#end .card{height:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:22px;padding:48px 48px 46px;%s}')%BORDER+('#end h{font-size:40px;color:#C9CED4;text-align:center;margin:0}#end .cta{margin:0;padding:14px;font-size:40px}#end .cta span{font-size:31px}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:38px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:28px}')
++    if PLANB: return ('#end{top:%dpx}'%(CTOP.get('end',80)+90)+'#end .card{height:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:22px;padding:48px 48px 46px;%s}')%BORDER+('#end h{font-size:40px;color:#C9CED4;text-align:center;margin:0}#end .tr{font-size:50px}#end .cta{margin:0;padding:12px 14px 18px;font-size:66px;line-height:1.25}#end .cta span{font-size:38px;font-weight:600}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:38px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:28px}')
+     return '#end{top:170px}#end .card{height:%dpx;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;padding:70px 48px %dpx;%s}#end h{font-size:42px;color:#C9CED4;text-align:center;margin:0}#end .cta{margin:0;padding:14px;font-size:40px}#end .cta span{font-size:28px}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:40px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:30px}'%(max(HT["end"],HL["end"])+BELOW-80,max(HT["end"],HL["end"])+BELOW-(HT["end"]-30),BORDER)
+ async def sizes():
+     from playwright.async_api import async_playwright
+@@ -419,10 +419,10 @@
+             if hits:
+                 i0,_,k=min(hits); return t[:i0]+pop+k+back+t[i0+len(k):]
+             m=re.search(r"\d+(?:[.,]\d+)?",t)                               # else the number
+-            if m and not re.search(cfg.get("no_red_numbers_regex","25 Grams"),plain): return t[:m.start()]+pop+m.group(0)+back+t[m.end():]
++            if m and not re.search(cfg.get("no_red_numbers_regex","ขายรถไว"),plain): return t[:m.start()]+pop+m.group(0)+back+t[m.end():]
+             return t
+         if "*" in t: return re.sub(r"\*(.+?)\*",lambda m:"{\\c"+R+"}"+m.group(1)+"{\\c"+Wc+"}",t)
+-        if not re.search(cfg.get("no_red_numbers_regex","25 Grams"),plain): return re.sub(r"(\d+)",lambda m:"{\\c"+R+"}"+m.group(1)+"{\\c"+Wc+"}",t)
++        if not re.search(cfg.get("no_red_numbers_regex","ขายรถไว"),plain): return re.sub(r"(\d+)",lambda m:"{\\c"+R+"}"+m.group(1)+"{\\c"+Wc+"}",t)
+         return t
+     x="\\N".join(colour(l) for l in lines)
+     if big: bigs.append(s); a="{\\an2\\pos(540,%d)\\fs%d\\fax-0.18\\fscx80\\fscy80\\alpha&HFF&\\t(0,120,0.5,\\fscx100\\fscy100\\alpha&H00&)}"%(y,fs)
+--- "kit/\340\271\200\340\270\204\340\270\243\340\270\267\340\271\210\340\270\255\340\270\207\340\270\241\340\270\267\340\270\255/cards.html"	2026-12-23 20:06:04.000000000 +0700
++++ kw/tools/cards.html	2026-12-23 20:17:14.419874916 +0700
+@@ -9,9 +9,9 @@
+ .card{background:#111416;border-radius:32px;padding:36px 40px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+ #hook{top:200px;text-align:center}
+ #hook .t1{display:inline-block;background:#fff;color:#111416;font-weight:700;font-size:68px;line-height:1.3;padding:10px 34px;border-radius:22px}
+-#hook .t2{display:inline-block;margin-top:18px;background:#2945DF;font-weight:700;font-size:92px;line-height:1.3;padding:8px 40px;border-radius:26px}
++#hook .t2{color:#111416;display:inline-block;margin-top:18px;background:#2BCE6E;font-weight:700;font-size:92px;line-height:1.3;padding:8px 40px;border-radius:26px}
+ #name{top:230px;left:70px;right:auto}
+-#name .nb{display:flex;gap:14px;align-items:stretch}#name .nb .n{background:#fff;color:#111416;font-size:62px;font-weight:700;padding:8px 32px;border-radius:22px;line-height:1.3;box-shadow:0 12px 40px rgba(0,0,0,.45)}#name .nb .l{background:#2945DF;border-radius:22px;padding:18px 28px;display:flex;align-items:center;box-shadow:0 12px 40px rgba(0,0,0,.45)}#name .nb .l img{height:62px;display:block}
++#name .nb{display:flex;gap:14px;align-items:stretch}#name .nb .n{background:#fff;color:#111416;font-size:62px;font-weight:700;padding:8px 32px;border-radius:22px;line-height:1.3;box-shadow:0 12px 40px rgba(0,0,0,.45)}#name .nb .l{background:#2BCE6E;border-radius:22px;padding:18px 28px;display:flex;align-items:center;box-shadow:0 12px 40px rgba(0,0,0,.45)}#name .nb .l img{height:62px;display:block}
+ #name .n{font-size:60px;font-weight:700;line-height:1.3}
+ #name .r{font-size:34px;font-weight:400;line-height:1.5;color:#D5D9DE}
+ #prod{top:200px}
+@@ -33,7 +33,7 @@
+ .sc .v small{font-size:54px;font-weight:600;color:#9AA3AD}
+ .bar{display:flex;gap:9px;margin:26px 0 22px}
+ .bar i{flex:1;height:26px;border-radius:8px;background:rgba(255,255,255,.16)}
+-.bar i.on{background:#2945DF}
++.bar i.on{background:#2BCE6E}
+ .sc .why{font-size:36px;line-height:1.5;color:#E6E9EC}
+ #end{top:170px}
+ #end h{display:block;font-size:44px;font-weight:700;line-height:1.35;margin-bottom:18px}
+@@ -42,7 +42,7 @@
+ #end .r .bar{flex:1;margin:0}
+ #end .r .bar i{height:22px}
+ #end .r .v{width:110px;text-align:right;font-size:42px;font-weight:700}
+-#end .cta{margin-top:26px;background:#2945DF;border-radius:20px;padding:18px;text-align:center;font-size:40px;font-weight:700;line-height:1.4}
++#end .cta{color:#111416;margin-top:26px;background:#2BCE6E;border-radius:20px;padding:18px;text-align:center;font-size:40px;font-weight:700;line-height:1.4}
+ #end .cta span{display:block;font-size:30px;font-weight:400}
+ .fact .v{white-space:nowrap}
+ #end .tr{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font-size:42px;line-height:1.35}#end .tr span{color:#D5D9DE;white-space:nowrap}#end .tr b{font-weight:700;white-space:nowrap}
+--- "kit/\340\271\200\340\270\204\340\270\243\340\270\267\340\271\210\340\270\255\340\270\207\340\270\241\340\270\267\340\270\255/keywords.json"	2026-12-23 20:06:27.000000000 +0700
++++ kw/tools/keywords.json	2026-12-23 20:17:14.440784039 +0700
+@@ -1,5 +1,13 @@
+ {
+  "key": [
++  "โคราช",
++  "5 มุม",
++  "ถึงหม่อง",
++  "คนซื้อ",
++  "เว็บไซต์",
++  "ขอนแก่น",
++  "อุบล",
++  "บุรีรัมย์",
+   "ราคา",
+   "ขายรถ",
+   "รถบ้าน",
+@@ -37,6 +45,7 @@
+   "เลขไมล์",
+   "ขายรถไว",
+   "kairodwai.com",
+-  "โอนกรรมสิทธิ์"
++  "โอนกรรมสิทธิ์",
++  "5 มุม"
+  ]
+ }
+\ No newline at end of file
+--- "kit/\340\271\200\340\270\204\340\270\243\340\270\267\340\271\210\340\270\255\340\270\207\340\270\241\340\270\267\340\270\255/cover.py"	2026-12-23 20:06:04.000000000 +0700
++++ kw/tools/cover.py	2026-12-23 20:17:14.413566816 +0700
+@@ -20,7 +20,7 @@
+ 
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ F = lambda n: os.path.join(HERE, "fonts", n)
+-COBALT, INK, WHITE = (41, 69, 223), (17, 20, 22), (255, 255, 255)
++COBALT, INK, WHITE = (43, 206, 110), (17, 20, 22), (255, 255, 255)
+ W, H = 1080, 1920
+ 
+ 
+@@ -153,7 +153,7 @@
+         lg = Image.open(io.BytesIO(cairosvg.svg2png(url=logo, output_width=200))).convert("RGBA")
+         bg.alpha_composite(lg, (58, 58))
+     except Exception:
+-        stroke_text(bg, (155, 80), "25 Grams", ImageFont.truetype(F("Kanit-ExtraBold.ttf"), 52), WHITE, INK, 4)
++        stroke_text(bg, (155, 80), "ขายรถไว", ImageFont.truetype(F("Kanit-ExtraBold.ttf"), 52), WHITE, INK, 4)
+ 
+     l1 = a.product if a.topic else "รีวิว " + a.product
+     f1 = fit(l1, F("Kanit-ExtraBold.ttf"), 74, W - 120, 8)
