@@ -17,3 +17,4 @@
 2026-12-12 22:50 เช็ครายหน้า 8-9 ธ.ค. (spam update) + AI Mode: ไม่มีทั้งเว็บตก หน้าที่ตกจริง car-tax/lost-registration-book/finance (impr น้อย ไม่แก้); AI Mode อ้าง kairodwai.com 2/7 คำถาม (ชลบุรี, โคราช); Meta Advantage+ ภาพนิ่ง→คลิป: ยังไม่เปิดใช้ ต้องรอ Moss
 - 2026-12-23 09:00 summary
 - 2026-12-23 09:18 Pantip โพสต์ [1] 44314087 โอนรถมรดก (คอมเมนต์ที่ 1) verified status 1 · ไม่มีลิงก์
+- 2026-12-23 10:2x เปิดรายงาน Generative AI ใน Search Console ครั้งแรก: 52 คลิก 1.57K impr (3 เดือน) → seo-queue.md ข้อ 0e
