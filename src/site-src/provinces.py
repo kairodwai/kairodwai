@@ -333,7 +333,7 @@ def _areas(body, d, slug, _r=None):
     else:
         body = body[:a] + body[a:body.index('>', a) + 1] + ''.join(li + pre + x + '</li>' for x in d['areas']) + body[b:]
     e = body.index('</section>', a) + len('</section>')
-    body = body[:e] + cover_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + body[e:]
+    body = body[:e] + cover_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + video_block(slug) + body[e:]
     return body
 
 
@@ -411,3 +411,23 @@ def metro_block(slug):
     return (_SEC.format(id=' id="ปริมณฑล"') + _H2.format('ปริมณฑลที่ทีมไปดูรถถึงบ้าน')
             + _P.format('ทีมไปดูรถถึงบ้านครบทั้ง 5 จังหวัดปริมณฑล นัดวันเวลาที่คุณสะดวกเหมือนในกรุงเทพฯ ตรวจรถไม่เกิน 30 นาที ตรวจเสร็จโอนเงินทันที เอกสารโอนทีมเตรียมมาให้เซ็นที่บ้าน')
             + '<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 760px;">' + items + '</ul></div></section>')
+
+
+# D) คลิปประจำจังหวัด (Moss 23 ธ.ค. 69) · ไฟล์ใน /video/ · ย่อหน้า = สรุปสิ่งที่คนในคลิปพูดจริง · preload=none ไม่ถ่วงความเร็วหน้า
+VIDEO = {
+    'korat': dict(sec=15, h='คนโคราชขายรถ ดูคลิปนี้ก่อน', p='ลงขายเองก็ต้องรอคนซื้อ ในคลิปนี้ทีมเล่าวิธีที่สั้นกว่า ถ่ายรูปรถมา 5 มุม ส่งผ่านเว็บ เราประเมินให้ฟรี แล้วไปรับซื้อถึงที่'),
+    'khon-kaen': dict(sec=19, h='มีรถปี 2016 ขึ้นไปในขอนแก่น เริ่มตรงนี้', p='คลิปนี้เล่าตั้งแต่ส่งรูปรถ 5 มุมพร้อมรายละเอียด ทีมประเมินราคาให้ฟรี ไปตรวจรถถึงที่ ตกลงราคากันแล้วรับเงินทันที รถที่ยังติดไฟแนนซ์ก็ปิดยอดให้ได้'),
+    'ubon': dict(sec=26, h='อยากขายรถที่อุบล แต่ไม่อยากโดนกดราคา', p='ส่งรูปรถมา 5 รูป ทีมโทรกลับพร้อมราคาประเมินฟรี จากนั้นไปตรวจรถถึงที่ ตกลงกันได้ก็รับเงินทันที ใครยังผ่อนไม่หมด ทีมปิดไฟแนนซ์ให้พร้อมกัน'),
+    'buriram': dict(sec=18, h='พี่น้องบุรีรัมย์ อยากขายรถไม่ต้องขับไปไหน', p='แค่ส่งรูปรถ 5 รูปพร้อมรายละเอียดผ่านเว็บ ทีมประเมินราคาให้ฟรี แล้วเป็นฝ่ายไปตรวจรถถึงที่ ตกลงราคาเสร็จรับเงินเลย'),
+}
+
+
+def video_block(slug):
+    v = VIDEO.get(slug)
+    if not v:
+        return ''
+    f = f'/video/rub-sue-rot-{slug}'
+    return ('<section id="คลิป"><div style="max-width: 1120px; margin: 0 auto; padding: 56px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px;">'
+            + '<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">' + _H2.format(v['h']) + _P.format(v['p']) + '</div>'
+            + f'<video controls="controls" playsinline="playsinline" preload="none" poster="{f}.webp" src="{f}.mp4" width="540" height="960" aria-label="{v["h"]}" '
+            + 'style="display: block; width: 300px; max-width: 100%; height: auto; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 20px; background: #141414;"></video></div></section>')

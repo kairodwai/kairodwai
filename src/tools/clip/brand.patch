@@ -1,5 +1,5 @@
 --- "kit/\340\271\200\340\270\204\340\270\243\340\270\267\340\271\210\340\270\255\340\270\207\340\270\241\340\270\267\340\270\255/make_clip.py"	2026-12-23 20:06:04.000000000 +0700
-+++ kw/tools/make_clip.py	2026-12-23 20:21:56.400448386 +0700
++++ kw/tools/make_clip.py	2026-12-23 20:59:26.446977685 +0700
 @@ -32,7 +32,7 @@
  def zoomed(fr,z):
      w2,h2=int(1080*z/2)*2,int(1920*z/2)*2; fr=fr.resize((w2,h2),PI.LANCZOS); x0=(w2-1080)//2; y0=int((h2-1920)*0.42); return fr.crop((x0,y0,x0+1080,y0+1920))
@@ -39,6 +39,15 @@
      return '#end{top:170px}#end .card{height:%dpx;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;padding:70px 48px %dpx;%s}#end h{font-size:42px;color:#C9CED4;text-align:center;margin:0}#end .cta{margin:0;padding:14px;font-size:40px}#end .cta span{font-size:28px}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:40px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:30px}'%(max(HT["end"],HL["end"])+BELOW-80,max(HT["end"],HL["end"])+BELOW-(HT["end"]-30),BORDER)
  async def sizes():
      from playwright.async_api import async_playwright
+@@ -387,7 +387,7 @@
+         fr=[f for f in fr if 150<=f[1]-f[0]<=460]           # a real face, not a hand or a tub
+         if auth and s<auth[1] and e>auth[0]: fr=[]          # background blurred under the auth card
+         if fr:
+-            tops=sorted(f[0]-0.2*(f[1]-f[0]) for f in fr); bots=sorted(f[1] for f in fr)
++            tops=sorted(f[0]-0.2*(f[1]-f[0]) for f in fr); bots=sorted((f[4] if len(f)>4 else f[1]) for f in fr)
+             obst.append((tops[int(len(tops)*0.1)],bots[int(len(bots)*0.9)]+10))
+     f1=ImageFont.truetype(HERE+"/fonts/Kanit-Black.ttf",size)
+     one=max(int(size*0.8),min(size,int(size*MAXW/max(1,_w(f1,x)))))
 @@ -419,10 +419,10 @@
              if hits:
                  i0,_,k=min(hits); return t[:i0]+pop+k+back+t[i0+len(k):]
@@ -85,10 +94,15 @@
  .fact .v{white-space:nowrap}
  #end .tr{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font-size:42px;line-height:1.35}#end .tr span{color:#D5D9DE;white-space:nowrap}#end .tr b{font-weight:700;white-space:nowrap}
 --- "kit/\340\271\200\340\270\204\340\270\243\340\270\267\340\271\210\340\270\255\340\270\207\340\270\241\340\270\267\340\270\255/keywords.json"	2026-12-23 20:06:27.000000000 +0700
-+++ kw/tools/keywords.json	2026-12-23 20:17:14.440784039 +0700
-@@ -1,5 +1,13 @@
++++ kw/tools/keywords.json	2026-12-23 20:47:50.348278852 +0700
+@@ -1,5 +1,18 @@
  {
   "key": [
++  "5 รูป",
++  "2016",
++  "กดราคา",
++  "ฮอดหม่อง",
++  "รับเงิน",
 +  "โคราช",
 +  "5 มุม",
 +  "ถึงหม่อง",
@@ -100,13 +114,24 @@
    "ราคา",
    "ขายรถ",
    "รถบ้าน",
-@@ -37,6 +45,7 @@
+@@ -7,7 +20,6 @@
+   "ติดไฟแนนซ์",
+   "เล่มทะเบียน",
+   "โอน",
+-  "รับเงิน",
+   "ฟรี",
+   "ถึงบ้าน",
+   "ประเมิน",
+@@ -37,6 +49,10 @@
    "เลขไมล์",
    "ขายรถไว",
    "kairodwai.com",
 -  "โอนกรรมสิทธิ์"
 +  "โอนกรรมสิทธิ์",
-+  "5 มุม"
++  "5 มุม",
++  "5 รูป",
++  "ปี 2016",
++  "ฮอดหม่อง"
   ]
  }
 \ No newline at end of file

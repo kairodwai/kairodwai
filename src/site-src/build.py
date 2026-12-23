@@ -303,6 +303,12 @@ def json_ld(name, pre_html):
         if base == 'Province':
             pd = provinces.BY[path.strip('/')]
             svc['areaServed'] = {'@type': 'AdministrativeArea', 'name': pd['prov']}
+            v = provinces.VIDEO.get(path.strip('/'))
+            if v:   # คลิปที่อยู่บนหน้าจริง (video_block)
+                f = f"{DOMAIN}/video/rub-sue-rot-{path.strip('/')}"
+                g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': v['h'], 'description': v['p'], 'thumbnailUrl': [f + '.jpg'],
+                          'uploadDate': '2026-12-23T21:00:00+07:00', 'duration': f"PT{v['sec']}S", 'contentUrl': f + '.mp4', 'inLanguage': 'th',
+                          'publisher': {'@id': DOMAIN + '/#org'}})
         g.append(svc)
     qa = re.findall(r'<summary[^>]*>\s*<span>(.*?)</span>.*?</summary>\s*<p[^>]*>(.*?)</p>', pre_html or '', re.S)
     clean = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t)).strip()
