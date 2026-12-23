@@ -1,0 +1,46 @@
+diff -ru '--exclude=__pycache__' '--exclude=fonts' /tmp/claude-0/-home-claude/1dc34b20-0053-52fb-a39a-aa58d0aeb8d0/scratchpad/kw/tools/make_clip.py /tmp/claude-0/-home-claude/1dc34b20-0053-52fb-a39a-aa58d0aeb8d0/scratchpad/kw/toolsw/make_clip.py
+--- /tmp/claude-0/-home-claude/1dc34b20-0053-52fb-a39a-aa58d0aeb8d0/scratchpad/kw/tools/make_clip.py	2026-12-23 20:59:26.446977685 +0700
++++ /tmp/claude-0/-home-claude/1dc34b20-0053-52fb-a39a-aa58d0aeb8d0/scratchpad/kw/toolsw/make_clip.py	2026-12-23 21:18:38.585661757 +0700
+@@ -115,6 +115,7 @@
+         HT[cid]=HL[cid]=700; print("WARN no face found for",cid,"-> head top 700")
+     FG[cid]=(f0,nf); _cache[cid]=dict(win=[t0,t1],ht=HT[cid],f0=f0,nf=nf,hts=hts); json.dump(_cache,open(W+"/fg.json","w"))
+     print("head top",cid,HT[cid],"low",HL[cid],"frames",nf,"faces",len(hts))
++for _k,_v in cfg.get('head_top',{}).items(): HT[_k]=HL[_k]=_v
+ # ---- 2. cards -> transparent PNGs
+ html=open(HERE+"/cards.html",encoding="utf-8").read()
+ c2=json.loads(json.dumps(cfg))
+@@ -128,13 +129,13 @@
+ def score_css(n,ht,N,PB=0):
+     if PLANB:
+         x=_score_css(n,ht,N,PB); H=ht-GAP-TOPC
+-        return x.replace('height:%dpx'%H,'height:auto').replace('padding:0 48px 0px','padding:52px 48px 50px').replace('#s%d{top:%dpx}'%(n,TOPC+90),'#s%d{top:%dpx}'%(n,CTOP.get(n,TOPC)+90))
++        return x.replace('height:%dpx'%H,'height:auto').replace('padding:0 48px 0px','padding:24px 40px 26px').replace('#s%d{top:%dpx}'%(n,TOPC+90),'#s%d{top:%dpx}'%(n,CTOP.get(n,TOPC)+90))
+     return _score_css(n,ht,N,PB)
+ def _score_css(n,ht,N,PB=0):
+     hl=HL["s%d"%n]; H=(ht-GAP-TOPC) if PLANB else max(ht,hl)+BELOW-TOPC   # card runs down behind the usual head; content centred in the whole card (mOs 5 Dec 14:56 "ควรจะสมดุล"), pushed up only as far as the bar needs to clear the highest head
+-    return ('#s{n}{{top:{T}px}}#s{n} .card{{height:{H}px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 48px {PBX}px;{BD}}}#s{n} .top{{display:contents}}#s{n} .l{{order:1;font-size:58px}}#s{n} .v{{order:2;font-size:{N}px;margin-top:8px}}#s{n} .v small{{font-size:{S}px}}#s{n} .bar{{order:3;width:100%;margin:26px 0 0}}#s{n} .bar i{{height:32px}}#s{n} .why{{'+('order:4;display:block;font-size:40px;line-height:1.45;color:#D5D9DE;margin-top:46px;text-align:center;white-space:nowrap' if PLANB else 'display:none')+'}}').format(n=n,T=TOPC+90,H=H,PBX=PB,N=N,S=int(N*.315),BD=BORDER)
++    return ('#s{n}{{top:{T}px}}#s{n} .card{{height:{H}px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 48px {PBX}px;{BD}}}#s{n} .top{{display:contents}}#s{n} .l{{order:1;font-size:46px}}#s{n} .v{{order:2;font-size:{N}px;margin-top:0}}#s{n} .v small{{font-size:{S}px}}#s{n} .bar{{order:3;width:100%;margin:26px 0 0}}#s{n} .bar i{{height:32px}}#s{n} .why{{'+('order:4;display:block;font-size:36px;line-height:1.4;color:#D5D9DE;margin-top:22px;text-align:center;white-space:nowrap' if PLANB else 'display:none')+'}}').format(n=n,T=TOPC+90,H=H,PBX=PB,N=N,S=int(N*.315),BD=BORDER)
+ def end_css(ht):
+-    if PLANB: return ('#end{top:%dpx}'%(CTOP.get('end',80)+90)+'#end .card{height:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:22px;padding:48px 48px 46px;%s}')%BORDER+('#end h{font-size:40px;color:#C9CED4;text-align:center;margin:0}#end .tr{font-size:50px}#end .cta{margin:0;padding:12px 14px 18px;font-size:66px;line-height:1.25}#end .cta span{font-size:38px;font-weight:600}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:38px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:28px}')
++    if PLANB: return ('#end{top:%dpx}'%(CTOP.get('end',80)+90)+'#end .card{height:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:24px 40px 26px;%s}')%BORDER+('#end h{display:none!important;font-size:40px;color:#C9CED4;text-align:center;margin:0}#end .tr{font-size:44px}#end .cta{margin:4px 0 0;padding:8px 14px 14px;font-size:60px;line-height:1.25}#end .cta span{font-size:34px;font-weight:600}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:38px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:28px}')
+     return '#end{top:170px}#end .card{height:%dpx;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;padding:70px 48px %dpx;%s}#end h{font-size:42px;color:#C9CED4;text-align:center;margin:0}#end .cta{margin:0;padding:14px;font-size:40px}#end .cta span{font-size:28px}#end .r .v{display:none}#end .r{flex-direction:row;align-items:center;gap:24px;margin:0}#end .r .l{width:250px;font-size:40px;line-height:1.3}#end .r .bar{flex:1}#end .r .bar i{height:30px}'%(max(HT["end"],HL["end"])+BELOW-80,max(HT["end"],HL["end"])+BELOW-(HT["end"]-30),BORDER)
+ async def sizes():
+     from playwright.async_api import async_playwright
+@@ -153,7 +154,7 @@
+                 r=await meas(0)
+                 while isinstance(s["score"],str) and r[6]>r[4]-120 and N>70: N-=6; r=await meas(0)   # a fact number never runs past the card (22 Dec)
+                 if r[3]>r[4]-96: print('WARN s%d why line wider than the card'%n)
+-                if (HT["s%d"%n]-r[5])/2>=72 or N<=170:
++                if (HT["s%d"%n]-r[5])/2>=30 or N<=110:
+                     CTOP[n]=int(round((HT["s%d"%n]-r[5])/2)); r=await meas(0); break
+                 N-=20
+             if PLANB: print("  s%d card top %d, height %d, air above %d, air below to head %d"%(n,CTOP[n],r[5],CTOP[n],HT["s%d"%n]-CTOP[n]-r[5]))
+@@ -393,7 +394,7 @@
+     one=max(int(size*0.8),min(size,int(size*MAXW/max(1,_w(f1,x)))))
+     y=None; h0=int(fs*LH[st])
+     tb=[c1 for a0,a1,c0,c1 in CARDBOX if a0<e and a1>s and c0<700]          # boxes at the top
+-    hd=[o0 for o0,o1 in obst if o0>500 and o1>900]                         # the head
++    hd=[o0 for o0,o1 in obst if o0>250 and o1>420]                         # the head
+     if hd:
+         g0=(max(tb) if tb else 60); g1=min(hd)                         # box bottom .. hair top
+         vt,vb=(1.04*fs if re.search("[\u0e31\u0e34-\u0e37\u0e47][\u0e48-\u0e4b]",x) else 0.86*fs),0.11*fs                                             # ink of the line sits yb-vt .. yb-vb
