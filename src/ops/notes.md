@@ -18,3 +18,4 @@
 - 23 ธ.ค. 21:1x คลิป 4 จังหวัดขึ้นหน้าเว็บ /korat/ /khon-kaen/ /ubon/ /buriram/ (เพิ่มส่วนคลิป+VideoObject ไม่แตะ title/H1)
 - 23 ธ.ค. 21:22 ขอ Google เก็บหน้าใหม่ครบ 4 หน้าที่มีคลิป (Indexing requested) · Pantip วันนี้ 3/5 อยู่ครบ status 1 ไม่โดนลบ รายงานแล้ว
 - 2026-12-24 09:00 summary
+- 2026-12-24 09:27 Pantip โพสต์ [1] 44314316 S leasing โอนมอเตอร์ไซค์ (คอมเมนต์ที่ 1) verified status 1 · ไม่มีลิงก์ kairodwai
