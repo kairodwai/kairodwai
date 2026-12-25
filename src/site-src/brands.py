@@ -8,7 +8,7 @@ _MAIN = os.path.join(os.path.dirname(HERE), 'design', 'project', 'Main.dc.html')
 
 # slug, ชื่อในข้อมูล CARS, ชื่อที่โชว์, ชื่อไทยที่คนพิมพ์ค้น, ประโยคเปิด, คำถามเฉพาะยี่ห้อ
 B = [
-    dict(slug='toyota', key='Toyota', name='Toyota', th='โตโยต้า', page='Brand',
+    dict(slug='toyota', key='Toyota', name='Toyota', th='โตโยต้า', deliv=True, page='Brand',
          more=('ขาย Yaris, Vios หรือ Corolla Cross มือสอง ที่ไหนดี', 'ส่งรูปรถ 5 รูปพร้อมรุ่นย่อย ปี และไมล์ ทางไลน์ @kairodwai หรือกรอกฟอร์มด้านบน ทีมประเมินราคาให้ ตกลงราคาแล้วทีมไปตรวจรถถึงบ้าน โอนเงินเต็มจำนวนทันทีหลังตรวจรถ ถ้ายังผ่อนอยู่ ทีมพาไปปิดยอดไฟแนนซ์ แล้วโอนส่วนต่างเข้าบัญชีคุณ ถ้าเป็นรุ่นไฮบริด เลือกรุ่นย่อยที่มีคำว่า HEV ในฟอร์ม ราคาจะต่างจากรุ่นเบนซินพอสมควร')),
     dict(slug='honda', key='Honda', name='Honda', th='ฮอนด้า', deliv=True,
          intro='City, Civic, Accord, HR-V, CR-V, Jazz และ Honda รุ่นอื่นๆ รวมรุ่นไฮบริด e:HEV รับทั้งรถติดไฟแนนซ์ ทีมไปดูรถถึงบ้านคุณ',
@@ -18,7 +18,7 @@ B = [
          intro='C-Class, E-Class, GLA, GLC, CLA, S-Class และ Benz รุ่นอื่นๆ รวมรุ่นปลั๊กอินไฮบริดและ EQ ไฟฟ้า รับทั้งรถติดไฟแนนซ์ ทีมไปดูรถถึงบ้านคุณ',
          more=('รับซื้อรถเบนซ์ไมล์เยอะ หรือหมดประกันศูนย์แล้ว ได้ไหม', 'รับ ถ้าเป็นรถปี 2016 ขึ้นไป ไมล์ไม่เกิน 150,000 กม. หมดประกันศูนย์แล้วก็ขายได้ ถ้ามีสมุดเช็คระยะหรือใบเสร็จเปลี่ยนอะไหล่ ส่งรูปมาด้วย ทีมจะประเมินราคาได้ใกล้ความจริงขึ้น'),   # SEO 27 พ.ย. 69: คำ "รับซื้อรถเบนซ์" อันดับ 25
          q=('Benz ปลั๊กอินไฮบริด อย่าง C 350 e, E 300 e รับไหม', 'รับ ทั้งรุ่นปลั๊กอินไฮบริด (รุ่นที่ลงท้ายด้วย e) และรุ่น EQ ไฟฟ้า ตามรุ่นในรายการด้านบน')),
-    dict(slug='bmw', key='BMW', name='BMW', th='บีเอ็มดับเบิลยู',
+    dict(slug='bmw', key='BMW', name='BMW', th='บีเอ็มดับเบิลยู', deliv=True,
          intro='Series 3, Series 5, X1, X3, X5, i4, iX และ BMW รุ่นอื่นๆ รวมรุ่นปลั๊กอินไฮบริดอย่าง 330e และ 530e รับทั้งรถติดไฟแนนซ์ ทีมไปดูรถถึงบ้านคุณ',
          more=('ขาย BMW Series 3 หรือ X1 มือสอง ที่ไหนดี', 'ส่งรูปรถ 5 รูปพร้อมรุ่นย่อย ปี และไมล์ ทางไลน์ @kairodwai หรือกรอกฟอร์มด้านบน ทีมประเมินราคาให้ ตกลงราคาแล้วทีมไปตรวจรถถึงบ้าน โอนเงินเต็มจำนวนทันทีหลังตรวจรถ ถ้ายังผ่อนอยู่ ทีมพาไปปิดยอดไฟแนนซ์ แล้วโอนส่วนต่างเข้าบัญชีคุณ ถ้ามีประวัติเข้าศูนย์ BMW หรือใบเสร็จเช็คระยะ ถ่ายรูปส่งมาด้วย ประวัติครบช่วยให้ประเมินราคาได้ใกล้ความจริง'),   # GEO 29 พ.ย. 69: ลีดจาก ChatGPT เข้าหน้ายี่ห้อ → ตอบคำถาม 'ขายที่ไหนดี' ให้จบในตัว
          q=('BMW 330e หรือ 530e รับไหม', 'รับ ทั้ง 330e, 530e และ BMW ไฟฟ้าอย่าง i4, iX ตามรุ่นในรายการด้านบน')),
@@ -132,7 +132,7 @@ def _facts_block(body, d):
         got = [c for c in portfolio.CARS if c.get('bslug') == d['slug']]
         if len(got) >= 3:
             short = lambda m: (d['key'] + m) if m.isdigit() else m   # "Mazda 2" → "Mazda2"
-            mods = collections.Counter(short(c['model'].replace(d['key'] + ' ', '').split(' ')[0]) for c in got)
+            mods = collections.Counter('Corolla Cross' if 'Corolla Cross' in c['model'] else short(c['model'].replace(d['key'] + ' ', '').split(' ')[0]) for c in got)
             provs = []
             for c in got:
                 if c.get('pslug') and (c['prov'], c['pslug']) not in provs: provs.append((c['prov'], c['pslug']))
