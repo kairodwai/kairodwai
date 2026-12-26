@@ -41,7 +41,7 @@
 ## ตารางช่องว่าง (เรียงจากช่วยอันดับมากสุด)
 | # | คู่แข่งทำ | ใครทำ | เรามี | ช่วยอันดับ | ใครทำ | สถานะ |
 |---|---|---|---|---|---|---|
-| 1 | มีเว็บอื่นพูดถึงพร้อมลิงก์ (ลิสต์ "ขายที่ไหนดี") | car2gold carsbycash masterusedcar kdusedcar ใน toprankthailand · คุณพ้ง carsome motorist ใน KTC · thailovercars ใน itbelieve | ไม่มี | มากสุด | Claude ส่งเมล | เมลเขียนแล้ว outreach/ · !! ติด: เมล kairodwai@gmail.com ไม่ได้ล็อกอินใน Chrome ที่ให้ใช้ |
+| 1 | มีเว็บอื่นพูดถึงพร้อมลิงก์ (ลิสต์ "ขายที่ไหนดี") | car2gold carsbycash masterusedcar kdusedcar ใน toprankthailand · คุณพ้ง carsome motorist ใน KTC · thailovercars ใน itbelieve | ไม่มี | มากสุด | Claude ส่งเมล | ✅ ส่ง 3 เว็บ 26 ธ.ค. (Autospinn Autoinfo Checkraka) รอตอบ ตาม 5 ม.ค. |
 | 2 | โพสต์/เพจ Facebook ที่มีคำค้น+จังหวัด ติด Google เอง | 14/17 จังหวัด | เพจ 22K คน แต่โพสต์ล่าสุด 7 ธ.ค. | มาก | Claude โพสต์วันละ 1 | โพสต์เขียนแล้ว 7 วัน outreach/fb-posts.md · !! ติด: Facebook ไม่ได้ล็อกอินใน Chrome ที่ให้ใช้ |
 | 3 | รีวิวลูกค้าโชว์ | justcar 110 · kkcarbuyer 13 · 154car 5 · carsbuya 6 | FB 13 รีวิว แนะนำ 100% แต่ไม่เคยพูดบนเว็บ | มาก (ความเชื่อถือ + AI) | Claude + ทีมขอรีวิว | ✅ ขึ้นหน้าแรกกับหน้าเกี่ยวกับเรา 26 ธ.ค. · !! เพิ่มจำนวนต้องให้ทีมขอ |
 | 4 | หน้าติดไฟแนนซ์: เบอร์ขอยอดปิด | livemotorsale | ไม่มี + มีเนื้อหาซ้ำ 2 ส่วน | มาก (880/ด.) | Claude | ✅ 26 ธ.ค. ตัดซ้ำ + เบอร์ที่ตรวจจากไฟแนนซ์เอง + ประกาศ ธปท. |
