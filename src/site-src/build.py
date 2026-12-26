@@ -486,6 +486,9 @@ def extras():
         '<p><a href="/" style="color:#141414">กลับหน้าแรก ขายรถไว</a></p></div></body></html>')
 
 
+TH_MONTH = 'มกราคม กุมภาพันธ์ มีนาคม เมษายน พฤษภาคม มิถุนายน กรกฎาคม สิงหาคม กันยายน ตุลาคม พฤศจิกายน ธันวาคม'.split()
+
+
 def video_row(slug, page):
     """คลิปที่อยู่บนหน้าจริง → บอก Google ใน sitemap ด้วย (ข้อความชุดเดียวกับ VideoObject)"""
     v = provinces.VIDEO.get(slug); f = f'/video/rub-sue-rot-{slug}'
@@ -512,6 +515,11 @@ def image_sitemap():
             u = DOMAIN + src
             if u not in imgs: imgs.append(u)
         d = LM.date_of(db, v[0], html) if html else None   # วันที่ข้อความบนหน้าเปลี่ยนจริง (lastmod.py)
+        if d:   # วันที่ข้อความเปลี่ยนจริง โชว์ท้ายหน้าให้คน Google และ AI เห็น (อยู่หลัง footer จึงไม่นับในลายนิ้วมือ lastmod)
+            y, mo, da = d.split('-')
+            line = f'<p style="margin:0;padding:0 20px 24px;background:#121212;color:#A8A49B;font:400 14px/1.6 \'Noto Sans Thai\',sans-serif;text-align:center">อัปเดตข้อมูลหน้านี้ <time datetime="{d}">{int(da)} {TH_MONTH[int(mo) - 1]} {int(y) + 543}</time></p>'
+            mark = '<script type="application/json" id="dc-tpl">'; assert html.count(mark) == 1, f
+            open(f, 'w', encoding='utf-8').write(html.replace(mark, line + '\n' + mark))
         rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:20]) + video_row(v[0].strip('/'), html) + '</url>\n')
     for t in intl.T.values():   # หน้าอังกฤษ/จีน (intl.py)
         page = open(os.path.join(OUT, t['path'].strip('/'), 'index.html'), encoding='utf-8').read()
