@@ -3,7 +3,7 @@
   var isRoot = location.pathname === '/' || location.pathname === '/index.html';
   var liffState = new URLSearchParams(location.search).get('liff.state');   // LIFF app "kairodwai-web" เปิดมาที่ root พร้อม liff.state → ให้ SDK แปลงเป็น URL จริง (/?via=liff&…) เอง ห้าม redirect แทรก
   // ลิงก์เก่าจากปุ่มในไลน์ (index.html?v=9) และลิงก์ "ถ่ายรูปต่อ" (t=…) ส่งไปหน้าถ่ายรูป
-  if (isRoot && !liffState && /[?&](v=|t=)/.test(location.search)) { location.replace('/line/' + location.search); return; }
+  if (isRoot && !liffState && /[?&](v=|t=)/.test(location.search)) { var lg = /[?&]lang=(en|zh)\b/.exec(location.search); location.replace((lg ? '/' + lg[1] + '/photos/' : '/line/') + location.search); return; }
   var API = 'https://script.google.com/macros/s/AKfycbxNPhptcN66kGl4Bm6eiwsQSp-TrAnTsCn3GDosZFSn0Q5XYKdPozMqyXEBrHLWrxS_/exec';
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); });   // ลูกค้าไม่ต้องเห็นป๊อปอัป 'ติดตั้งแอป' — ทีมติดตั้งได้ที่ /app/
   var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid', 'gbraid', 'wbraid', 'ttclid'];   // gbraid/wbraid = รหัสคลิก Google บน iOS ที่ไม่มี gclid

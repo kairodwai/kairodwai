@@ -163,6 +163,7 @@ def common(body, full=None):
         body = body.replace('</footer>', foot + '</footer>', 1).replace('padding: 48px 20px 56px;', 'padding: 48px 20px 32px;', 1)
     body = body.replace('<a href="Portfolio.dc.html" style="color: #D6D3CC;">ผลงานรับซื้อ</a>', '<a href="Main.dc.html" style="color: #D6D3CC;">รับซื้อรถมือสอง ถึงบ้าน</a>\n<a href="Portfolio.dc.html" style="color: #D6D3CC;">ผลงานรับซื้อ</a>', 1)   # SEO 18 พ.ย. 69: ลิงก์ภายในทุกหน้ากลับหน้าแรกด้วยคำ "รับซื้อรถมือสอง"
     body = body.replace('<a href="Finance.dc.html" style="color: #D6D3CC;">คู่มือขายรถติดไฟแนนซ์</a>', '<a href="Price.dc.html" style="color: #D6D3CC;">ประเมินราคารถ ออนไลน์ฟรี</a>\n<a href="Finance.dc.html" style="color: #D6D3CC;">คู่มือขายรถติดไฟแนนซ์</a>', 1)   # ลิงก์ภายในไปหน้าประเมินราคา (ทุกหน้า)
+    body = body.replace('<a href="Privacy.dc.html" style="color: #D6D3CC;">นโยบายความเป็นส่วนตัว</a>', '<a href="Privacy.dc.html" style="color: #D6D3CC;">นโยบายความเป็นส่วนตัว</a>\n<a href="/en/" hreflang="en" lang="en" style="color: #D6D3CC;">Sell your car (English)</a>\n<a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" style="color: #D6D3CC;">在泰国卖车（中文）</a>', 1)   # 26 ธ.ค. หน้าอังกฤษ/จีน (intl.py)
     body = body.replace('รูปรถ 4 มุม เลขไมล์ หน้าเล่มทะเบียน ทีมแจ้งช่วงราคาภายใน [กี่ชั่วโมง]', 'ถ่ายรูปรถ 5 มุมผ่านเว็บ ทีมโทรกลับพร้อมราคาภายใน 5 นาที (8:00–20:00)')
     body = re.sub(r'<span[^>]*>ตัวอย่าง · รอรูปจริง</span>', '', body)
     body = body.replace('ส่งรูปทางไลน์ได้ 24 ชม.', 'ส่งข้อมูลผ่านไลน์ได้ 24 ชม.')

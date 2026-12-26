@@ -27,7 +27,7 @@ PAGES = {
                   'นโยบายความเป็นส่วนตัวของขายรถไว เราเก็บข้อมูลอะไร ใช้ทำอะไร เก็บนานแค่ไหน และคุณขอดูหรือขอลบข้อมูลของตัวเองได้อย่างไร'),
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import provinces, brands, guides
+import provinces, brands, guides, intl
 PAGES.update(brands.pages())      # หน้ายี่ห้อ (Brand = Toyota, Brand@<slug> = ยี่ห้ออื่น)
 PAGES.update(provinces.pages())
 PAGES.update(guides.pages())     # บทความคู่มือ /guide/<slug>/ (สร้างจาก Docs)   # หน้าจังหวัด (Province = เชียงใหม่, Province@<slug> = จังหวัดอื่น)
@@ -254,7 +254,7 @@ def page_html(name, helmet, tree, logic, prerender='', ld=''):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="{url}">{ROBOTS_NOINDEX if name in HIDDEN else ''}
+<link rel="canonical" href="{url}">{ROBOTS_NOINDEX if name in HIDDEN else ''}{chr(10) + intl.alternates().strip() if name == 'Main' else ''}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ขายรถไว">
 <meta property="og:title" content="{html.escape(title)}">
@@ -442,6 +442,9 @@ def extras():
              '- [เอกสารขายรถ โอนรถ](https://kairodwai.com/documents/)',
              '- [รถที่รับซื้อแล้ว (รูปส่งมอบจริง)](https://kairodwai.com/portfolio/)',
              '- [เกี่ยวกับเรา วิธีประเมิน เกณฑ์รับซื้อ](https://kairodwai.com/about/)', '',
+             '## Other languages',
+             '- [Sell your car in Thailand (English, for foreign owners)](https://kairodwai.com/en/)',
+             '- [在泰国卖车（中文）](https://kairodwai.com/zh/)', '',
              '## รับซื้อรถมือสองรายจังหวัด']
     for _h in provinces.HUBS:
         if _h['slug'] in provinces.HOLD_HUBS: continue
@@ -492,6 +495,9 @@ def image_sitemap():
             if u not in imgs: imgs.append(u)
         d = LM.date_of(db, v[0], html) if html else None   # วันที่ข้อความบนหน้าเปลี่ยนจริง (lastmod.py)
         rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:20]) + '</url>\n')
+    for t in intl.T.values():   # หน้าอังกฤษ/จีน (intl.py)
+        page = open(os.path.join(OUT, t['path'].strip('/'), 'index.html'), encoding='utf-8').read()
+        rows.append(f"  <url><loc>{DOMAIN + t['path']}</loc><lastmod>{LM.date_of(db, t['path'], page)}</lastmod></url>\n")
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + ''.join(rows) + '</urlset>\n')
     LM.save(db)
@@ -502,4 +508,5 @@ if __name__ == '__main__':
 
     sys.path.insert(0, HERE)
     main()
+    intl.build(OUT, open(os.path.join(OUT, 'line/index.html'), encoding='utf-8').read(), GTAG_LAZY, FONT_CSS, '<meta name="facebook-domain-verification" content="6qio2m0h19tu6rmc24q9r7ozlmnm6x" />')
     if '--prerender' in sys.argv: image_sitemap()
