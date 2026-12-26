@@ -17,6 +17,7 @@
 | 10 | รูปส่งมอบขึ้นเว็บ | เบลอแล้วขึ้นทุกวันที่มีรูปใหม่ | src/tools/blur_delivery.py | ทีมส่งรูป |
 | 11 | รีวิวลูกค้า | 13 รีวิวบนเพจ | competitor-gaps.md ข้อ 3 | ทีมขอรีวิว |
 | 13 | หน้าดูอันดับ (ติ๊ดเปิดดูเอง) | https://claude.ai/artifact/F5nfv1pTY4J5amqMhPw8ex | src/tools/rank_board.py + board/ อัปเดตทุกเสาร์หลังเก็บอันดับ | - |
+| 14 | Mos Hub หน้าเดียวรวม 25 Grams / ขายรถไว / PODM / MILÙLU | https://claude.ai/artifact/QQkR2qWREuQieFG4V4t7M2 | งาน "Hub : Daily update" ทุกวัน 08:11 อ่านไฟล์นี้กับ notes.md ไปลงแถว units/kairodwai · แชทนี้ทำงานจริงเสร็จให้อัปเดตแถวของขายรถไวด้วย (ArtifactData) ห้ามแตะแถวธุรกิจอื่น | - |
 | 12 | Bing Places | รอจดหมายรหัส | seo-queue.md | จดหมาย |
 
 **หยุด/ข้าม ห้ามไล่เอง:** แอด Meta · Google Business Profile · Apple Business · ChatGPT Business Hub · ราคารับซื้อบนเว็บ
