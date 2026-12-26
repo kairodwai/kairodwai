@@ -122,3 +122,15 @@
   document.addEventListener('input', calc);
   document.addEventListener('change', calc);
 })();
+
+/* "ถาม 3 ข้อนี้ก่อน" ในหน้าคู่มือ (sell.py ASK) — ฟังจาก document เหมือนเครื่องคิดเลข */
+(function () {
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-ask]'); if (!b) return;
+    var box = b.closest('.kr-ask');
+    b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    var on = [].slice.call(box.querySelectorAll('[aria-pressed=true]')), yes = on.filter(function (x) { return /y$/.test(x.getAttribute('data-ask')); }).length;
+    document.getElementById('kr-ask-r').textContent = on.length < 3 ? 'เหลืออีก ' + (3 - on.length) + ' ข้อ'
+      : yes === 3 ? 'ตอบชัดครบ 3 ข้อ คุยต่อได้' : 'ยังไม่ชัด ' + (3 - yes) + ' ข้อ ถามให้จบก่อนส่งมอบรถ';
+  });
+})();

@@ -17,6 +17,9 @@ CARS = ('<section><div style="max-width: 1120px; margin: 0 auto; padding: 56px 2
         '<h2 style="margin: 0; font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: clamp(26px, 3.5vw, 32px); line-height: 1.3; text-align: center;">รถที่รับซื้อล่าสุด</h2>{}'
         '<div style="display: flex; justify-content: center;"><a href="/portfolio/" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; box-sizing: border-box; border: 1px solid #141414; border-radius: 24px; color: #141414; text-decoration: none; font-weight: 500; font-size: 16px;">ดูผลงานรับซื้อทั้งหมด</a></div></div></section>')
 
+# 3 ข้อให้คนอ่านเช็กคนซื้อเอง (จาก Mos Hub: 25 Grams ทำในบทความ) — เป็นกลาง ใครตอบครบก็ได้ผลดีเหมือนกัน · กดแล้วทำงานใน site.js
+ASK = '<section class="kr-ask" aria-labelledby="kr-ask-h"><div><h2 id="kr-ask-h">จะขายให้ใคร ถาม 3 ข้อนี้ก่อน</h2><p>ใช้กับทุกเจ้าที่คุยอยู่ รวมถึงเราด้วย กดตามที่เขาตอบ</p><ol><li><div><strong>1. จ่ายเงินครบตอนไหน</strong><p>คำตอบที่ดีคือก่อนเซ็นโอนและก่อนรับรถไป</p></div><div class="kr-ask-b"><button type="button" data-ask="1y" aria-pressed="false">ตอบชัด</button><button type="button" data-ask="1n" aria-pressed="false">ไม่ชัด</button></div></li><li><div><strong>2. นอกจากราคารถ เราต้องจ่ายอะไรอีก</strong><p>ถามให้ครบทั้งค่าตรวจ ค่านัด ค่าโอน</p></div><div class="kr-ask-b"><button type="button" data-ask="2y" aria-pressed="false">ตอบชัด</button><button type="button" data-ask="2n" aria-pressed="false">ไม่ชัด</button></div></li><li><div><strong>3. ถ้ายังผ่อนไม่หมด ใครจัดการยอดปิด</strong><p>ถามว่าใครพาไป และใครเดินเรื่องโอนเล่ม</p></div><div class="kr-ask-b"><button type="button" data-ask="3y" aria-pressed="false">ตอบชัด</button><button type="button" data-ask="3n" aria-pressed="false">ไม่ชัด</button></div></li></ol><p id="kr-ask-r" role="status">ยังไม่ได้กดสักข้อ</p><div class="kr-ask-us"><strong>ขายรถไวตอบ 3 ข้อนี้ว่า</strong><p>ตรวจสภาพเสร็จ รับเงินทันที ประเมินราคาฟรี ทีมไปดูรถถึงที่ฟรี ส่วนค่าโอนผู้ขายจ่ายตามยอดจริงที่ขนส่ง ถ้ายังผ่อนอยู่ ทีมพาไปปิดยอดและเดินเรื่องโอนให้</p></div></div></section>'
+
 
 def _cut(s, a, b):
     i = s.index(a); return s[i:s.index(b, i) + len(b)]
@@ -55,4 +58,4 @@ def wrap(name, body, full):
         x = re.search(r'<a href="[^"]*"[^>]*>เช็คราคารถของคุณ</a>', body[:a]); assert x, 'finance cta'
         c = CTA.format('ผ่อนอยู่ จะเหลือเงินเท่าไหร่')
         body = body[:x.start()] + c + body[x.end():]; a += len(c) - (x.end() - x.start()); b += len(c) - (x.end() - x.start())
-    return body[:a] + steps + cars + band + body[b:], MAIN['logic']
+    return body[:a] + ASK + steps + cars + band + body[b:], MAIN['logic']

@@ -224,6 +224,15 @@ SHEET_CSS = ('.kr-ov{position:fixed;inset:0;background:rgba(20,20,20,.55);z-inde
     '@keyframes krPop{from{transform:translate(-50%,-50%) scale(.96);opacity:0}to{transform:translate(-50%,-50%);opacity:1}}'
     '@keyframes krFade{from{opacity:0}}'
     '@media(prefers-reduced-motion:reduce){.kr-ov,.kr-sheet{animation:none}}'
+    '.kr-ask>div{max-width:760px;margin:0 auto;padding:56px 20px;display:flex;flex-direction:column;gap:16px}'
+    ".kr-ask h2{margin:0;font-family:'Kanit',sans-serif;font-weight:600;font-size:clamp(26px,3.5vw,32px);line-height:1.3;text-align:center}"
+    '.kr-ask p{margin:0;font-size:16px;line-height:1.6;color:#3D3B37}.kr-ask h2+p{text-align:center}'
+    '.kr-ask ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}'
+    '.kr-ask li,.kr-ask-us{background:#FFFFFF;border:1px solid #DEDBD3;border-radius:16px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}'
+    '.kr-ask li>div:first-child{flex:1 1 300px}.kr-ask strong{font-weight:600;font-size:17px;line-height:1.5}'
+    '.kr-ask-b{display:flex;gap:8px;flex:0 1 220px}.kr-ask-b button{flex:1 1 0;height:44px;padding:0 12px;border:1px solid #141414;border-radius:22px;background:#FFFFFF;color:#141414;font:500 16px "Noto Sans Thai",sans-serif;white-space:nowrap;cursor:pointer}'
+    '.kr-ask-b button[aria-pressed=true]{background:#141414;color:#FFFFFF}'
+    '#kr-ask-r{font-weight:600;color:#141414;text-align:center}.kr-ask-us{flex-direction:column;align-items:flex-start;gap:4px}'
     '.via-liff .kr-line{display:none!important}')   # เปิดในไลน์ (LIFF): เป็นเพื่อนกันแล้ว ไม่ต้องมีปุ่มแอดไลน์
 
 
@@ -255,12 +264,13 @@ def page_html(name, helmet, tree, logic, prerender='', ld=''):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}">{ROBOTS_NOINDEX if name in HIDDEN else ''}{chr(10) + intl.alternates().strip() if name == 'Main' else ''}
-<meta property="og:type" content="website">
+<meta property="og:type" content="{'article' if name.startswith('Docs@') and guides.BY[name[5:]].get('article', True) else 'website'}">
 <meta property="og:site_name" content="ขายรถไว">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{DOMAIN}/img/{og_img(name)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F4F0">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -293,7 +303,7 @@ def json_ld(name, pre_html):
     url = DOMAIN + path
     org = {'@type': 'Organization', '@id': DOMAIN + '/#org', 'name': 'ขายรถไว', 'alternateName': 'Kairodwai', 'url': DOMAIN + '/',
            'logo': DOMAIN + '/icon-512.png', 'areaServed': {'@type': 'Country', 'name': 'Thailand'},
-           'telephone': '+66914922662', 'sameAs': ['https://www.facebook.com/Kairodwai', 'https://line.me/R/ti/p/@kairodwai', 'https://www.instagram.com/kairodwai/', 'https://www.youtube.com/@kairodwai', 'https://www.tiktok.com/@kairodwai']}   # โปรไฟล์ทางการของแบรนด์ (Google/AI เชื่อมว่าเป็นธุรกิจเดียวกัน)
+           'telephone': '+66914922662', 'contactPoint': {'@type': 'ContactPoint', 'telephone': '+66914922662', 'contactType': 'customer service', 'areaServed': 'TH', 'availableLanguage': ['th', 'en', 'zh']}, 'sameAs': ['https://www.facebook.com/Kairodwai', 'https://line.me/R/ti/p/@kairodwai', 'https://www.instagram.com/kairodwai/', 'https://www.youtube.com/@kairodwai', 'https://www.tiktok.com/@kairodwai']}   # โปรไฟล์ทางการของแบรนด์ (Google/AI เชื่อมว่าเป็นธุรกิจเดียวกัน)
     g = [org, {'@type': 'WebSite', '@id': DOMAIN + '/#site', 'url': DOMAIN + '/', 'name': 'ขายรถไว', 'inLanguage': 'th', 'publisher': {'@id': DOMAIN + '/#org'}},
          {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'inLanguage': 'th', 'isPartOf': {'@id': DOMAIN + '/#site'}}]
     base = name.split('@')[0]
@@ -476,6 +486,14 @@ def extras():
         '<p><a href="/" style="color:#141414">กลับหน้าแรก ขายรถไว</a></p></div></body></html>')
 
 
+def video_row(slug, page):
+    """คลิปที่อยู่บนหน้าจริง → บอก Google ใน sitemap ด้วย (ข้อความชุดเดียวกับ VideoObject)"""
+    v = provinces.VIDEO.get(slug); f = f'/video/rub-sue-rot-{slug}'
+    if not v or f + '.mp4' not in page: return ''
+    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}.jpg</video:thumbnail_loc><video:title>{html.escape(v["h"])}</video:title><video:description>{html.escape(v["p"])}</video:description>'
+            f'<video:content_loc>{DOMAIN}{f}.mp4</video:content_loc><video:duration>{v["sec"]}</video:duration><video:publication_date>2026-12-23T21:00:00+07:00</video:publication_date></video:video>')
+
+
 def image_sitemap():
     """SEO 5 ธ.ค. 69 (Moss อยากติดกล่อง Images ใน Google): sitemap ใส่รูปของแต่ละหน้า (image:image) — รูปปก og ที่มีคำค้นบนรูป + รูปส่งมอบจริงที่โชว์บนหน้า
     อ่านจาก HTML รอบ --prerender = รูปที่คนเห็นจริงบนหน้าเท่านั้น"""
@@ -494,12 +512,12 @@ def image_sitemap():
             u = DOMAIN + src
             if u not in imgs: imgs.append(u)
         d = LM.date_of(db, v[0], html) if html else None   # วันที่ข้อความบนหน้าเปลี่ยนจริง (lastmod.py)
-        rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:20]) + '</url>\n')
+        rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:20]) + video_row(v[0].strip('/'), html) + '</url>\n')
     for t in intl.T.values():   # หน้าอังกฤษ/จีน (intl.py)
         page = open(os.path.join(OUT, t['path'].strip('/'), 'index.html'), encoding='utf-8').read()
         rows.append(f"  <url><loc>{DOMAIN + t['path']}</loc><lastmod>{LM.date_of(db, t['path'], page)}</lastmod></url>\n")
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + ''.join(rows) + '</urlset>\n')
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + ''.join(rows) + '</urlset>\n')
     LM.save(db)
 
 

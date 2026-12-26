@@ -133,6 +133,7 @@ def page(k, gtag, fonts, vfy):
 <meta property="og:description" content="{e(t['desc'])}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{D}/img/{og}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F4F0">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
