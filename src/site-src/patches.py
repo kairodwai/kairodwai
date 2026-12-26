@@ -344,6 +344,7 @@ def apply(name, body, logic, full=None):
         recent = ('<section aria-labelledby="recent-h" style="max-width: 1120px; margin: 0 auto; padding: 0 20px; display: flex; flex-direction: column; gap: 20px;">'
                   '<div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center;">'
                   '<h2 id="recent-h" style="margin: 0; font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: clamp(28px, 3.5vw, 36px);">รถที่รับซื้อล่าสุด</h2>'
+                  '<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3D3B37;">13 คนที่รีวิวบน <a href="https://www.facebook.com/Kairodwai/reviews" rel="noopener" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">เพจ Facebook ขายรถไว</a> กดแนะนำทั้งหมด (ธ.ค. 2569)</p>'
                   '</div>'
                   + portfolio.grid(portfolio.CARS[:6], 'h3')
                   + '<a href="/portfolio/" style="align-self: center; display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border: 1px solid #141414; border-radius: 24px; text-decoration: none; color: #141414; font-weight: 500; font-size: 16px;">ดูผลงานรับซื้อทั้ง ' + str(len(portfolio.CARS)) + ' คัน</a></section>\n')
@@ -418,11 +419,21 @@ def apply(name, body, logic, full=None):
             + GRID.format(CARD.format('ผ่อนไปไม่เกิน 1 ใน 3', 'ส่วนลดอย่างน้อย 60% ของดอกเบี้ยที่ยังไม่ถึงกำหนด')
                           + CARD.format('ผ่อนไปเกิน 1 ใน 3 แต่ไม่ถึง 2 ใน 3', 'ส่วนลดอย่างน้อย 70% ของดอกเบี้ยที่ยังไม่ถึงกำหนด')
                           + CARD.format('ผ่อนไปตั้งแต่ 2 ใน 3', 'ส่วนลดดอกเบี้ยที่ยังไม่ถึงกำหนดทั้งหมด'))
-            + P.format('สัญญาที่ทำก่อนวันนั้นใช้เงื่อนไขเดิมตามสัญญา ยอดปิดจริงขอได้จากไฟแนนซ์ของคุณ ขายกับเรา ทีมเช็คยอดปิดกับไฟแนนซ์ให้ก่อนเสนอราคา')
-            + '<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #55534E;">ข้อมูลอ้างอิง: ประกาศคณะกรรมการว่าด้วยสัญญา (สคบ.) เรื่องให้ธุรกิจให้เช่าซื้อรถยนต์และรถจักรยานยนต์เป็นธุรกิจที่ควบคุมสัญญา พ.ศ. 2565 · ปรับปรุงล่าสุด พฤศจิกายน 2569</p>')
+            + P.format('สัญญาที่ทำก่อนวันนั้นใช้เงื่อนไขเดิมตามสัญญา บางเจ้าเริ่มใช้ก่อนวันบังคับ เช่น ทีทีบี ไดรฟ์ ใช้กับสัญญาตั้งแต่ 21 พฤศจิกายน 2565 และลีสซิ่งกสิกรไทยตั้งแต่ 22 พฤศจิกายน 2565 (ลูกค้าบุคคลธรรมดา) ถ้าสัญญาคุณอยู่ช่วงปลายปี 2565 ให้ถามไฟแนนซ์ว่าเข้าเกณฑ์ไหน')
+            + '<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #55534E;">ข้อมูลอ้างอิง: ประกาศคณะกรรมการว่าด้วยสัญญา (สคบ.) เรื่องให้ธุรกิจให้เช่าซื้อรถยนต์และรถจักรยานยนต์เป็นธุรกิจที่ควบคุมสัญญา พ.ศ. 2565 · เอกสารสินเชื่อเช่าซื้อของทีทีบี · ข่าวลีสซิ่งกสิกรไทย (ไทยรัฐ พ.ย. 2565) · ปรับปรุงล่าสุด ธันวาคม 2569</p>')
         faq_h = '<section style=""><div style="max-width: 1120px; margin: 0 auto; padding: 56px 20px; display: flex; flex-direction: column; gap: 24px;"><h2 style="margin: 0; font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: clamp(26px, 3.5vw, 32px); line-height: 1.3; ">คำถามเรื่องขายรถติดไฟแนนซ์</h2>'
         assert body.count(faq_h) == 1, 'finance faq anchor'
-        body = body.replace(faq_h, down + close + faq_h)
+        # 26 ธ.ค. 69: ตัดส่วนซ้ำ (ขายดาวน์/ส่วนลดปิดก่อนกำหนด) ออกจาก Finance.dc.html แล้วเพิ่มช่องทางขอยอดปิด — เบอร์จากเอกสาร/หน้าเว็บของไฟแนนซ์เองเท่านั้น
+        payoff = SEC.format(bg='', h='<span style="white-space: nowrap;">เช็คยอดปิดไฟแนนซ์</span> <span style="white-space: nowrap;">โทรที่ไหน ถามอะไร</span>',
+            body=P.format('ยอดปิดบัญชีไม่ใช่ค่างวดคูณงวดที่เหลือ เพราะต้องหักส่วนลดดอกเบี้ย และเปลี่ยนตามวันที่ปิดจริง เตรียมเลขที่สัญญากับเลขบัตรประชาชนของคนในสัญญาไว้ แล้วติดต่อไฟแนนซ์ของคุณ')
+            + GRID.format(CARD.format('ทีทีบี ไดรฟ์ (ttb drive)', 'โทร 1428 หรือปิดบัญชีเองในแอป ttb touch: บัญชี > สินเชื่อ > เลือกสัญญารถ > บริการอื่น > ปิดบัญชี')
+                          + CARD.format('ลีสซิ่งกสิกรไทย (KLeasing)', 'โทร 02-696-9999 วันจันทร์ถึงเสาร์ 8:30–17:30')
+                          + CARD.format('โตโยต้า ลีสซิ่ง', 'โทร 1486 Toyota Contact Center')
+                          + CARD.format('ทิสโก้', 'โทร 02-633-6000 หรือ 02-080-6000')
+                          + CARD.format('ไฟแนนซ์เจ้าอื่น', 'ดูเบอร์บนใบเสร็จค่างวดหรือในแอปของไฟแนนซ์ อย่าโทรเบอร์ที่มีคนส่งมาในแชท'))
+            + P.format('ถาม 4 เรื่องให้ครบในสายเดียว: ยอดปิดของวันที่จะขายและใช้ได้ถึงวันไหน ส่วนลดดอกเบี้ยคิดให้กี่เปอร์เซ็นต์ มีค่าธรรมเนียมหรือค่างวดค้างอะไรอีก และปิดแล้วได้เล่มทะเบียนกับชุดโอนเมื่อไหร่ ได้ตัวเลขมาแล้วเอาไปลบจากราคาที่มีคนเสนอซื้อ ก็รู้เลยว่าเหลือถึงมือเท่าไหร่')
+            + '<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #55534E;">เบอร์จากหน้าเว็บและเอกสารของไฟแนนซ์แต่ละเจ้า ตรวจเมื่อ 26 ธันวาคม 2569 ขายกับเรา ทีมเช็คยอดปิดให้ก่อนเสนอราคา</p>')
+        body = body.replace(faq_h, down + close + payoff + faq_h)
     if name not in ('Main', 'Price', 'Brand', 'Province'):
         return body, logic
     m = re.search(r'(<svg[^>]*>(?:(?!</svg>).)*</svg>)\s*<span>แอดไลน์', body, re.S)   # โลโก้ LINE จากดีไซน์ (ก่อนตัดการ์ดขอบคุณ)

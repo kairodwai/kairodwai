@@ -1,0 +1,689 @@
+{
+ "date": "2026-12-26",
+ "note": "Google hl=th gl=th pws=0 หน้าแรก (Chrome ล็อกอิน) หยุดที่ 38/47 คำเพราะ captcha ขาด: mg porsche mazda nissan hyundai audi byd lexus mitsubishi",
+ "queries": {
+  "รับซื้อรถ": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "Car2gold",
+    "VKK Very Good รับซื้อ-ขายรถ ปิดจบง่าย จ่ายทันที"
+   ],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "kdusedcar.com/",
+    "autovilla.co.th/ขายรถกับเรา",
+    "154car.com/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "justcar.co.th/buy-used-car-high-price/",
+    "motorist.co.th/sell-car"
+   ]
+  },
+  "รับซื้อรถมือสอง": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "Car2gold",
+    "VKK Very Good รับซื้อ-ขายรถ ปิดจบง่าย จ่ายทันที"
+   ],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "154car.com/",
+    "autovilla.co.th/ขายรถกับเรา",
+    "justcar.co.th/buy-used-car-high-price/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "masterusedcar.com/th/ขายรถ/",
+    "tcc-rodban.com/รับซื้อรถ/"
+   ]
+  },
+  "ขายรถ": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "Car2gold",
+    "ซื้อ-ขาย รถมือสอง Peauto",
+    "Auto2Car.com"
+   ],
+   "organic": [
+    "taladrod.com/",
+    "one2car.com/",
+    "carsome.co.th/sell-car",
+    "motorist.co.th/",
+    "gurumalist.com/",
+    "facebook.com/Justcarthailand/",
+    "roddonjai.com/",
+    "xn--42cg9a5b4h6d.com/ฝากขายรถยนต์/"
+   ]
+  },
+  "อยากขายรถ": {
+   "ai": true,
+   "video": 3,
+   "maps": [],
+   "organic": [
+    "taladrod.com/",
+    "carsome.co.th/sell-car",
+    "pantip.com/topic/42939989",
+    "one2car.com/",
+    "carro.co/th/th/sell",
+    "warintorntrading.co.th/where-to-sell-used-car/",
+    "iknowname.com/how-to-prepare-sale-auto/",
+    "taladrod.com/w40/home/"
+   ]
+  },
+  "ตีราคารถ": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "taladrod.com/w40/icar/schmktprc.aspx",
+    "roddonjai.com/service/bluebook",
+    "facebook.com/secondhandcarcash/",
+    "dlt-inspection.info/dlt/news/price.html",
+    "krungsrimarket.cjdataservice.com/usedcar",
+    "carsome.co.th/sell-car",
+    "motorist.co.th/car-valuation",
+    "tidlor.com/th/loan/calculator",
+    "gurumalist.com/"
+   ]
+  },
+  "ประเมินราคารถ": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "taladrod.com/w40/icar/schmktprc.aspx",
+    "dlt-inspection.info/dlt/news/price.html",
+    "tidlor.com/th/loan/calculator",
+    "krungsrimarket.cjdataservice.com/usedcar",
+    "roddonjai.com/service/bluebook",
+    "motorist.co.th/car-valuation",
+    "carsome.co.th/sell-car",
+    "car4cash.com/vehicle-select",
+    "dlt-inspection.info/cost/frmOutlist.php"
+   ]
+  },
+  "เช็คราคารถมือสอง": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "taladrod.com/w40/icar/schmktprc.aspx",
+    "m.taladrod.com/car/check-price.aspx",
+    "krungsrimarket.cjdataservice.com/usedcar",
+    "roddonjai.com/service/bluebook-search-result",
+    "gurumalist.com/",
+    "motorist.co.th/used-cars",
+    "roddonjai.com/service/bluebook",
+    "toyotasure.com/home/used-car",
+    "carsome.co.th/sell-car"
+   ]
+  },
+  "รับซื้อรถถึงบ้าน": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "154car.com/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "autovilla.co.th/ขายรถกับเรา",
+    "justcar.co.th/buy-used-car-high-price/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "facebook.com/TheExclusiveMotors/posts/เต็นท์เรารับซื้อรถ-พร้",
+    "tcc-rodban.com/รับซื้อรถ/"
+   ]
+  },
+  "รับซื้อรถใกล้ฉัน": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "Car2gold",
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "VKK Very Good รับซื้อ-ขายรถ ปิดจบง่าย จ่ายทันที"
+   ],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "154car.com/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "goodcarrodzing.com/listing/รับซื้อรถบ้าน-กทม-รถแต่ง/",
+    "xn--12clbn9cjp2bwqce2gtbdb3d9fe0a3o8g.com/catalog/item/รับซื้อรถมือสอง-กรุงเทพ-EcjAopK",
+    "autovilla.co.th/ขายรถกับเรา"
+   ]
+  },
+  "รับซื้อรถมือสองใกล้ฉัน": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "Car2gold",
+    "VKK Very Good รับซื้อ-ขายรถ ปิดจบง่าย จ่ายทันที"
+   ],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "154car.com/",
+    "autovilla.co.th/ขายรถกับเรา",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "justcar.co.th/buy-used-car-high-price/",
+    "facebook.com/Kaew168/"
+   ]
+  },
+  "รับซื้อรถยนต์มือสอง": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "Car2gold",
+    "Mesiri Auto Trade เต็นท์รถมือสอง รับซื้อรถยนต์มือสองราคาดี"
+   ],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "154car.com/",
+    "autovilla.co.th/ขายรถกับเรา",
+    "justcar.co.th/buy-used-car-high-price/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "tcc-rodban.com/รับซื้อรถ/",
+    "kdusedcar.com/"
+   ]
+  },
+  "รับซื้อรถเก่า": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "car2gold.com/buy-cars-old/",
+    "facebook.com/sununcar/",
+    "sununcar.com/",
+    "xn--12ca2aa0dgq2brwe1g6a5cth8eza92a.com/",
+    "xn--42cfbn9cwa5cmcd9ed5adb9c2ab7fe5c3w.com/",
+    "facebook.com/100090286566322/posts/รับซื้อรถเก่า-ยิ่งเก่ายิ่",
+    "car2gold.com/",
+    "quinl.com/th/สินค้า/รับซื้อรถเก่าให้ราคาสูง+ซากรถ+50946.h",
+    "facebook.com/groups/1576166552571299/"
+   ]
+  },
+  "รับซื้อรถราคาสูง": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "Car2gold",
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "รับซื้อรถมือสอง ให้ราคาสูง Carsbycash"
+   ],
+   "organic": [
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "justcar.co.th/buy-used-car-high-price/",
+    "154car.com/",
+    "tcc-rodban.com/รับซื้อรถ/",
+    "motorist.co.th/sell-car",
+    "kdusedcar.com/"
+   ]
+  },
+  "รับซื้อรถติดไฟแนนซ์": {
+   "ai": true,
+   "video": 1,
+   "maps": [],
+   "organic": [
+    "xn--42cg9a5b4h6d.com/รับซื้อรถยนต์มือสองติดไฟแนนซ์ทุกรุ่น/",
+    "livemotorsale.com/รับซื้อรถติดไฟแนนซ์",
+    "facebook.com/Justcarthailand/posts/ติดไฟแนนซ์อยู่ขายรถได้ไหม",
+    "mgoodprice.com/รับซื้อรถยนต์-ติดไฟแนนซ์",
+    "facebook.com/rmausedcars/videos/รับซื้อรถยนต์มือสองทุกรุ่นให",
+    "154car.com/",
+    "pantip.com/topic/38769830",
+    "car2gold.com/",
+    "autovilla.co.th/ขายรถกับเรา"
+   ]
+  },
+  "ขายรถติดไฟแนนซ์": {
+   "ai": true,
+   "video": 1,
+   "maps": [],
+   "organic": [
+    "facebook.com/Justcarthailand/posts/ติดไฟแนนซ์อยู่ขายรถได้ไหม",
+    "ttbbank.com/th/fin-tips/detail/can-you-sell-car-still-runni",
+    "kitsadagoodcar.com/news/ขายรถติดไฟแนนซ์ให้เต็นท์รถ-ทำได้ไหม-อัปเดต",
+    "mikecar.co.th/article/detail/377",
+    "tidlor.com/th/article/financial/debt-management/sell-finan",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถยนต์มือสองติดไฟแนนซ์ทุกรุ่น/",
+    "sawad.co.th/article/sell-financed-car-legal-guide",
+    "pantip.com/topic/36996663",
+    "tiktok.com/@autofun442/video/7264530423580052742"
+   ]
+  },
+  "ขายรถที่ไหนดี": {
+   "ai": true,
+   "video": 1,
+   "maps": [],
+   "organic": [
+    "ktc.co.th/article/auto/car/places-to-sell-second-hand-car",
+    "pantip.com/topic/42939989",
+    "taladrod.com/",
+    "carsome.co.th/sell-car",
+    "facebook.com/one2auto/videos/อยากขายรถ-ได้ราคาดี-ปลอดภัย-100",
+    "warintorntrading.co.th/where-to-sell-used-car/",
+    "facebook.com/groups/395496421413046/posts/1720700595559282/",
+    "rodpromptkai.com/news-detail/where-to-sell-used-car",
+    "car2gold.com/"
+   ]
+  },
+  "ขายรถด่วน": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "taladrod.com/",
+    "facebook.com/groups/466982883484793/",
+    "carro.co/th/th/sell",
+    "justcar.co.th/sell-car-urgent/",
+    "xn--42cg9a5b4h6d.com/ต้องการขายรถด่วน/",
+    "rodpromptkai.com/",
+    "car2gold.com/",
+    "facebook.com/groups/1308288972598347/"
+   ]
+  },
+  "รับซื้อรถมือสอง กรุงเทพ": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รับซื้อรถมือ2(หนานเมือง)",
+    "Car2gold",
+    "รับซื้อรถมือสอง ให้ราคาสูง Carsbycash"
+   ],
+   "organic": [
+    "car2gold.com/",
+    "facebook.com/carsbuya/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสองราคาสูง/",
+    "autovilla.co.th/ขายรถกับเรา",
+    "154car.com/",
+    "justcar.co.th/buy-used-car-high-price/",
+    "tcc-rodban.com/รับซื้อรถ/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "xn--12clbn9cjp2bwqce2gtbdb3d9fe0a3o8g.com/catalog/item/รับซื้อรถมือสอง-กรุงเทพ-EcjAopK"
+   ]
+  },
+  "รับซื้อรถมือสอง ชลบุรี": {
+   "ai": true,
+   "video": 3,
+   "maps": [
+    "พอลออโต้คาร์ รับซื้อรถยนต์และที่ดิน",
+    "เมืองชล ยูสคาร์ MC USED CAR รถมือสอง ออกง่ายทุกอาชีพ",
+    "โตรถดี"
+   ],
+   "organic": [
+    "facebook.com/UsedcarchonburiByChome/",
+    "facebook.com/Mybestcars/",
+    "goodcarrodzing.com/listing/รับซื้อรถชลบุรี/",
+    "kairodwai.com/chonburi/",
+    "carsbycash.com/",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/chonburi/index.html",
+    "ennxo.com/product/1237889",
+    "justcar.co.th/รับซื้อรถมือสองชลบุรี/"
+   ]
+  },
+  "รับซื้อรถมือสอง พัทยา": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "ไมค์ คาร์ แกลเลอรี่ รถมือสอง พัทยา ชลบุรี MIKE CAR GALLERY",
+    "Zunn Auto Center Pattaya",
+    "ร้านรับซื้อรถมือสองทุกรุ่นใหญ่ที่สุดในพัทยา"
+   ],
+   "organic": [
+    "facebook.com/groups/2695461254112434/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-พัทยา-โท/",
+    "facebook.com/p/รับซื้อรถมอเตอร์ไซค์มือสอง-ชลบุรี-ระยอง-พัทยา",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/putaya/index.html",
+    "kairodwai.com/chonburi/",
+    "facebook.com/groups/houseforrentpattaya/posts/28436298429342",
+    "ennxo.com/product/1237962",
+    "quick-cars.com/th/",
+    "yellowpages.co.th/ypsearch"
+   ]
+  },
+  "รับซื้อรถมือสอง ระยอง": {
+   "ai": true,
+   "video": 1,
+   "maps": [
+    "รับซื้อรถมือสอง รับซื้อรถถึงบ้าน",
+    "เฮงเฮง เต็นท์รถระยอง (รถมือสองระยอง)",
+    "รถมือสอง บุญชัยยะ ระยอง"
+   ],
+   "organic": [
+    "facebook.com/p/รับซื้อรถมือสอง-ระยอง-รับซื้อรถติดไฟแนนซ์-100",
+    "facebook.com/p/วุ้นระยอง-รับซื้อรถมือสองภาคตะวันออก-61556485",
+    "justcar.co.th/รับซื้อรถมือสองระยอง/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-ระยอง-โท/",
+    "rabcukongkao.lnwshop.com/category/64/klang/Rayong",
+    "ennxo.com/product/1237884",
+    "facebook.com/p/รับซื้อรถมือสอง-ให้ราคาสูง-พร้อมจบปิดบัญชี-by",
+    "thailovercars.com/pickup/ระยอง"
+   ]
+  },
+  "รับซื้อรถมือสอง สระบุรี": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "เฉลิมชัย รถบ้าน",
+    "ธนดล USE CAR CENTER",
+    "แสงอรุณออโต้คาร์ สระบุรี"
+   ],
+   "organic": [
+    "facebook.com/groups/mysaraburi/posts/2380116572738506/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-สระบุรี/",
+    "facebook.com/p/รถบ้าน-K-Auto-Car-สระบุรี-61564909504619/",
+    "thailovercars.com/service-area/155",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/saraburi/index.html",
+    "pantip.com/topic/44051627",
+    "facebook.com/p/ซื้อขายรถมือสองทุกชนิดสระบุรีBySPN-1000636366",
+    "kairodwai.com/saraburi/",
+    "xn--12cb0a8bfr8cica7htc4cya8v.com/รับซื้อรถมือสองสระบุรี/"
+   ]
+  },
+  "รับซื้อรถมือสอง โคราช": {
+   "ai": true,
+   "video": 2,
+   "maps": [
+    "แก้วอนง รถบ้านมือสอง",
+    "ตี๋100เดียว รถมือสอง โคราช",
+    "บริษัท สมพงค์ยนตรการ จำกัด"
+   ],
+   "organic": [
+    "facebook.com/sompotkoratcarcenterpage/posts/รับซื้อรถยนต์ทุก",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-โคราช-โท/",
+    "kairodwai.com/korat/",
+    "tiktok.com/tag/รับซื้อรถโคราช",
+    "sompongyontakan.com/",
+    "facebook.com/sompongyontakan/",
+    "market.kapook.com/view-62c92ef45000002",
+    "pantip.com/topic/43956467",
+    "facebook.com/keawanong2001/videos/ขายรถให้ได้ราคา-ทำยังไง-เเ"
+   ]
+  },
+  "รับซื้อรถมือสอง ขอนแก่น": {
+   "ai": true,
+   "video": 1,
+   "maps": [
+    "ขอนแก่นยานยนต์ รับซื้อขายรถยนต์ KhonkaenYanyont Premium Used Car Certified",
+    "NIG Premium Cars รับซื้อ-ขายรถยนต์มือสอง เต็นท์รถมือสองจังหวัดขอนแก่น",
+    "สามเหลี่ยมออโต้ ขอนแก่น"
+   ],
+   "organic": [
+    "facebook.com/kkcarbuyer/",
+    "facebook.com/sathapornthawee4289/",
+    "slmkk.com/sell",
+    "thailovercars.com/pickup/ขอนแก่น",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/khonkaen/index.html",
+    "rabcukongkao.lnwshop.com/",
+    "facebook.com/ToyotaSureKhonkaen/videos/จะขายรถในขอนแก่น-มาเช",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-ขอนแก่น/",
+    "pantip.com/topic/43944775"
+   ]
+  },
+  "รับซื้อรถมือสอง อุบล": {
+   "ai": true,
+   "video": 1,
+   "maps": [],
+   "organic": [
+    "facebook.com/p/หจกศักดิ์สิทธิ์การรถยนต์-อุบลราชธานี-10008065",
+    "facebook.com/groups/776054957597636/posts/1255693379633789/",
+    "kairodwai.com/ubon/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-อุบล-โทร/",
+    "justcar.co.th/รับซื้อรถมือสองอุบลราชธานี/",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/ubon/index.html",
+    "thailovercars.com/pickup/อุบลราชธานี"
+   ]
+  },
+  "รับซื้อรถมือสอง เชียงใหม่": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "A.K.CAR (สำนักงานใหญ่) รถมือสองเชียงใหม่ รถภาคเหนือ",
+    "รับซื้อรถยนต์มือสองเชียงใหม่ BY CNรถสวยเชียงใหม่",
+    "ศิริพรธุรกิจยนต์ เชียงใหม่"
+   ],
+   "organic": [
+    "facebook.com/CNusedcar/",
+    "chiangmaiusedcar.com/sell-car",
+    "facebook.com/p/เฮียรบ-เจ๊อ๋อย-รับซื้อ-ขายรถยนต์มือสองเชียงให",
+    "siam.rent/th/รับซื้อรถมือสอง-เชียงให/",
+    "xn--12cqe8brb6dcu0fxbi5e9ildg.com/used-car-buying-chiang-mai/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-เชียงให/",
+    "expatautocm.com/การบริการ-ของรถยนต์/ขาย-รถยนต์-ของคุณ/",
+    "cm2cars.com/",
+    "facebook.com/cmgoodcar/"
+   ]
+  },
+  "รับซื้อรถมือสอง เชียงราย": {
+   "ai": true,
+   "video": 1,
+   "maps": [
+    "รถมือสองเชียงราย สินทรัพย์นคร",
+    "รถมือสองเชียงราย เอเคคาร์",
+    "รถมือสองเชียงราย โชคเจริญออโต้"
+   ],
+   "organic": [
+    "facebook.com/p/รับซื้อรถยนต์มือสองเชียงราย-อ๊อด-วาโยคาร์เซ็น",
+    "justcar.co.th/รับซื้อรถมือสองเชียงราย/",
+    "facebook.com/obypassyon/",
+    "goodcarrodzing.com/listing/รับซื้อรถเชียงราย-รับซื/",
+    "thailovercars.com/service-area/170",
+    "pantip.com/topic/44164026",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/chaingray/index.html",
+    "market.kapook.com/view-612d5490e000004"
+   ]
+  },
+  "รับซื้อรถมือสอง พิษณุโลก": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "สันติรวมรถพิษณุโลก รถมือสอง",
+    "Mike Good Cars 999",
+    "แสงอรุณออโต้คาร์ พิษณุโลก"
+   ],
+   "organic": [
+    "facebook.com/p/Carreno-Used-Car-รับซื้อ-ขาย-รถยนต์มือสอง-พิษ",
+    "facebook.com/p/รับซื้อซากรถยนต์เก่าทุกสภาพทุกชนิดพิษณุโลก-10",
+    "facebook.com/Mikegoodcars/posts/รับซื้อรถบ้าน-รับแลกทั่วไทย-",
+    "pantip.com/topic/44186724",
+    "kairodwai.com/phitsanulok/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-พิษณุโล/",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/pislok/index.html",
+    "thailovercars.com/service-area/135",
+    "facebook.com/groups/pitlokshop/posts/29644611945200900/"
+   ]
+  },
+  "รับซื้อรถมือสอง อยุธยา": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รถมือสอง นิคมเจริญยนต์",
+    "รถมือสอง ตี๋100เดียว โรจนะ ออโต้คาร์",
+    "ตี๋100เดียว อยุธยา"
+   ],
+   "organic": [
+    "facebook.com/iamcar6658/",
+    "justcar.co.th/รับซื้อรถมือสองพระนครศรีอยุธยา/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-อยุธยา-โ/",
+    "facebook.com/groups/720812944672480/",
+    "pantip.com/topic/30822516",
+    "iambuyusedcar.com/",
+    "facebook.com/TheMossService/",
+    "junk2cashthailand.com/category/103/buy-old-car/central/ayutthaya",
+    "facebook.com/apmcar2/posts/ส่งต่อรถราคาโครตดีรถเทิร์นจากลูกค"
+   ]
+  },
+  "รับซื้อรถมือสอง ลพบุรี": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "รถโฟกัส เรื่องรถไว้ใจเรา",
+    "นิธิพนธ์ ยนต์เซ็นเตอร์",
+    "รถอินดี้"
+   ],
+   "organic": [
+    "thailovercars.com/service-area/145",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสองลพบุรี-โ/",
+    "facebook.com/100064105112577/posts/ร้อนเงิน-อยากเปลี่ยนรถ-เต",
+    "pantip.com/topic/44045827",
+    "facebook.com/groups/948817315238671/",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/lopburi/index.html",
+    "kairodwai.com/lopburi/",
+    "facebook.com/nitiponyoncenter/",
+    "one2car.com/รถ-สำหรับ-ขาย/thailand_ภาคกลาง_ลพบุรี"
+   ]
+  },
+  "รับซื้อรถมือสอง จันทบุรี": {
+   "ai": true,
+   "video": 0,
+   "maps": [
+    "เต็นท์รถจีอาร์168 รับซื้อ-ขายรถยนต์มือสอง",
+    "สถานีรถมือสอง จันทบุรี",
+    "เต็นท์รถสวยพระยาตรัง"
+   ],
+   "organic": [
+    "facebook.com/p/เต็นท์รถจีอาร์168-รับซื้อ-ขายรถยนต์มือสอง-100",
+    "thailovercars.com/service-area/107",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-จันทบุร/",
+    "facebook.com/tpusedcars18/posts/-รับซื้อรถมือสอง-จันทบุรี-ให",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/chantaburi/index.html",
+    "ennxo.com/product/1237887",
+    "xn--42cf8bdkf5cfky6irc3h.net/category/1873/รับซื้อรถกระบะถึงบ้านภาคกลาง/รับซ",
+    "facebook.com/p/รถสวยพระยาตรัง-ซื้อ-ขาย-รถยนต์มือสอง-รถบ้านมื",
+    "justcar.co.th/รับซื้อรถมือสองจันทบุรี/"
+   ]
+  },
+  "รับซื้อรถมือสอง อุดรธานี": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "facebook.com/p/ธนารถบ้าน-รับซื้อ-ขาย-แลกเปลี่ยน-รถยนต์ทุกชนิ",
+    "thailovercars.com/service-area/165",
+    "facebook.com/sompochudon/",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-อุดรธาน/",
+    "xn--72ch7aka8aso9d3ab1j9esb3i.com/odorntane/index.html",
+    "facebook.com/sompochudon/posts/อยากขายรถ-ไม่สะดวกมา-เราไปหาไ",
+    "kairodwai.com/udon-thani/",
+    "facebook.com/secondhandmotorcycle/",
+    "justcar.co.th/รับซื้อรถมือสองอุดรธานี/"
+   ]
+  },
+  "รับซื้อรถมือสอง บุรีรัมย์": {
+   "ai": true,
+   "video": 1,
+   "maps": [
+    "อรสินี ออโต้คาร์ บุรีรัมย์",
+    "ทรัพย์เจริญรวมรถสวย",
+    "สุรศักดิ์ รถบ้าน รับซื้อ-ขาย รถมือสองทุกรุ่น"
+   ],
+   "organic": [
+    "facebook.com/p/ปิยวัฒน์-คาร์เซ็นเตอร์-รถบ้านบุรีรัมย์-รับซื้",
+    "justcar.co.th/รับซื้อรถมือสองบุรีรัมย์/",
+    "facebook.com/OrsineAutocar/",
+    "thailovercars.com/service-area/125",
+    "scrapcarbuyer.lnwshop.com/category/199/Northeast/Buriram",
+    "pantip.com/topic/43962982",
+    "tiktok.com/@pon.162/video/7537622813847457042",
+    "goodcarrodzing.com/listing/รับซื้อรถมือสอง-บุรีรัม/",
+    "facebook.com/GGusedcarBurirum/"
+   ]
+  },
+  "รับซื้อรถมือสอง ประจวบคีรีขันธ์": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "xn--12cqe8brb6dcu0fxbi5e9ildg.com/used-car-buying-prachuap-khiri-khan/",
+    "facebook.com/groups/200329540437599/posts/2614649525672243/",
+    "kairodwai.com/prachuap/",
+    "facebook.com/rodsuaygoodcar1/",
+    "pantip.com/topic/44093787",
+    "rabcukongkao.lnwshop.com/category/68/klang/PrachuapKhiriKhan",
+    "junk2cashthailand.com/category/166/buy-old-car/west/prachuap-khiri-kh",
+    "facebook.com/groups/1048089732622963/posts/2465423717556217/",
+    "carrecycle719.com/category/ร้านรับซื้อซากรถใกล้ฉันประจวบคีรีขันธ์"
+   ]
+  },
+  "รับซื้อรถ toyota": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "car2gold.com/buy-cars-toyota/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถมือสอง-toyota/",
+    "carsbycash.com/รับซื้อรถ-โตโยต้า-มือสอง/",
+    "facebook.com/toyotabuzz/posts/รับซื้อรถมือสองทุกยี่ห้อ-ทุกรุ",
+    "livemotorsale.com/รับซื้อรถToyota",
+    "154car.com/17093154/รับซื้อรถ-toyota",
+    "pp2car.com/buytoyota/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง"
+   ]
+  },
+  "รับซื้อรถ honda": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "car2gold.com/buy-cars-honda/",
+    "facebook.com/groups/785340753452039/posts/1318737710112338/",
+    "pp2car.com/buyhonda/",
+    "livemotorsale.com/รับซื้อรถHonda",
+    "unitedhonda.com/used-car",
+    "facebook.com/groups/1429199657385435/posts/3912886989016677/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถทุกรุ่น/",
+    "mgoodprice.com/รับซื้อรถยนต์มือสอง-ให้ราคาสูง",
+    "one2one-car.com/รับซื้อรถยนต์-honda"
+   ]
+  },
+  "รับซื้อรถ benz": {
+   "ai": true,
+   "video": 1,
+   "maps": [
+    "PM Premium car รับซื้อ-ขายรถยนต์มือสอง เต็นท์รถยนต์ระดับพรีเมี่ยม Benz BMW รถยุโรป รถหรู Supercar",
+    "Benz-LP เบนซ์ลาดพร้าว จำหน่ายรถเบนซ์มือสองคุณภาพ",
+    "Car2gold"
+   ],
+   "organic": [
+    "car2gold.com/buy-cars-benz/",
+    "facebook.com/benzbkkvipawadeepage/posts/รับซื้อรถเบนซ์ทุกรุ่",
+    "auto2car.com/รับซื้อรถ/รับซื้อรถ/รับซื้อรถ-mercedes-benz/",
+    "benzmotormall.com/sell-your-car/",
+    "goodcarrodzing.com/listing/รับซื้อรถเบนซ์รุ่นเก่า/",
+    "154car.com/17106379/รับซื้อรถ-benz",
+    "facebook.com/benzbkkcertified/videos/รับซื้อรถเบนซ์ทุกรุ่น-ใ",
+    "xn--42cg9a5b4h6d.com/รับดูรถมือสอง-benz/"
+   ]
+  },
+  "รับซื้อรถ bmw": {
+   "ai": true,
+   "video": 0,
+   "maps": [],
+   "organic": [
+    "car2gold.com/buy-cars-bmw/",
+    "154car.com/17108487/รับซื้อรถ-bmw",
+    "facebook.com/groups/1061477455027256/posts/1670415277466801/",
+    "xn--42cg9a5b4h6d.com/รับซื้อรถ-bmw-มือสอง/",
+    "auto2car.com/รับซื้อรถ/รับซื้อรถ/รับซื้อรถ-bmw/",
+    "livemotorsale.com/รับซื้อรถBMW",
+    "facebook.com/tradeeurocars/",
+    "one2one-car.com/รับซื้อรถยนต์-bmw",
+    "millenniumauto.co.th/blogs/detail/0017"
+   ]
+  }
+ }
+}
