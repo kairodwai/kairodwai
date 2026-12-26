@@ -11,7 +11,7 @@
 | 4 | ไล่ปิดช่องว่างคู่แข่ง | ทำวันละ 3 รอบ เช็กใหม่ทุกเสาร์ | competitor-gaps.md · competitors/ | - |
 | 5 | Pantip หนุ่มใหญ่รักรถ | อัตโนมัติ สูงสุดวันละ 5 | pantip-rules.md | - |
 | 6 | โพสต์เพจ Facebook | วันละ 1 ตั้งเวลาไว้ถึง 8 ม.ค. | outreach/fb-posts.md | - |
-| 7 | เมลขอให้เว็บอื่นพูดถึง | ส่ง 6 เว็บ ตามอีกครั้ง 5 ม.ค. | outreach/emails.md · backlink-plan.md | 6 เว็บตอบ |
+| 7 | เมลขอให้เว็บอื่นพูดถึง | ส่ง 10 เว็บ ตามอีกครั้ง 5 ม.ค. | outreach/emails.md · backlink-plan.md | 10 เว็บตอบ |
 | 8 | คลิปสั้น TikTok YouTube Instagram | รอคลิปถ่ายแก้ | clip-kit.md · clip-style.md · clip-posting-kit.md | เสก |
 | 9 | ลูกค้าจากเว็บ + แจ้งเตือนกลุ่มไลน์ | เช็กทุกวัน | ชีตฟอร์มเว็บ · notes.md | ทีมโทร |
 | 10 | รูปส่งมอบขึ้นเว็บ | เบลอแล้วขึ้นทุกวันที่มีรูปใหม่ | src/tools/blur_delivery.py | ทีมส่งรูป |
