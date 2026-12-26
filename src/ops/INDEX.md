@@ -10,12 +10,13 @@
 | 3 | อันดับ Google + AI (SEO/GEO) | อันดับ 7 จาก 47 คำ ติดหน้าแรก 15 คำ | seo-queue.md | - |
 | 4 | ไล่ปิดช่องว่างคู่แข่ง | ทำวันละ 3 รอบ เช็กใหม่ทุกเสาร์ | competitor-gaps.md · competitors/ | - |
 | 5 | Pantip หนุ่มใหญ่รักรถ | อัตโนมัติ สูงสุดวันละ 5 | pantip-rules.md | - |
-| 6 | โพสต์เพจ Facebook | วันละ 1 ตั้งเวลาไว้ถึง 1 ม.ค. | outreach/fb-posts.md | - |
-| 7 | เมลขอให้เว็บอื่นพูดถึง | ส่ง 3 เว็บ ตามอีกครั้ง 5 ม.ค. | outreach/emails.md · backlink-plan.md | 3 เว็บตอบ |
+| 6 | โพสต์เพจ Facebook | วันละ 1 ตั้งเวลาไว้ถึง 8 ม.ค. | outreach/fb-posts.md | - |
+| 7 | เมลขอให้เว็บอื่นพูดถึง | ส่ง 6 เว็บ ตามอีกครั้ง 5 ม.ค. | outreach/emails.md · backlink-plan.md | 6 เว็บตอบ |
 | 8 | คลิปสั้น TikTok YouTube Instagram | รอคลิปถ่ายแก้ | clip-kit.md · clip-style.md · clip-posting-kit.md | เสก |
 | 9 | ลูกค้าจากเว็บ + แจ้งเตือนกลุ่มไลน์ | เช็กทุกวัน | ชีตฟอร์มเว็บ · notes.md | ทีมโทร |
 | 10 | รูปส่งมอบขึ้นเว็บ | เบลอแล้วขึ้นทุกวันที่มีรูปใหม่ | src/tools/blur_delivery.py | ทีมส่งรูป |
 | 11 | รีวิวลูกค้า | 13 รีวิวบนเพจ | competitor-gaps.md ข้อ 3 | ทีมขอรีวิว |
+| 13 | หน้าดูอันดับ (ติ๊ดเปิดดูเอง) | https://claude.ai/artifact/F5nfv1pTY4J5amqMhPw8ex | src/tools/rank_board.py + board/ อัปเดตทุกเสาร์หลังเก็บอันดับ | - |
 | 12 | Bing Places | รอจดหมายรหัส | seo-queue.md | จดหมาย |
 
 **หยุด/ข้าม ห้ามไล่เอง:** แอด Meta · Google Business Profile · Apple Business · ChatGPT Business Hub · ราคารับซื้อบนเว็บ
