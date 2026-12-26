@@ -79,21 +79,3 @@
 
 รายละเอียดทั้งหมดอยู่ที่ https://kairodwai.com/documents/
 รูป: รูปส่งมอบ Toyota Yaris ชลบุรี
-
-## 8 อังกฤษ (ลง 2 ม.ค. · รูป img/og/en.jpg มีชื่อเว็บในรูปแล้ว)
-Sell your car in Thailand
-
-Leaving Thailand and still have a car to sell? Check one paper first: proof of your address. If you need a residence certificate from Immigration, it can take from 1 to 15 working days, so get it before you book your flight.
-You also need the registration book and copies of your passport.
-
-We buy cars from 2016 onwards, up to 150,000 km, no pickups. A car with a loan is fine.
-Price from photos: https://kairodwai.com/en/
-
-## 9 จีน (ลง 3 ม.ค. · รูป img/og/zh.jpg)
-在泰国卖车
-
-准备回国，车还没卖？先确认一份文件：泰国地址证明。如果需要移民局开的居住证明，要 1 到 15 个工作日，订机票前就去办。
-另外准备好车辆登记本和护照复印件。
-
-我们收 2016 年及以后、15 万公里以内的车，不收皮卡。有贷款也可以卖。
-发照片估价：https://kairodwai.com/zh/
