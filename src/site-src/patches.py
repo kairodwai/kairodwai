@@ -1,4 +1,5 @@
 """ปรับดีไซน์ให้ใช้งานจริง: ขอราคา -> ส่งเข้าระบบ -> ถ่ายรูปผ่านเว็บ (ไม่มีทางลัดไปไลน์ก่อนส่งรูป)"""
+import sell
 import re
 
 CAM = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>'
@@ -434,7 +435,12 @@ def apply(name, body, logic, full=None):
             + P.format('ถาม 4 เรื่องให้ครบในสายเดียว: ยอดปิดของวันที่จะขายและใช้ได้ถึงวันไหน ส่วนลดดอกเบี้ยคิดให้กี่เปอร์เซ็นต์ มีค่าธรรมเนียมหรือค่างวดค้างอะไรอีก และปิดแล้วได้เล่มทะเบียนกับชุดโอนเมื่อไหร่ ได้ตัวเลขมาแล้วเอาไปลบจากราคาที่มีคนเสนอซื้อ ก็รู้เลยว่าเหลือถึงมือเท่าไหร่')
             + '<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #55534E;">เบอร์จากหน้าเว็บและเอกสารของไฟแนนซ์แต่ละเจ้า ตรวจเมื่อ 26 ธันวาคม 2569 ขายกับเรา ทีมเช็คยอดปิดให้ก่อนเสนอราคา</p>')
         body = body.replace(faq_h, down + close + payoff + faq_h)
-    if name not in ('Main', 'Price', 'Brand', 'Province'):
+    if name == 'Main':
+        sell.MAIN.update(body=body, logic=logic)
+    is_sell = name in ('Docs', 'Finance')   # บทความ/คู่มือ = หน้าขาย มีฟอร์มกับปุ่มแอดไลน์เหมือนหน้าแรก
+    if is_sell:
+        body, logic = sell.wrap(name, body, full)
+    if not is_sell and name not in ('Main', 'Price', 'Brand', 'Province'):
         return body, logic
     m = re.search(r'(<svg[^>]*>(?:(?!</svg>).)*</svg>)\s*<span>แอดไลน์', body, re.S)   # โลโก้ LINE จากดีไซน์ (ก่อนตัดการ์ดขอบคุณ)
     assert m, (name, 'line svg')
@@ -452,8 +458,9 @@ def apply(name, body, logic, full=None):
     body = re.sub(r'(<button type="button" onClick="\{\{ goForm \}\}" aria-label=")[^"]*("[^>]*>)\s*<svg.*?</svg>\s*<span>แอดไลน์</span>',
                   lambda m: m.group(1) + 'แอดไลน์ (กรอกข้อมูลรถก่อน)' + m.group(2).replace('background: #E4E1DA;', 'background: #06C755;').replace('color: #4A4843;', 'color: #0B1A10;') + line_svg + '<span>แอดไลน์</span>', body, count=1, flags=re.S)
     sec_old = 'font-family: \'Kanit\', sans-serif; font-size: 18px; font-weight: 500;">กรอกข้อมูลรถก่อน</button>'
-    assert body.count(sec_old) == (1 if name in ('Main', 'Price') else 0), (name, 'section line button')
+    assert body.count(sec_old) == (1 if name in ('Main', 'Price') or is_sell else 0), (name, 'section line button')
     body = body.replace(sec_old, 'gap: 10px; font-family: \'Kanit\', sans-serif; font-size: 18px; font-weight: 500;">' + line_svg.replace('width="20" height="20"', 'width="22" height="22"') + '<span>แอดไลน์ ขายรถไว</span></button>')
+    body = body.replace('__LINE_SVG__', line_svg)
     body = body.replace('ส่งรูปทางไลน์ รับราคา', 'กรอกข้อมูลรถ ส่งรูป คุยต่อในไลน์')
     body = body.replace('ส่งรูปมาทางไลน์ ทีมตอบกลับเร็วในเวลาทำการ', 'คุยกับทีมทางไลน์ ตอบไวในเวลาทำการ')
     note = LINE_SHEET.replace('__SVG36__', line_svg.replace('width="20" height="20"', 'width="36" height="36"'))

@@ -13,9 +13,8 @@ OL = lambda items: '<ol style="margin: 0; padding: 0; list-style: none; display:
 META = '<p style="margin: 0; font-size: 14px; color: #55534E;">เขียนโดยทีมขายรถไว · เผยแพร่ {pub} · ปรับปรุงล่าสุด {mod}</p>'
 SRC = lambda items: ('<div style="display: flex; flex-direction: column; gap: 6px; margin-top: 16px; font-size: 14px; line-height: 1.6; color: #55534E;"><strong style="color: #141414;">แหล่งอ้างอิง</strong>'
                      + ''.join(f'<a href="{u}" rel="nofollow noopener" target="_blank" style="color: #55534E;">{html.escape(t)}</a>' for t, u in items) + '</div>')
-CTA = ('<div style="margin-top: 16px; background: #FFFFFF; border: 1px solid #DEDBD3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 12px;">'
-       '<strong style="font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: 20px;">{}</strong>'
-       '<a href="/check-price/" style="align-self: flex-start; display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 24px; background: #141414; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px;">ประเมินราคารถฟรี</a></div>')
+import sell
+CTA = sell.CTA   # ปุ่มแอดไลน์เปิดฟอร์มในหน้านี้เลย (เดิมเป็นลิงก์ไป /check-price/)
 TH_MONTH = ['', 'มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม']
 th_date = lambda iso: f'{int(iso[8:10])} {TH_MONTH[int(iso[5:7])]} {int(iso[:4]) + 543}'
 
@@ -861,6 +860,14 @@ def _body(d):
     return b
 
 
+def _place(b):
+    """ฟอร์มขอราคาอยู่ใต้คำตอบสั้นทันที ยกเว้นหน้าเครื่องคิดเลข: คนมาเพื่อคำนวณ ให้เครื่องคิดเลขอยู่ก่อนแล้วตามด้วยฟอร์ม"""
+    i = max(b.find('id="kr-tf-value"'), b.find('id="kr-tax-cc"'))
+    if i < 0: return sell.MARK + b
+    j = b.index('<h2', i)
+    return b[:j] + sell.MARK + b[j:]
+
+
 def transform(body, slug):
     d = BY[slug]
     def rep(a, b):
@@ -870,7 +877,7 @@ def transform(body, slug):
     h0 = body.index('<h1'); h1 = body.index('</h1>', h0) + 5
     end = body.index('</ul>\n</div></section>', h1)
     head = body[h0:body.index('>', h0) + 1]
-    body = body[:h0] + head + d['h1'] + '</h1>' + (META.format(pub=th_date(d['pub']), mod=th_date(d['mod'])) if d.get('article', True) else '') + P.format(d['lead']) + _body(d) + body[end + len('</ul>'):]
+    body = body[:h0] + head + d['h1'] + '</h1>' + P.format(d['lead']) + _place(_body(d)) + (META.format(pub=th_date(d['pub']), mod=th_date(d['mod'])) if d.get('article', True) else '') + body[end + len('</ul>'):]
     rep('color: #0B1A10;">เอกสารพร้อมแล้ว</h2>', 'color: #0B1A10;">' + d.get('band', 'พร้อมขายรถแล้ว') + '</h2>')
     i = body.index('คำถามเรื่องเอกสาร'); a = body.rfind('<section', 0, i); b = body.index('</section>', i) + len('</section>')
     return body[:a] + body[b:]

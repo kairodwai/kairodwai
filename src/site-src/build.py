@@ -366,6 +366,8 @@ def main():
             body = brands.transform(body, PAGES[name][0].strip('/'))
         if base == 'Docs' and '@' in name:
             body = guides.transform(body, name.split('@')[1])
+        if base in ('Docs', 'Finance'):   # หน้าขายใช้สไตล์ฟอร์มของหน้าแรก
+            helmet = split_page(os.path.join(DESIGN, 'project', 'Main.dc.html'))[0]
         body, logic = patches.apply(base, body, logic, name)
         global HERO_PRELOAD; HERO_PRELOAD = ''
         c = Compiler(); c.feed(body); c.close()
