@@ -2,8 +2,8 @@
 เปิดวันละ 2–3 เจ้าในงาน "Kairodwai : Daily hub" 06:53 ครบแล้ววนใหม่ · ทุกช่องต้องมีคำตอบ: ทำแล้ว / ทำเลย / รอมอส / ไม่เหมาะเพราะอะไร · คู่แข่งในหน้าแรก Google ดู competitor-gaps.md
 
 ## คิว
-รอบ 1 · ดูแล้ว 27 ธ.ค.: webuyanycar.com (อังกฤษ) · motorway.co.uk (อังกฤษ) · carsome.co.th · justcar.co.th
-ถัดไปตามลำดับ: motorist.co.th (หน้า /th/sell-car เปิดไม่ได้ 27 ธ.ค. ลองหน้าแรก) · wirkaufendeinauto.de (เยอรมัน AUTO1) · carsome.my · 154car.com · carro.sg · cars24.com (อินเดีย) · คุณพ้ง (xn--...) · carvana.com/sell-my-car · carmax.com/sell-my-car · car2gold.com · 221616.com (Gulliver ญี่ปุ่น) · webuycars.co.za · livemotorsale.com · guazi.com (จีน) · peddle.com · autovilla.co.th · carwow.co.uk/sell-my-car
+รอบ 1 · ดูแล้ว 27 ธ.ค.: webuyanycar.com (อังกฤษ) · motorway.co.uk (อังกฤษ) · carsome.co.th · justcar.co.th · motorist.co.th (หน้าประเมินราคา รีวิว FAQ จากสำเนาที่ WebFetch เก็บไว้ 12 ธ.ค.) · กลุ่ม AUTO1 เยอรมัน (autohero.com + เช็กลิสต์ PDF ของ wirkaufendeinauto.de · หน้าแรก wirkaufendeinauto.de ยังเปิดไม่ได้)
+ถัดไปตามลำดับ: carsome.my · 154car.com · carro.sg · cars24.com (อินเดีย) · คุณพ้ง (xn--...) · carvana.com/sell-my-car · carmax.com/sell-my-car · car2gold.com · 221616.com (Gulliver ญี่ปุ่น) · webuycars.co.za · livemotorsale.com · guazi.com (จีน) · peddle.com · autovilla.co.th · carwow.co.uk/sell-my-car
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -26,3 +26,13 @@
 | โชว์ราคาที่ขายได้จริงรายคัน | Motorway | รูปส่งมอบ 48 คัน ไม่มีราคา | ไม่เหมาะ: กฎไม่บอกราคารับซื้อบนเว็บ | https://motorway.co.uk/ |
 | แอปมือถือ | Motorway, Carsome | - | ไม่เหมาะ: คนขายรถครั้งเดียว ใช้เว็บกับไลน์ง่ายกว่า | https://motorway.co.uk/ |
 | หน้าติดตามเงินโอน | webuyanycar | - | ไม่เหมาะ: เราจ่ายตอนรับรถ | https://www.webuyanycar.com/ |
+| บอกว่าป้ายทะเบียนและรูปรถที่ลูกค้าส่งมาถูกดูแลยังไง | motorist | มีแค่ในนโยบายความเป็นส่วนตัว | ✅ ทำแล้ว 27 ธ.ค. ใน /about/ (b865121) | https://www.motorist.co.th/en/car-valuation |
+| ตอบว่าราคาออนไลน์กับตอนดูรถจริงต่างกันไหม | autohero (และเป็นเรื่องที่คนบ่นใน ADAC) | FAQ ใน /check-price/ | ทำแล้ว | https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/test-wirkaufendeinauto/ |
+| ยืนราคาออนไลน์ 7 วัน | autohero | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar | https://www.autohero.com/de/auto-verkaufen/ |
+| บทความ "ขายรถช่วงไหนดี" | autohero, motorist | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง ต่อจากหน้ารถจอดนาน · ต้องมีแหล่งไทยยืนยันก่อน ห้ามแต่งเลขราคาตก | https://www.motorist.co.th/en/article/4836/top-faqs-about-buying-and-selling-cars |
+| เช็กลิสต์ก่อนขาย 10 ข้อ | wirkaufendeinauto | กุญแจ สมุดเช็คระยะ ของส่วนตัว เอกสาร ประกัน อยู่ในหน้าแรก /documents/ /guide/sell-car-insurance/ | ทำแล้ว | https://www.wirkaufendeinauto.de/static/pdf/checkliste-autoverkauf.pdf |
+| คู่มือ 16 เรื่อง (รถมรดก เล่มหาย รถชน ติดไฟแนนซ์ กลโกง ฯลฯ) | autohero | มีเรื่องที่ใช้กับไทยแล้ว | ทำแล้ว · ขายไปต่างประเทศไม่เหมาะ เราซื้อในไทย | https://www.autohero.com/de/auto-verkaufen/ |
+| รีวิว 487 อัน 5.0 + วิดีโอลูกค้า 3 คลิป | motorist | 13 รีวิวบนเพจ ยังไม่มีวิดีโอ | รอทีมขอรีวิว | https://www.motorist.co.th/en/testimonials/sell-car |
+| โลโก้ข่าว 5 สำนัก | motorist | ไม่มี | รอคำตอบเมลที่ส่งเว็บข่าวแล้ว ไม่ซื้อข่าว | https://www.motorist.co.th/en/car-valuation |
+| ให้หลายเต็นท์ประมูล แจ้งราคาใน 24 ชม. | motorist | ซื้อเอง แจ้งราคาใน 5 นาที 8:00–20:00 | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า และเร็วกว่า | https://www.motorist.co.th/en/car-valuation |
+| เอารถเก่าแลกคันใหม่ในสต็อก | autohero | ไม่มี | ไม่เหมาะ: เราไม่ได้ขายรถ มี FAQ ขายคันเก่าเอาเงินไปดาวน์ในหน้าโคราชกับอุบล | https://www.autohero.com/de/auto-verkaufen/ |
