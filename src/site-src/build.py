@@ -233,6 +233,12 @@ SHEET_CSS = ('.kr-ov{position:fixed;inset:0;background:rgba(20,20,20,.55);z-inde
     '.kr-ask-b{display:flex;gap:8px;flex:0 1 220px}.kr-ask-b button{flex:1 1 0;height:44px;padding:0 12px;border:1px solid #141414;border-radius:22px;background:#FFFFFF;color:#141414;font:500 16px "Noto Sans Thai",sans-serif;white-space:nowrap;cursor:pointer}'
     '.kr-ask-b button[aria-pressed=true]{background:#141414;color:#FFFFFF}'
     '#kr-ask-r{font-weight:600;color:#141414;text-align:center}.kr-ask-us{flex-direction:column;align-items:flex-start;gap:4px}'
+    '.kr-bar{display:none}@media(max-width:719px){html:not(.via-liff) .kr-bar{position:fixed;left:0;right:0;bottom:0;z-index:900;display:flex;gap:10px;box-sizing:border-box;'
+    'padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));background:#FFFFFF;border-top:1px solid #DEDBD3;transform:translateY(100%);visibility:hidden;transition:transform .2s,visibility .2s}'
+    'html.kr-bar-on:not(.via-liff) .kr-bar{transform:none;visibility:visible}}'
+    ".kr-bar button,.kr-bar a{height:48px;box-sizing:border-box;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:8px;font:500 17px 'Kanit',sans-serif;white-space:nowrap;cursor:pointer}"
+    '.kr-bar button{flex:1 1 0;border:0;background:#06C755;color:#0B1A10}.kr-bar a{flex:0 0 96px;border:1px solid #141414;color:#141414;text-decoration:none}'
+    '@media(prefers-reduced-motion:reduce){.kr-bar{transition:none!important}}'
     '.via-liff .kr-line{display:none!important}')   # เปิดในไลน์ (LIFF): เป็นเพื่อนกันแล้ว ไม่ต้องมีปุ่มแอดไลน์
 
 

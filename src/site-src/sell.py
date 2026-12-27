@@ -21,6 +21,12 @@ CARS = ('<section><div style="max-width: 1120px; margin: 0 auto; padding: 56px 2
 ASK = '<section class="kr-ask" aria-labelledby="kr-ask-h"><div><h2 id="kr-ask-h">จะขายให้ใคร ถาม 3 ข้อนี้ก่อน</h2><p>ใช้กับทุกเจ้าที่คุยอยู่ รวมถึงเราด้วย กดตามที่เขาตอบ</p><ol><li><div><strong>1. จ่ายเงินครบตอนไหน</strong><p>คำตอบที่ดีคือก่อนเซ็นโอนและก่อนรับรถไป</p></div><div class="kr-ask-b"><button type="button" data-ask="1y" aria-pressed="false">ตอบชัด</button><button type="button" data-ask="1n" aria-pressed="false">ไม่ชัด</button></div></li><li><div><strong>2. นอกจากราคารถ เราต้องจ่ายอะไรอีก</strong><p>ถามให้ครบทั้งค่าตรวจ ค่านัด ค่าโอน</p></div><div class="kr-ask-b"><button type="button" data-ask="2y" aria-pressed="false">ตอบชัด</button><button type="button" data-ask="2n" aria-pressed="false">ไม่ชัด</button></div></li><li><div><strong>3. ถ้ายังผ่อนไม่หมด ใครจัดการยอดปิด</strong><p>ถามว่าใครพาไป และใครเดินเรื่องโอนเล่ม</p></div><div class="kr-ask-b"><button type="button" data-ask="3y" aria-pressed="false">ตอบชัด</button><button type="button" data-ask="3n" aria-pressed="false">ไม่ชัด</button></div></li></ol><p id="kr-ask-r" role="status">ยังไม่ได้กดสักข้อ</p><div class="kr-ask-us"><strong>ขายรถไวตอบ 3 ข้อนี้ว่า</strong><p>ตรวจสภาพเสร็จ รับเงินทันที ประเมินราคาฟรี ทีมไปดูรถถึงที่ฟรี ส่วนค่าโอนผู้ขายจ่ายตามยอดจริงที่ขนส่ง ถ้ายังผ่อนอยู่ ทีมพาไปปิดยอดและเดินเรื่องโอนให้</p></div></div></section>'
 
 
+# แถบปุ่มล่างมือถือ (จาก Mos Hub: 25 Grams มี) — โผล่หลังเลื่อนพ้นฟอร์ม หายเมื่อถึงแถบแอดไลน์ท้ายหน้า/กำลังพิมพ์ (เปิดปิดใน site.js)
+# อยู่หลัง </footer> ตั้งใจ: lastmod.fp ไม่นับข้อความหลัง footer → วันที่อัปเดตของหน้าไม่ขยับทั้งที่เนื้อหาไม่เปลี่ยน
+BAR = ('<div class="kr-bar" role="region" aria-label="ปุ่มติดต่อด่วน"><button type="button" onClick="{{ goForm }}">__LINE_SVG__<span>แอดไลน์ ส่งรูปรถ</span></button>'
+       '<a href="tel:+66914922662" aria-label="โทร 091-492-2662">โทร</a></div>')
+
+
 def _cut(s, a, b):
     i = s.index(a); return s[i:s.index(b, i) + len(b)]
 
@@ -58,4 +64,5 @@ def wrap(name, body, full):
         x = re.search(r'<a href="[^"]*"[^>]*>เช็คราคารถของคุณ</a>', body[:a]); assert x, 'finance cta'
         c = CTA.format('ผ่อนอยู่ จะเหลือเงินเท่าไหร่')
         body = body[:x.start()] + c + body[x.end():]; a += len(c) - (x.end() - x.start()); b += len(c) - (x.end() - x.start())
-    return body[:a] + ASK + steps + cars + band + body[b:], MAIN['logic']
+    tail = body[b:]; assert tail.count('</footer>') == 1, (name, 'footer')
+    return body[:a] + ASK + steps + cars + band + tail.replace('</footer>', '</footer>' + BAR), MAIN['logic']

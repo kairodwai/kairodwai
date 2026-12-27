@@ -134,3 +134,17 @@
       : yes === 3 ? 'ตอบชัดครบ 3 ข้อ คุยต่อได้' : 'ยังไม่ชัด ' + (3 - yes) + ' ข้อ ถามให้จบก่อนส่งมอบรถ';
   });
 })();
+
+/* แถบปุ่มล่างมือถือในหน้าคู่มือ (sell.py BAR): โชว์เมื่อเลื่อนพ้นฟอร์มแล้ว ซ่อนเมื่อถึงแถบแอดไลน์ท้ายหน้าหรือกำลังพิมพ์ */
+(function () {
+  var wait = 0;
+  function upd() {
+    wait = 0;
+    var bar = document.querySelector('.kr-bar'), top = bar && document.getElementById('top'), end = bar && document.querySelector('section[aria-label="ติดต่อ"]');
+    var f = document.activeElement, typing = f && /^(INPUT|SELECT|TEXTAREA)$/.test(f.tagName);
+    document.documentElement.classList.toggle('kr-bar-on', !!(top && end && !typing && top.getBoundingClientRect().bottom < 0 && end.getBoundingClientRect().top > window.innerHeight));
+  }
+  function ask() { if (!wait) wait = requestAnimationFrame(upd); }
+  ['scroll', 'resize'].forEach(function (n) { addEventListener(n, ask, { passive: true }); });
+  ['focusin', 'focusout'].forEach(function (n) { document.addEventListener(n, ask); });
+})();
