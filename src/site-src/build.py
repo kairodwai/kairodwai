@@ -276,6 +276,7 @@ def page_html(name, helmet, tree, logic, prerender='', ld=''):
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{DOMAIN}/img/{og_img(name)}">
+<meta property="og:image:alt" content="{html.escape(title)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F4F0">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
@@ -322,7 +323,7 @@ def json_ld(name, pre_html):
             v = provinces.VIDEO.get(path.strip('/'))
             if v:   # คลิปที่อยู่บนหน้าจริง (video_block)
                 f = f"{DOMAIN}/video/rub-sue-rot-{path.strip('/')}"
-                g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': v['h'], 'description': v['p'], 'thumbnailUrl': [f + '.jpg'],
+                g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': provinces.video_name(path.strip('/')), 'description': v['p'], 'thumbnailUrl': [f + '.jpg'],
                           'uploadDate': '2026-12-23T21:00:00+07:00', 'duration': f"PT{v['sec']}S", 'contentUrl': f + '.mp4', 'inLanguage': 'th',
                           'publisher': {'@id': DOMAIN + '/#org'}})
         g.append(svc)
@@ -499,7 +500,7 @@ def video_row(slug, page):
     """คลิปที่อยู่บนหน้าจริง → บอก Google ใน sitemap ด้วย (ข้อความชุดเดียวกับ VideoObject)"""
     v = provinces.VIDEO.get(slug); f = f'/video/rub-sue-rot-{slug}'
     if not v or f + '.mp4' not in page: return ''
-    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}.jpg</video:thumbnail_loc><video:title>{html.escape(v["h"])}</video:title><video:description>{html.escape(v["p"])}</video:description>'
+    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}.jpg</video:thumbnail_loc><video:title>{html.escape(provinces.video_name(slug))}</video:title><video:description>{html.escape(v["p"])}</video:description>'
             f'<video:content_loc>{DOMAIN}{f}.mp4</video:content_loc><video:duration>{v["sec"]}</video:duration><video:publication_date>2026-12-23T21:00:00+07:00</video:publication_date></video:video>')
 
 
@@ -526,7 +527,7 @@ def image_sitemap():
             line = f'<p style="margin:0;padding:0 20px 24px;background:#121212;color:#A8A49B;font:400 14px/1.6 \'Noto Sans Thai\',sans-serif;text-align:center">อัปเดตข้อมูลหน้านี้ <time datetime="{d}">{int(da)} {TH_MONTH[int(mo) - 1]} {int(y) + 543}</time></p>'
             mark = '<script type="application/json" id="dc-tpl">'; assert html.count(mark) == 1, f
             open(f, 'w', encoding='utf-8').write(html.replace(mark, line + '\n' + mark))
-        rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:20]) + video_row(v[0].strip('/'), html) + '</url>\n')
+        rows.append(f'  <url><loc>{DOMAIN + v[0]}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + ''.join(f'<image:image><image:loc>{u}</image:loc></image:image>' for u in imgs[:200]) + video_row(v[0].strip('/'), html) + '</url>\n')
     for t in intl.T.values():   # หน้าอังกฤษ/จีน (intl.py)
         page = open(os.path.join(OUT, t['path'].strip('/'), 'index.html'), encoding='utf-8').read()
         rows.append(f"  <url><loc>{DOMAIN + t['path']}</loc><lastmod>{LM.date_of(db, t['path'], page)}</lastmod></url>\n")
@@ -542,3 +543,4 @@ if __name__ == '__main__':
     main()
     intl.build(OUT, open(os.path.join(OUT, 'line/index.html'), encoding='utf-8').read(), GTAG_LAZY, FONT_CSS, '<meta name="facebook-domain-verification" content="6qio2m0h19tu6rmc24q9r7ozlmnm6x" />')
     if '--prerender' in sys.argv: image_sitemap()
+    import img_names; img_names.apply(OUT)   # ชื่อไฟล์รูปที่อ่านออก (ทำท้ายสุดเสมอ)

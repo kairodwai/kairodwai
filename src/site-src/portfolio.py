@@ -22,7 +22,8 @@ def where(c):
 def card(c, h='h3', meta=None):
     # meta: None = "รับซื้อถึงบ้าน · จังหวัด" (หน้าแรก/หน้าผลงาน) · ฟังก์ชัน = ข้อความเฉพาะหน้า · '' = ไม่มีบรรทัดรอง
     # ข้อความการ์ดต้องไม่ซ้ำกันข้ามหน้า (ด่าน ai-screen นับบรรทัด ≥ 12 ตัวอักษรที่ซ้ำกับหน้าอื่นเป็น "ซ้ำแม่แบบ")
-    alt = f"{c['model']} ที่ขายรถไวรับซื้อถึงบ้านที่{where(c)}"
+    same = [x['img'] for x in reversed(CARS) if x['model'] == c['model'] and where(x) == where(c)]   # รุ่นและที่เดียวกันหลายคัน = alt ต้องไม่ซ้ำกัน
+    alt = f"{c['model']} ที่ขายรถไวรับซื้อถึงบ้านที่{where(c)}" + (f" คันที่ {same.index(c['img']) + 1}" if len(same) > 1 else '')
     m = ('รับซื้อถึงบ้าน · ' + where(c)) if meta is None else meta
     return CARD.format(img=c['img'], alt=html.escape(alt), h=h, model=html.escape(c['model']),
                        meta=META.format(html.escape(m)) if m else '')

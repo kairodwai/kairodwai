@@ -438,6 +438,12 @@ VIDEO = {
 }
 
 
+def video_name(slug):
+    """ชื่อคลิปที่ Google เห็น: ขึ้นต้นด้วยคำที่คนค้น + จังหวัด แล้วตามด้วยหัวข้อที่โชว์บนหน้า"""
+    return 'รับซื้อรถมือสอง' + {'korat': 'โคราช', 'ubon': 'อุบล'}.get(slug, BY[slug]['prov']) + ': ' + VIDEO[slug]['h']
+
+
+
 def video_block(slug):
     v = VIDEO.get(slug)
     if not v:
