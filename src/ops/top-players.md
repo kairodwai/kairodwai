@@ -2,8 +2,8 @@
 เปิดวันละ 2–3 เจ้าในงาน "Kairodwai : Daily hub" 06:53 ครบแล้ววนใหม่ · ทุกช่องต้องมีคำตอบ: ทำแล้ว / ทำเลย / รอมอส / ไม่เหมาะเพราะอะไร · คู่แข่งในหน้าแรก Google ดู competitor-gaps.md
 
 ## คิว
-รอบ 1 · ดูแล้ว 27 ธ.ค.: webuyanycar.com (อังกฤษ) · motorway.co.uk (อังกฤษ) · carsome.co.th · justcar.co.th · motorist.co.th (หน้าประเมินราคา รีวิว FAQ จากสำเนาที่ WebFetch เก็บไว้ 12 ธ.ค.) · กลุ่ม AUTO1 เยอรมัน (autohero.com + เช็กลิสต์ PDF ของ wirkaufendeinauto.de · หน้าแรก wirkaufendeinauto.de ยังเปิดไม่ได้)
-ถัดไปตามลำดับ: carsome.my · 154car.com · carro.sg · cars24.com (อินเดีย) · คุณพ้ง (xn--...) · carvana.com/sell-my-car · carmax.com/sell-my-car · car2gold.com · 221616.com (Gulliver ญี่ปุ่น) · webuycars.co.za · livemotorsale.com · guazi.com (จีน) · peddle.com · autovilla.co.th · carwow.co.uk/sell-my-car
+รอบ 1 · ดูแล้ว 27 ธ.ค.: webuyanycar.com (อังกฤษ) · motorway.co.uk (อังกฤษ) · carsome.co.th · justcar.co.th · motorist.co.th (หน้าประเมินราคา รีวิว FAQ จากสำเนาที่ WebFetch เก็บไว้ 12 ธ.ค.) · กลุ่ม AUTO1 เยอรมัน (autohero.com + เช็กลิสต์ PDF ของ wirkaufendeinauto.de · หน้าแรก wirkaufendeinauto.de ยังเปิดไม่ได้) · carsome.my (FAQ + หน้าขายรถไฟฟ้า) · 154car.com (หน้าแรก ขั้นตอน เอกสาร FAQ)
+ถัดไปตามลำดับ: carro.sg · cars24.com (อินเดีย) · คุณพ้ง (xn--...) · carvana.com/sell-my-car · carmax.com/sell-my-car · car2gold.com · 221616.com (Gulliver ญี่ปุ่น) · webuycars.co.za · livemotorsale.com · guazi.com (จีน) · peddle.com · autovilla.co.th · carwow.co.uk/sell-my-car
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -36,3 +36,13 @@
 | โลโก้ข่าว 5 สำนัก | motorist | ไม่มี | รอคำตอบเมลที่ส่งเว็บข่าวแล้ว ไม่ซื้อข่าว | https://www.motorist.co.th/en/car-valuation |
 | ให้หลายเต็นท์ประมูล แจ้งราคาใน 24 ชม. | motorist | ซื้อเอง แจ้งราคาใน 5 นาที 8:00–20:00 | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า และเร็วกว่า | https://www.motorist.co.th/en/car-valuation |
 | เอารถเก่าแลกคันใหม่ในสต็อก | autohero | ไม่มี | ไม่เหมาะ: เราไม่ได้ขายรถ มี FAQ ขายคันเก่าเอาเงินไปดาวน์ในหน้าโคราชกับอุบล | https://www.autohero.com/de/auto-verkaufen/ |
+| สอนวิธีเซ็นเอกสารทีละใบ มีรูปตัวอย่าง | 154car | บอกแค่ว่าใช้เอกสารอะไร | ✅ ทำแล้ว 27 ธ.ค. /documents/ วิธีเซ็นสำเนาบัตรให้ปลอดภัย อ้าง สคบ. (83f0625) · ไม่ทำรูปตัวอย่างเซ็นชุดโอน เพราะทีมเตรียมมาให้เซ็นที่บ้าน | https://www.154car.com/17006939/ |
+| ชื่อบนบัตรไม่ตรงเล่มเพราะเปลี่ยนชื่อหรือนามสกุล | 154car | ไม่มี | ✅ ทำแล้ว 27 ธ.ค. /documents/ (83f0625) · ยังไม่เจอหน้าขนส่งที่ยืนยันเอกสารและค่าธรรมเนียม เลยเขียนให้ถาม 1584 ไม่ใส่ตัวเลข | https://www.154car.com/17006939/ |
+| ขายรถไฟฟ้าต้องมีสายชาร์จที่มากับรถ (หายหัก RM3,000) | carsome.my | มีใน /benz/ แต่ /byd/ ไม่มี | ✅ ทำแล้ว 27 ธ.ค. /byd/ (83f0625) ไม่บอกว่าหักเงิน เพราะเราไม่มีกฎนี้ | https://www.carsome.my/news/item/sell-electric-car-malaysia-carsome |
+| เจ้าของรถเป็นชาวต่างชาติ ใช้เอกสารอะไร | 154car, carsome.my | /en/ และ /zh/ | ทำแล้ว | https://www.carsome.my/faqs |
+| ยอดไฟแนนซ์สูงกว่าราคารถ ทำยังไง | carsome.my | /finance/ | ทำแล้ว | https://www.carsome.my/faqs |
+| ขายแทนเจ้าของ รถบริษัท เล่มหาย ภาษีขาด | carsome.my | /documents/ และคู่มือแยกเรื่อง | ทำแล้ว · ภาษีขาดเกิน 3 ปีรอโควตาหน้าใหม่ (แถวรถจอดนาน) | https://www.carsome.my/faqs |
+| รถทะเบียนประมูล ขายยังไง | 154car | /guide/sell-car-keep-plate-number/ | ทำแล้ว | https://www.154car.com/17862341/คำถามที่พบบ่อย |
+| รีวิวบนหน้าแรก + วิดีโอรีวิว | 154car (โชว์ราว 10 รีวิว) | 13 รีวิวบนเพจ ไม่มีวิดีโอ | รอทีมขอรีวิวและคลิป | https://www.154car.com/ |
+| เก็บค่าตรวจ RM30 ค่าดำเนินการ RM300–700 | carsome.my | ตรวจและไปดูรถฟรี | ไม่เหมาะ: ของเราฟรีดีกว่า และบอกไว้ทุกหน้าแล้ว | https://www.carsome.my/faqs |
+| เปิดประมูลสด ดูราคาวิ่งได้ | carsome.my | ซื้อเอง | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://www.carsome.my/faqs |
