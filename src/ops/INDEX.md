@@ -20,6 +20,7 @@
 | 14 | Mos Hub หน้าเดียวรวม 25 Grams / ขายรถไว / PODM / MILÙLU | https://claude.ai/artifact/QQkR2qWREuQieFG4V4t7M2 | งาน "Hub : Daily update" ทุกวัน 08:11 อ่านไฟล์นี้กับ notes.md ไปลงแถว units/kairodwai · แชทนี้ทำงานจริงเสร็จให้อัปเดตแถวของขายรถไวด้วย (ArtifactData) ห้ามแตะแถวธุรกิจอื่น | - |
 | 17 | เช็ก /seo ทุกวัน แข่งกับทุกเว็บ (ติ๊ดสั่ง 27 ธ.ค.) | 06:26 ในแชทหลัก ตัวเลข Google 7 วัน + อันดับจริงวันละ 8 คำ + กระดานแข่ง ไม่แก้หน้าเพราะขยับวันเดียว | daily-seo.csv | - |
 | 15 | เทียบกับเว็บอื่นและข่าว AI ทุกวัน | งาน "Kairodwai : Daily hub" 06:53 ไม่น้อยกว่าเว็บอื่น เจ้าท็อปไทยและโลก | hub.md (กฎ 27 ธ.ค.) · top-players.md | - |
+| 15ก | ไม่ปล่อยเวลาทิ้ง (ติ๊ดสั่ง 27 ธ.ค.) | วันละ 5 รอบ: 06:53 Daily hub · 12:08 Noon leader check · 14:17 17:17 20:17 SEO gap check · ไม่มีงานค้าง = เปิดดูเจ้าท็อปเพิ่ม ห้ามจบเปล่า ห้ามแก้หน้าให้ดูเหมือนมีงาน | top-players.md · competitor-gaps.md | - |
 | 16 | AI แนะนำเราไหม (Google AI, ChatGPT) | 26 ธ.ค. ได้ 1 จาก 6 เช็กทุกเสาร์ | geo-monitor.csv | - |
 | 12 | Bing Places | รอจดหมายรหัส | seo-queue.md | จดหมาย |
 
