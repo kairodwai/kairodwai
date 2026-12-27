@@ -154,7 +154,7 @@ G = [
                     ('Autospinn: วิธีคำนวณภาษีรถยนต์', 'https://www.autospinn.com/2021/03/car-tax-2021-82148'),
                     ('กรมการขนส่งทางบก สายด่วน 1584', 'https://www.dlt.go.th/')]))),
     # หน้าเกี่ยวกับเรา (E-E-A-T): ใช้เฉพาะข้อเท็จจริงที่เว็บ/แอดใช้อยู่แล้ว + รูปส่งมอบจริง — ไม่ใส่ปีที่เปิด จำนวนทีม จนกว่า Moss ยืนยัน · ชื่อผู้ควบคุมข้อมูลอยู่หน้า privacy เท่านั้น
-    dict(slug='sell-car-insurance', crumb='ขายรถแล้ว ประกันรถทำยังไง', pub='2026-11-08', mod='2026-12-25',
+    dict(slug='sell-car-insurance', crumb='ขายรถแล้ว ประกันรถทำยังไง', pub='2026-11-08', mod='2026-12-27',
          title='ขายรถแล้ว ประกันรถยนต์ทำยังไง โอนให้คนซื้อ หรือยกเลิกรับเงินคืน | ขายรถไว',
          desc='ขายรถที่ประกันยังไม่หมด เลือกได้ 2 ทาง โอนกรมธรรม์ให้เจ้าของใหม่ หรือยกเลิกแล้วรับเบี้ยคืนตามจำนวนวันที่คุ้มครองไปแล้ว พร้อมตารางคืนเบี้ย เอกสาร และกรณีประกันระบุชื่อผู้ขับ',
          h1='<span style="white-space: nowrap;">ขายรถแล้ว</span> <span style="white-space: nowrap;">ประกันรถทำยังไง</span>',
@@ -181,12 +181,22 @@ G = [
              + P.format('กรมธรรม์ชั้น 1 เขียนไว้ว่า ถ้าขายรถให้คนที่ทำอาชีพรับซื้อขายรถ ความคุ้มครองสิ้นสุดตั้งแต่ตอนที่ขาย ไม่ต้องรอโอนเล่ม กรณีนี้บริษัทคืนเบี้ยตามสัดส่วนของวันที่เหลือ ไม่ได้ใช้ตารางด้านบน และต้องคืนภายใน 30 วันนับจากวันที่ได้รับแจ้งหรือรู้ว่าขายแล้ว โทรแจ้งบริษัทประกันทันทีที่ขาย แล้วเก็บสัญญาซื้อขายไว้เป็นหลักฐานวันขาย ส่วน พ.ร.บ. ยังคุ้มครองติดไปกับรถจนหมดอายุ')
              + H2.format('ยกเลิกวันไหนดี')
              + P.format('ให้ความคุ้มครองสิ้นสุดวันเดียวกับวันส่งมอบรถ ถ้ายกเลิกก่อน รถยังอยู่กับคุณโดยไม่มีประกัน ถ้ายื่นช้าเกินไป เงินคืนก็ลดลงตามวันที่เพิ่มขึ้น เอกสารโอนรถดูได้ที่ <a href="/documents/">เอกสารขายรถ · โอนรถ</a>')
+             + H2.format('ก่อนส่งกุญแจ เก็บอะไรออกจากรถบ้าง')
+             + P.format('นอกจากประกัน ยังมีของและข้อมูลส่วนตัวที่คนมักลืมไว้ในรถ ไล่ตามนี้ก่อนวันส่งมอบ')
+             + UL([('Easy Pass (บัตรทางด่วน)', 'ถอดออกมา จะย้ายไปคันใหม่ก็แจ้งเปลี่ยนทะเบียน ถ้าเลิกใช้ ส่งอุปกรณ์คืนครบชุด การทางพิเศษฯ โอนเงินที่เหลือเข้าบัญชีให้ภายใน 20 วันทำการ'),
+                   ('M-Flow (ทางด่วนไม่มีไม้กั้น)', 'ระบบคิดเงินจากเลขทะเบียน เปิดดูในบัญชีว่ายังมีทะเบียนคันนี้อยู่ไหม แล้วเอาออก'),
+                   ('มือถือที่เคยต่อกับรถ', 'ลบบลูทูธกับรายชื่อโทรศัพท์ในจอรถ ออกจากระบบทุกแอป แล้วสั่งคืนค่าโรงงานถ้ารถมีเมนูนี้'),
+                   ('ที่อยู่ในแผนที่นำทาง', 'ลบตำแหน่งบ้าน ที่ทำงาน และที่ที่เพิ่งไป'),
+                   ('กล้องหน้ารถ', 'ถอดการ์ดหน่วยความจำ หรือลบคลิปเก่าก่อน'),
+                   ('รีโมตประตูบ้านและของในช่องเก็บของ', 'ดูช่องหน้ารถ ใต้เบาะ และช่องยางอะไหล่ มักมีใบเสร็จหรือเอกสารที่มีที่อยู่คุณ')])
              + CTA.format('อยากรู้ราคารถคุณ')
              + SRC([('รู้ใจ: เวนคืนกรมธรรม์ประกันภัยรถยนต์ ได้เงินคืนเท่าไหร่ (ตารางอัตราคืนเบี้ย)', 'https://www.roojai.com/article/car-insurance-tips/should-know-before-expropriate-insurance-policy/'),
                     ('รู้ใจ: เงื่อนไขกรมธรรม์ประกันภัยรถยนต์ประเภท 1 หัวข้อการโอนรถยนต์ (มิ.ย. 2568)', 'https://www.roojai.com/documents/v3/doc2025/mc/rji/th/MC_TYPE1_RJI_V3_202506_TH.pdf'),
                     ('รู้ใจ: เงื่อนไขกรมธรรม์ พ.ร.บ. การโอนรถ', 'https://roojai.com/documents/v1/doc2024/mc/rji/th/MC_COMPULSORY_RJI_V1_202409_TH.pdf'),
                     ('ไทยประกันภัย: ขายรถ-เปลี่ยนมือเจ้าของ ประกันที่ทำไว้ควรยกเลิกหรือแถม', 'https://www.ttib.co.th/blogs/cars/insurance-selling-car-82/'),
-                    ('ชอบรถ: ขายรถ ต้องยกเลิกประกันไหม เจ้าของใหม่ใช้ตัวเดิมได้หรือเปล่า', 'https://chobrod.com/tips-buy-sell/buy-a-used-car-with-a-car-insurance-can-i-use-it-1090')]))),
+                    ('ชอบรถ: ขายรถ ต้องยกเลิกประกันไหม เจ้าของใหม่ใช้ตัวเดิมได้หรือเปล่า', 'https://chobrod.com/tips-buy-sell/buy-a-used-car-with-a-car-insurance-can-i-use-it-1090'),
+                    ('การทางพิเศษแห่งประเทศไทย: วิธียกเลิกบัตร Easy Pass', 'https://www.exat.co.th/step-of-cancellation-easypass-26092565/'),
+                    ('Chase: ลบข้อมูลส่วนตัวก่อนขายรถ (ภาษาอังกฤษ)', 'https://www.chase.com/personal/auto/education/selling/how-to-protect-your-privacy-when-you-sell-or-trade-in-a-car')]))),
     dict(slug='car-color-change', crumb='เปลี่ยนสีรถ ต้องแจ้งขนส่งก่อนขายไหม', pub='2026-11-10', mod='2026-12-09',
          title='เปลี่ยนสีรถ ต้องแจ้งขนส่งก่อนขายไหม แจ้งภายในกี่วัน ใช้เอกสารอะไร | ขายรถไว',
          desc='ทำสีใหม่หรือหุ้มฟิล์มเกิน 30% ของตัวรถ ต้องแจ้งนายทะเบียนภายใน 7 วัน ไม่แจ้งปรับไม่เกิน 2,000 บาท ก่อนขายควรแก้สีในเล่มให้ตรงกับรถ ดูเอกสาร ค่าธรรมเนียม 105 บาท และขั้นตอนที่ขนส่ง',
@@ -849,8 +859,40 @@ def pages():
     return {'Docs@' + d['slug']: (d.get('path') or '/guide/' + d['slug'] + '/', d['title'], d['desc']) for d in G}
 
 
+# อ่านต่อท้ายบทความ (27 ธ.ค. 2569): จับคู่ตามเรื่องที่คนขายเจอต่อกัน 8 บทความเดิมมีลิงก์เข้าแค่ 1–2 หน้า
+NEXT = {
+    'lost-registration-book': ['car-loan-paid-off-transfer', 'lost-license-plate', 'sell-car-not-in-my-name'],
+    'deceased-owner-car': ['sell-car-not-in-my-name', 'lost-registration-book', 'transfer-fee'],
+    'transfer-fee': ['car-loan-paid-off-transfer', 'sell-car-income-tax', 'sell-car-other-province'],
+    'car-tax': ['sell-car-traffic-fines', 'sell-car-income-tax', 'transfer-fee'],
+    'sell-car-insurance': ['sell-car-keep-plate-number', 'sell-car-scams', 'sell-crashed-car'],
+    'car-color-change': ['sell-modified-car', 'sell-gas-car', 'sell-crashed-car'],
+    'sell-car-traffic-fines': ['car-tax', 'sell-car-not-in-my-name', 'sell-car-fast'],
+    'sell-gas-car': ['sell-modified-car', 'car-color-change', 'sell-car-fast'],
+    'where-to-sell-car': ['sell-car-scams', 'sell-car-fast', 'used-car-sell-requests-report-2026'],
+    'sell-car-other-province': ['transfer-fee', 'sell-car-keep-plate-number', 'lost-license-plate'],
+    'sell-car-not-in-my-name': ['deceased-owner-car', 'sell-car-scams', 'sell-car-other-province'],
+    'sell-company-car': ['sell-car-income-tax', 'transfer-fee', 'car-loan-paid-off-transfer'],
+    'lost-license-plate': ['lost-registration-book', 'sell-car-keep-plate-number', 'sell-car-other-province'],
+    'sell-modified-car': ['sell-gas-car', 'car-color-change', 'sell-crashed-car'],
+    'sell-car-keep-plate-number': ['lost-license-plate', 'sell-car-insurance', 'transfer-fee'],
+    'sell-car-income-tax': ['sell-company-car', 'transfer-fee', 'used-car-sell-requests-report-2026'],
+    'car-loan-paid-off-transfer': ['lost-registration-book', 'transfer-fee', 'sell-car-insurance'],
+    'used-car-sell-requests-report-2026': ['where-to-sell-car', 'sell-car-fast', 'sell-crashed-car'],
+    'sell-car-scams': ['where-to-sell-car', 'sell-car-not-in-my-name', 'sell-car-insurance'],
+    'sell-crashed-car': ['sell-modified-car', 'sell-car-insurance', 'where-to-sell-car'],
+    'sell-car-fast': ['where-to-sell-car', 'sell-crashed-car', 'sell-company-car'],
+}
+
+
+def _next(slug):
+    if slug not in NEXT: return ''
+    a = ''.join(f'<a href="/guide/{s}/" style="min-height: 52px; padding: 12px 0; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid #DEDBD3; font-size: 17px; line-height: 1.5; color: #141414; text-decoration: none;"><span>{BY[s]["crumb"]}</span><span aria-hidden="true">›</span></a>' for s in NEXT[slug])
+    return '<nav aria-label="บทความที่เกี่ยวข้อง" style="display: flex; flex-direction: column; gap: 12px;">' + H2.format('อ่านต่อ') + '<div style="display: flex; flex-direction: column;">' + a + '</div></nav>'
+
+
 def _body(d):
-    b = d['body']()
+    b = d['body']() + _next(d['slug'])
     if '{MAZDA2}' in b:
         import portfolio
         b = b.replace('{MAZDA2}', portfolio.grid([c for c in portfolio.CARS if c['model'] == 'Mazda 2'], 'h3', portfolio.where))

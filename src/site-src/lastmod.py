@@ -10,6 +10,7 @@ def fp(page):
     b = page[page.find('<body'):]
     i = b.rfind('<footer')
     if i > 0: b = b[:i]
+    b = re.sub(r'<nav aria-label="บทความที่เกี่ยวข้อง".*?</nav>', ' ', b, flags=re.S)   # ลิงก์ "อ่านต่อ" ไม่ใช่เนื้อหา เพิ่มลิงก์ไม่ถือว่าอัปเดตหน้า
     b = re.sub(r'<(script|style|svg|noscript|template)\b.*?</\1>', ' ', b, flags=re.S)
     return hashlib.sha1(re.sub(r'\s+', '', H.unescape(re.sub(r'<[^>]+>', '', b))).encode()).hexdigest()[:16]
 
