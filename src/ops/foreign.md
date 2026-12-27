@@ -4,7 +4,7 @@
 
 ## ขอบเขต (ติ๊ดสั่ง 26 ธ.ค. 13:18 "เอาให้เกี่ยวกับ seo เผื่อมีฝรั่ง จีน ค้นใน seo geo แค่นั้น")
 - ทำแค่ให้ /en/ กับ /zh/ เจอบน Google, Bing และ AI (ChatGPT Gemini Perplexity)
-- ✅ ขึ้นเว็บ · ป้ายบอกภาษา · FAQ ให้ AI อ่าน · llms.txt · sitemap · IndexNow 26 ธ.ค. · ต่อ: ขอ Google เก็บหน้า 27 ธ.ค.
+- ✅ ขึ้นเว็บ · ป้ายบอกภาษา · FAQ ให้ AI อ่าน · llms.txt · sitemap · IndexNow 26 ธ.ค. · ✅ 27 ธ.ค. Google เก็บทั้ง /en/ และ /zh/ แล้ว (เช็กใน Search Console) ไม่ต้องขอซ้ำ
 - ไม่ทำ ไม่เสนอ: Xiaohongshu WeChat Baidu เว็บบอร์ดฝรั่ง กลุ่ม Facebook ต่างชาติ โพสต์เพจภาษาอังกฤษ/จีน
 
 วัดผล 9 ม.ค.: คนกรอกจาก /en/ /zh/ ในชีต + คำค้นใน Search Console
