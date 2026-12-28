@@ -7,7 +7,9 @@
 ดูแล้ว 28 ธ.ค. เที่ยง: car2gold.com (หน้าขายรถ + หน้าติดไฟแนนซ์) · 221616.com Gulliver ญี่ปุ่น (หน้าประเมินราคา ขั้นตอน คู่มือ FAQ 29 ข้อ) · livemotorsale.com (หน้าแรก + หน้าติดไฟแนนซ์) · โซเชียลของ 3 เจ้านี้ดูได้แค่ลิงก์บนเว็บเขา ค้นแล้วไม่เจอตัวเลข
 ดูแล้ว 28 ธ.ค. บ่าย (เบราว์เซอร์): carro.sg หน้าขายรถ · คุณพ้ง หน้าแรก
 
-ถัดไปตามลำดับ: webuycars.co.za (WebFetch เปิดไม่ได้ 28 ธ.ค.) · guazi.com (จีน) · peddle.com · autovilla.co.th
+ดูแล้ว 28 ธ.ค. 14:22 (WebFetch): peddle.com อเมริกา (ศูนย์ช่วยเหลือ + คู่มือเตรียมรับรถ) · autovilla.co.th (หน้าขายรถ FAQ หน้าตรวจสภาพ) · guazi.com จีน (2 บทความคนขาย) · webuycars.co.za แอฟริกาใต้ (หน้าขั้นตอน ส่วน FAQ เห็นแค่คำถาม ไม่เห็นคำตอบ)
+
+ถัดไปตามลำดับ: คิวรอบ 1 หมดแล้ว ให้เติมเจ้าใหม่ก่อน (เช่น wekauto ออสเตรเลีย, carvago, Kavak เม็กซิโก) หรือวนรอบ 2 จาก webuyanycar · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -83,3 +85,15 @@
 | ให้สัญญาและสำเนาบัตรคนซื้อไว้เป็นหลักฐาน | livemotorsale | คู่มือบอกคนขายให้เก็บ แต่ไม่เคยบอกว่าทีมเราให้อะไรไว้บ้าง | รอมอส: ทีมให้สำเนาสัญญากับบัตรคนซื้อทุกคันไหม ทำจริงแล้วค่อยเขียน | https://www.livemotorsale.com/ |
 | จ่ายค่าแนะนำทุกคัน | livemotorsale | ไม่มี | รอมอส: เรื่องเดียวกับแถวแนะนำเพื่อนของ Motorway | https://www.livemotorsale.com/ |
 | ลงชื่อคนเขียนจริงใต้หน้า | livemotorsale | เขียนว่า "ทีมขายรถไว" | รอมอส: เรื่องเดียวกับแถวหน้าคนเขียน | https://www.livemotorsale.com/ |
+| ชื่อในเล่มเป็นคู่สมรสหรือญาติ ขายได้ไหม | peddle | มีแต่เรื่องโอนลอย ไม่มีเรื่องชื่อแฟน ชื่อสองคน สินสมรส | ✅ ทำแล้ว 28 ธ.ค. /guide/sell-car-not-in-my-name/ (ec4cc4b) อ้าง ป.พ.พ. 1361 1476 1480 และ พ.ร.บ.รถยนต์ 17/1 · ยังไม่เจอหน้าขนส่งที่บอกเอกสารเพิ่ม เลยเขียนให้ถาม 1584 | https://help.peddle.com/en/collections/98193-documentation-faq |
+| บอกว่าอะไรทำให้ราคาเปลี่ยนตอนดูรถจริง | peddle | FAQ "ราคาจากรูป กับตอนดูรถจริง ต่างกันไหม" ใน /check-price/ | ทำแล้ว | https://help.peddle.com/en/articles/2067026-why-has-my-offer-changed |
+| เตรียมก่อนวันรับรถ: เอาของออก เอกสาร กุญแจ | peddle | /guide/sell-car-insurance/ และ /documents/ | ทำแล้ว · ถอดป้ายทะเบียนไม่เหมาะ ในไทยป้ายไปกับรถ | https://help.peddle.com/en/articles/3608982-what-should-i-do-to-get-ready-for-my-pickup |
+| ผ่อนหมดแล้วแต่ชื่อยังเป็นไฟแนนซ์ · เจ้าของเสียชีวิต · รถบริษัท · มอบอำนาจ | peddle | มีคู่มือแยกทุกเรื่อง | ทำแล้ว | https://help.peddle.com/en/collections/98193-documentation-faq |
+| คิดได้ 7 วันก่อนตอบรับราคา | peddle | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar | https://peddle.com/blog/peddle-experience/preparing-for-peddle-to-buy-my-car |
+| เปลี่ยนใจไม่ขายได้ ไม่เสียเงิน | autovilla | FAQ "ได้ราคาแล้วต้องขายไหม" ใน /check-price/ และ /about/ | ทำแล้ว | https://autovilla.co.th/ขายรถกับเรา |
+| จ่ายใน 30 นาทีหลังตกลง ปิดไฟแนนซ์ให้ | autovilla | รับเงินทันทีหลังตรวจเสร็จ พาไปปิดยอด | ทำแล้ว | https://autovilla.co.th/ขายรถกับเรา |
+| บอกจำนวนจุดตรวจ (344 / 200+ จุด) | autovilla, guazi | ไม่เคยบอก | รอมอส: เรื่องเดียวกับแถวจำนวนจุดของ Carsome | https://www.guazi.com/article/rmwz/6a913f66cec065002d47035d.html |
+| แนะนำให้ซื้อรายงานตรวจสภาพก่อนขาย | autovilla | ทีมไปตรวจฟรี | ไม่เหมาะ: คนขายไม่ต้องจ่ายค่าตรวจเอง | https://autovilla.co.th/car-inspection-before-buy-sell |
+| เตือนกลโกงคนรับซื้อถึงบ้าน: ค่าตรวจ จ่ายก่อน ส่งรถก่อนได้เงิน ไม่มีสัญญา | guazi | /guide/sell-car-scams/ และ "ถาม 3 ข้อนี้ก่อน" ทุกบทความ | ทำแล้ว | https://www.guazi.com/article/rmwz/6a913f66cec065002d47035d.html |
+| ชดเชยเงินถ้าลดราคาหลังล็อก | guazi | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคา | https://www.guazi.com/article/wlrw/6af3dc855fc804002d9f54b4.html |
+| 4 ขั้น ไม่ต้องตรวจสภาพก่อน จัดเอกสารให้ จ่ายทันที | webuycars.co.za | 3 ขั้น ทีมจัดเอกสารให้ | ทำแล้ว | https://www.webuycars.co.za/how-to-sell-your-car |
