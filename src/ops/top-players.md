@@ -11,7 +11,9 @@
 
 ดูแล้ว 28 ธ.ค. 17:21 (WebFetch): spinny.com อินเดีย (หน้าขายรถ + FAQ 27 ข้อ) · kavak.com เม็กซิโก (หน้าขายรถ ส่วนหน้า FAQ เปิดไม่ได้) · Kira Car เชียงใหม่ (FAQ ใน LINE เห็นแค่บางส่วน)
 
-ถัดไปตามลำดับ: เจ้าใหม่ที่ยังไม่ดู (carsbycash, kkcarbuyer, mgoodprice, wekauto ออสเตรเลีย, carvago) หรือวนรอบ 2 จาก webuyanycar · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 28 ธ.ค. 20:28 (WebFetch): carvago.com เช็ก (หน้าขายรถ มี 3 คำถามที่ไม่เห็นคำตอบ) · carsales.com.au ออสเตรเลีย (Instant Offer + ศูนย์ช่วยเหลือ สำเนา ต.ค.) · carbar.com.au ออสเตรเลีย (หน้าขายรถ + FAQ) · CarGurus อเมริกา (หน้าเอกสารอย่างเดียว)
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · CarGurus อีก 4 หน้า · wekauto ออสเตรเลีย ยังไม่ได้เปิด · หรือวนรอบ 2 จาก webuyanycar · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -108,3 +110,13 @@
 | เอกสารไม่ครบ จ่ายให้บางส่วนก่อน ที่เหลือตามกำหนดในสัญญา | kavak | จ่ายครบตอนรับรถ | ไม่เหมาะ: จ่ายครบทันทีดีกับคนขายกว่า และตรงกับที่เราสอนลูกค้าให้ถาม | https://www.kavak.com/mx/vender-mi-auto |
 | แยกเอกสารเป็นต้องมี / มีแล้วเร็วขึ้น / เฉพาะกรณี | kavak | /documents/ มีเอกสารหลักและแยกตามกรณี | ทำแล้ว | https://www.kavak.com/mx/vender-mi-auto |
 | โอนเงินหน้างานใน 5 นาทีหลังตกลง | Kira Car | ตรวจเสร็จรับเงินทันที | ทำแล้ว | https://page.line.me/482ztrdl/faq/829811116319679 |
+| เจ้าของรถยังไม่บรรลุนิติภาวะ (carsales รับเฉพาะ 18 ปีขึ้นไป) ในไทยคือรถที่ใส่ชื่อลูก | carsales | ไม่มีเลยทุกหน้า | ทำเลยหลัง 11 ม.ค. ใน /guide/sell-car-not-in-my-name/ (ล็อกรอวัดผล) · ที่เจอแล้ว: ป.พ.พ. 1574 (1) พ่อแม่ขายสังหาริมทรัพย์ที่จำนองได้ของผู้เยาว์ ต้องให้ศาลอนุญาตก่อน (https://legardy.com/thai-law/civil-and-commercial-section1435-1598-41/civil-and-commercial-section1574) · ก่อนเขียนต้องหาแหล่งที่ระบุว่าใช้กับรถยนต์ (คู่กับ พ.ร.บ.รถยนต์ 17/1) ยังไม่เจอ | https://help.carsales.com.au/hc/en-gb/articles/360020475032 |
+| ยืนราคา 7 วัน / 48 ชม. | carsales, carbar / carvago | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar | https://www.carsales.com.au/instant-offer |
+| บอกว่าอะไรทำให้ราคาเปลี่ยนตอนดูรถจริง | carsales, carbar | FAQ ใน /check-price/ | ทำแล้ว | https://www.carsales.com.au/instant-offer |
+| เตรียมสมุดเช็คระยะ กุญแจทุกดอก หนังสือยอดปิด | carsales, carbar | หน้าแรก /guide/sell-car-fast/ และ /finance/ | ทำแล้ว | https://help.carsales.com.au/hc/en-gb/articles/360020475032 |
+| ไม่ต้องล้างหรือซ่อมก่อนขาย เปลี่ยนใจได้ก่อนเซ็น | carsales | FAQ ใน /check-price/ | ทำแล้ว | https://www.carsales.com.au/instant-offer |
+| อธิบายว่าทำไมราคารับซื้อต่ำกว่าราคาประกาศ | carbar | /check-price/ หัวข้อ "ราคาประกาศไม่ใช่ราคารับซื้อ" | ทำแล้ว | https://www.carbar.com.au/sell-a-car |
+| บอกรถแบบไหนไม่รับ (ชนหนัก น้ำท่วม) | carbar | /check-price/ หัวข้อ "รับรถแบบไหนบ้าง" | ทำแล้ว | https://www.carbar.com.au/sell-a-car |
+| โอนประกันและแจ้งบัตรทางด่วนหลังขาย | carbar | /guide/sell-car-insurance/ | ทำแล้ว | https://www.carbar.com.au/sell-a-car |
+| จ่ายวันทำการถัดไป | carsales | รับเงินทันทีหลังตรวจเสร็จ | ไม่เหมาะ: ของเราเร็วกว่า | https://www.carsales.com.au/instant-offer |
+| ประมูลให้เต็นท์ เก็บค่าบริการ CZK 2,990 | carvago | ซื้อเอง ไม่มีค่าหัวคิว | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://carvago.com/sell |
