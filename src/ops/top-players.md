@@ -3,7 +3,8 @@
 
 ## คิว
 รอบ 1 · ดูแล้ว 27 ธ.ค.: webuyanycar.com (อังกฤษ) · motorway.co.uk (อังกฤษ) · carsome.co.th · justcar.co.th · motorist.co.th (หน้าประเมินราคา รีวิว FAQ จากสำเนาที่ WebFetch เก็บไว้ 12 ธ.ค.) · กลุ่ม AUTO1 เยอรมัน (autohero.com + เช็กลิสต์ PDF ของ wirkaufendeinauto.de · หน้าแรก wirkaufendeinauto.de ยังเปิดไม่ได้) · carsome.my (FAQ + หน้าขายรถไฟฟ้า) · 154car.com (หน้าแรก ขั้นตอน เอกสาร FAQ)
-ถัดไปตามลำดับ: carro.sg · cars24.com (อินเดีย) · คุณพ้ง (xn--...) · carvana.com/sell-my-car · carmax.com/sell-my-car · car2gold.com · 221616.com (Gulliver ญี่ปุ่น) · webuycars.co.za · livemotorsale.com · guazi.com (จีน) · peddle.com · autovilla.co.th · carwow.co.uk/sell-my-car
+ดูแล้ว 28 ธ.ค. เช้า: cars24.com (หน้าขั้นตอน + Seller Kavach + บทความโอนเล่ม) · carmax.com (รายการ FAQ + 6 คำถามคนขาย) · carwow.co.uk (หน้าขายรถ + คู่มือ) · carvana.com (หน้าของเขาอ่านได้แค่ชื่อกับคำอธิบาย ใช้รีวิวของ carwhere แทน) · carro.sg (หน้าแรกเปิดไม่ได้ อ่านได้บทความเดียว ต้องดูใหม่ด้วยเบราว์เซอร์) · คุณพ้ง (เว็บตัวเองเปิดไม่ได้ มีแค่ข่าว PPTV กับผู้จัดการ เม.ย. 2569 ต้องดูใหม่ด้วยเบราว์เซอร์)
+ถัดไปตามลำดับ: car2gold.com · 221616.com (Gulliver ญี่ปุ่น) · webuycars.co.za (WebFetch เปิดไม่ได้ 28 ธ.ค.) · livemotorsale.com · guazi.com (จีน) · peddle.com · autovilla.co.th · carro.sg กับคุณพ้ง (เบราว์เซอร์)
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -46,3 +47,16 @@
 | รีวิวบนหน้าแรก + วิดีโอรีวิว | 154car (โชว์ราว 10 รีวิว) | 13 รีวิวบนเพจ ไม่มีวิดีโอ | รอทีมขอรีวิวและคลิป | https://www.154car.com/ |
 | เก็บค่าตรวจ RM30 ค่าดำเนินการ RM300–700 | carsome.my | ตรวจและไปดูรถฟรี | ไม่เหมาะ: ของเราฟรีดีกว่า และบอกไว้ทุกหน้าแล้ว | https://www.carsome.my/faqs |
 | เปิดประมูลสด ดูราคาวิ่งได้ | carsome.my | ซื้อเอง | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://www.carsome.my/faqs |
+| คุ้มครองคนขายจนชื่อในเล่มเปลี่ยน มีทนายให้ (Seller Kavach) | cars24 | บอกแค่ว่าให้รีบโอน | ✅ ทำแล้ว 28 ธ.ค. หัวข้อ "คนซื้อยังไม่ไปโอน ทำยังไง" ใน /guide/sell-car-traffic-fines/ (fc7de83) · ประกันหรือทนายให้ลูกค้าไม่เหมาะ: เราดำเนินเรื่องโอนให้เองอยู่แล้ว | https://www.cars24.com/why-cars24/sell-cars-seller-kavach/ |
+| แจ้งคนขายเมื่อโอนชื่อเสร็จ ดูสถานะได้ | cars24 | ไม่เคยเขียนบนเว็บ | รอมอส: ให้ทีมส่งรูปเล่มที่โอนชื่อแล้วให้ลูกค้าทุกคันไหม ทำจริงแล้วค่อยเขียน | https://www.cars24.com/article/seller-kavach-protection-until-rc-transfer |
+| ตอบว่าควรซ่อมก่อนขายไหม (รอยเล็ก ไฟเตือน) | Motorway, cars24, motorist.my | มีเฉพาะรถชนใน /guide/sell-crashed-car/ | ✅ ทำแล้ว 28 ธ.ค. FAQ ใน /check-price/ (80e4d02) ไม่ใส่ตัวเลขเงินของเขา เพราะไม่มีแหล่งไทย | https://motorway.co.uk/sell-my-car/guides/should-i-fix-repairs-before-i-sell-my-car |
+| ยืนราคา 7 วัน | carvana, carmax | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar | https://www.carmax.com/articles/selling-your-car-top-6-questions |
+| บทความช่วงไหนควรขาย | cars24, carro | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง รวมกับแถว "ขายรถช่วงไหนดี" | https://carro.co/sg/blog?p=16922 |
+| คู่มือถ่ายรูปรถให้ขายได้ | carwow | มีใน /check-price/ และ /guide/sell-car-fast/ บอกมุมและให้ถ่ายรอย | ทำแล้ว | https://www.carwow.co.uk/sell-my-car/guides/how-to-sell-a-car |
+| คู่มือรถแต่ง เจ้าของเสียชีวิต ติดไฟแนนซ์ เล่มหาย เลขทะเบียนสวย ภาษีขายรถ | carwow | มีครบทุกเรื่อง | ทำแล้ว | https://www.carwow.co.uk/Sell-my-car |
+| ขายรถที่สตาร์ทไม่ติด จอดทิ้ง ภาษีขาด | carwow | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง (แถวรถจอดนาน) ต้องถามทีมก่อนว่ารับรถสตาร์ทไม่ติดไหม | https://www.carwow.co.uk/Sell-my-car |
+| ขายรถบริษัททีละหลายคัน | carmax | /guide/sell-company-car/ เป็นรถบริษัททั่วไป ไม่ได้พูดเรื่องหลายคัน | รอมอส: ทีมรับซื้อทีละหลายคันไหม | https://www.carmax.com/faq/selling-a-car |
+| รีวิว Trustpilot 87,250 | carwow | 13 รีวิวบนเพจ | รอทีมขอรีวิว | https://www.carwow.co.uk/Sell-my-car |
+| จ่ายปิดไฟแนนซ์ให้โดยตรง มีคนบ่นว่าโอนช้า | carvana | ทีมพาไปปิดยอดกับไฟแนนซ์ต่อหน้า | ทำแล้ว | https://www.carwhere.com/guides/sell-to-carvana-review |
+| ให้เต็นท์หลายเจ้าประมูล 1,500 ถึง 6,000 ราย | cars24, carwow | ซื้อเอง | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://www.cars24.com/how-it-works |
+| ออกข่าวเล่าเรื่องร้าน 40 ปี | คุณพ้ง (PPTV, ผู้จัดการ) | ส่งเมลให้สื่อแล้ว ยังไม่มีใครลง | รอคำตอบเมล ตาม 5 ม.ค. ไม่ซื้อข่าว | https://www.pptvhd36.com/wealth/trick-trend/274101 |
