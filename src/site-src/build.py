@@ -469,6 +469,7 @@ def extras():
     _llms += ['', '## บทความและเครื่องคิดเลข']
     for _g in guides.G:
         if _g.get('slug') == 'mazda2': _llms.append(f"- [รับซื้อ Mazda2 มือสอง]({DOMAIN}/mazda/mazda2/)"); continue
+        if _g.get('slug') == 'atto3': _llms.append(f"- [รับซื้อ BYD Atto 3 มือสอง]({DOMAIN}/byd/atto-3/)"); continue
         if _g.get('path') or not _g.get('slug'): continue
         _llms.append(f"- [{re.sub('<[^>]+>', '', _g['crumb'])}]({DOMAIN}/guide/{_g['slug']}/)")
     # IndexNow key (Bing/Yandex/Naver รู้ว่าหน้าเปลี่ยน · Bing ป้อน ChatGPT search) 18 ธ.ค. 2026
