@@ -349,7 +349,7 @@ def _areas(body, d, slug, _r=None):
     else:
         body = body[:a] + body[a:body.index('>', a) + 1] + ''.join(li + pre + x + '</li>' for x in d['areas']) + body[b:]
     e = body.index('</section>', a) + len('</section>')
-    body = body[:e] + cover_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + video_block(slug) + body[e:]
+    body = body[:e] + cover_block(slug) + pattaya_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + video_block(slug) + body[e:]
     return body
 
 
@@ -427,6 +427,22 @@ def metro_block(slug):
     return (_SEC.format(id=' id="ปริมณฑล"') + _H2.format('ปริมณฑลที่ทีมไปดูรถถึงบ้าน')
             + _P.format('ทีมไปดูรถถึงบ้านครบทั้ง 5 จังหวัดปริมณฑล นัดวันเวลาที่คุณสะดวกเหมือนในกรุงเทพฯ ตรวจรถไม่เกิน 30 นาที ตรวจเสร็จโอนเงินทันที เอกสารโอนทีมเตรียมมาให้เซ็นที่บ้าน')
             + '<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 760px;">' + items + '</ul></div></section>')
+
+
+# C2) พัทยา อยู่ในหน้า /chonburi/ (28 ธ.ค. 69): AI ของ Google มีกลุ่มคำ "รับซื้อรถมือสอง พัทยา" แยกแล้ว แต่ในหน้ามีแค่คำถามท้ายหน้า · ใช้เฉพาะข้อเท็จจริงที่มีบนเว็บอยู่แล้ว
+def pattaya_block(slug):
+    if slug != 'chonburi':
+        return ''
+    A = lambda u, t: f'<a href="{u}" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">{t}</a>'
+    B = '<strong style="color: #141414;">{}</strong> {}'
+    items = [B.format('รถจอดอยู่คอนโด', 'ตอนนัดบอกชื่อคอนโดกับชั้นที่จอด ถ้าตึกต้องแลกบัตรเข้า แจ้งนิติไว้ก่อน ทีมตรวจรถไม่เกิน 30 นาที'),
+             B.format('รถป้ายกรุงเทพฯ หรือป้ายจังหวัดอื่น', 'ขายที่พัทยาได้ ไม่ต้องย้ายทะเบียนก่อน อ่านเพิ่มที่ ' + A('/guide/sell-car-other-province/', 'ขายรถป้ายทะเบียนต่างจังหวัด')),
+             B.format('ยังผ่อนไม่หมด', 'ทีมพาไปปิดยอดกับไฟแนนซ์ แล้วจ่ายส่วนต่างให้คุณ ดูขั้นตอนที่ ' + A('/finance/', 'ขายรถติดไฟแนนซ์')),
+             B.format('เจ้าของรถเป็นชาวต่างชาติ', 'ขายได้ คนที่มีชื่อในเล่มทะเบียนเป็นคนเซ็น ใช้สำเนาพาสปอร์ตกับหลักฐานที่อยู่ในไทย ส่งหน้านี้ให้เจ้าของอ่านได้เลย '
+                      + A('/en/', 'English') + ' · ' + A('/zh/', '<span style="white-space: nowrap;">中文</span>'))]
+    return (_SEC.format(id=' id="พัทยา"') + _H2.format('รับซื้อรถมือสอง พัทยา ดูรถถึงบ้านหรือคอนโด')
+            + _P.format('อยู่พัทยาไม่ต้องขับรถเข้าตัวเมืองชลบุรี ส่งรูปรถ 5 มุมมาก่อน ทีมแจ้งราคาใน 5 นาที ช่วง 8:00–20:00 ถ้าราคาโอเคค่อยนัดวันเวลาที่คุณสะดวก ทีมไปหาถึงที่ ไม่มีค่าเดินทาง ตรวจเสร็จรับเงินทันที')
+            + '<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 760px;">' + ''.join(_LI.format(x) for x in items) + '</ul></div></section>')
 
 
 # D) คลิปประจำจังหวัด (Moss 23 ธ.ค. 69) · ไฟล์ใน /video/ · ย่อหน้า = สรุปสิ่งที่คนในคลิปพูดจริง · preload=none ไม่ถ่วงความเร็วหน้า
