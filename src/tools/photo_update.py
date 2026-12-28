@@ -7,6 +7,7 @@ import portfolio, provinces_all
 
 API = 'https://script.google.com/macros/s/AKfycbxNPhptcN66kGl4Bm6eiwsQSp-TrAnTsCn3GDosZFSn0Q5XYKdPozMqyXEBrHLWrxS_/exec'
 HASH = 'b749698f5421420ddbf30d5d018e91db619285004bdd06b52c798f7479da3d66'   # SHA-256 รหัสทีม (Apps Script เช็คซ้ำฝั่งเซิร์ฟเวอร์)
+HASH2 = '3c62ea9a18c97b1314001d8830f7033d9829214d49ce11687b01cb21a89760dc'   # SHA-256 ของกุญแจในลิงก์ทีม (มอส 28 ธ.ค.: ไม่ต้องพิมพ์รหัส) ลิงก์ = /photo-update/#k=<กุญแจ> · ห้ามเขียนกุญแจตรงๆ ใน repo
 SHORT = {'กรุงเทพฯ': 'กรุงเทพฯ', 'นครราชสีมา': 'โคราช', 'พระนครศรีอยุธยา': 'อยุธยา', 'สงขลา': 'หาดใหญ่ สงขลา'}
 FREQ = ['กรุงเทพฯ', 'นครราชสีมา', 'เชียงใหม่', 'เชียงราย', 'ขอนแก่น', 'ประจวบคีรีขันธ์', 'สระบุรี', 'พระนครศรีอยุธยา', 'อุดรธานี', 'บุรีรัมย์', 'อุบลราชธานี']
 HUBS = ['ชลบุรี', 'ระยอง', 'พิษณุโลก', 'สงขลา']
@@ -84,7 +85,7 @@ label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px
 #gate h1{margin:0;font-size:24px;font-weight:600} #gate p{margin:0;color:var(--mut);font-size:16px}
 #gf{width:100%;max-width:320px;display:flex;flex-direction:column;gap:12px}
 </style></head><body>
-<div id="gate"><h1>รูปส่งมอบ</h1><p>ใส่รหัสทีมเพื่อเข้าใช้</p>
+<div id="gate"><h1>รูปส่งมอบ</h1><p>เปิดจากลิงก์ของทีม หรือใส่รหัสทีม</p>
 <form id="gf"><input id="gp" class="inp" type="password" autocomplete="current-password" placeholder="รหัสทีม"><button class="btn">เข้าใช้</button><p id="ge" class="msg err"></p></form></div>
 <div class="hdr"><h1>รูปส่งมอบ</h1><p id="sum">ขึ้นเว็บแล้ว __TOT__ รูป · __PROVS__ จังหวัด</p>
 <input id="q" class="search" type="search" placeholder="ค้นหาจังหวัด" autocomplete="off"></div>
@@ -104,13 +105,15 @@ label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px
  <p class="note">เบลอหน้าลูกค้ากับป้ายทะเบียนก่อนขึ้นเว็บทุกรูป</p>
 </div>
 <script>
-var API="__API__",H="__HASH__",DATA=__DATA__,GROUPS=__GROUPS__,CODE='',PEND=[],cur=null,files=[];
+var API="__API__",H=["__HASH__","__HASH2__"],DATA=__DATA__,GROUPS=__GROUPS__,CODE='',PEND=[],cur=null,files=[];
 function $(i){return document.getElementById(i)}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 async function sha(v){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return [].map.call(new Uint8Array(b),function(n){return n.toString(16).padStart(2,'0')}).join('')}
 function enter(code){CODE=code;$('gate').remove();load()}
-try{var sv=localStorage.getItem('pu_code');if(sv){sha(sv).then(function(h){if(h===H)enter(sv)})}}catch(e){}
-$('gf').addEventListener('submit',async function(e){e.preventDefault();var v=$('gp').value;if(await sha(v)===H){try{localStorage.setItem('pu_code',v)}catch(e){}enter(v)}else $('ge').textContent='รหัสไม่ถูก ลองใหม่'});
+(async function(){var m=location.hash.match(/^#k=([a-z0-9]+)$/),sv=m&&m[1];if(sv)history.replaceState(null,'',location.pathname);
+ if(sv&&H.indexOf(await sha(sv))>=0){try{localStorage.setItem('pu_code',sv)}catch(e){}return enter(sv)}
+ try{sv=localStorage.getItem('pu_code')}catch(e){sv=''}if(sv&&H.indexOf(await sha(sv))>=0)enter(sv)})();
+$('gf').addEventListener('submit',async function(e){e.preventDefault();var v=$('gp').value;if(H.indexOf(await sha(v))>=0){try{localStorage.setItem('pu_code',v)}catch(e){}enter(v)}else $('ge').textContent='รหัสไม่ถูก ลองใหม่'});
 function api(b){b.code=CODE;return fetch(API,{method:'POST',body:JSON.stringify(b),headers:{'Content-Type':'text/plain;charset=utf-8'}}).then(function(r){return r.json()})}
 function load(){render();api({type:'delivList'}).then(function(r){if(r&&r.ok){PEND=r.pending||[];render()}}).catch(function(){})}
 function render(){
@@ -152,7 +155,7 @@ $('send').addEventListener('click',async function(){
  else{$('sm').className='msg err';$('sm').textContent=(n-ok)+' รูปส่งไม่ผ่าน เน็ตอาจหลุด กดส่งรูปอีกครั้ง';this.disabled=false;render()}
 });
 </script></body></html>'''
-page = (page.replace('__API__', API).replace('__HASH__', HASH).replace('__TOT__', str(tot)).replace('__PROVS__', str(provs))
+page = (page.replace('__API__', API).replace('__HASH__', HASH).replace('__HASH2__', HASH2).replace('__TOT__', str(tot)).replace('__PROVS__', str(provs))
         .replace('__DATA__', json.dumps(data, ensure_ascii=False)).replace('__GROUPS__', json.dumps([g for g, _ in groups], ensure_ascii=False)))
 os.makedirs(os.path.join(ROOT, 'photo-update'), exist_ok=True)
 open(os.path.join(ROOT, 'photo-update', 'index.html'), 'w').write(page)
