@@ -19,6 +19,7 @@ TELLS = ['อย่างไรก็ตาม', 'นอกจากนี้', 
 def main_text(path):
     s = open(os.path.join(ROOT, path.strip('/'), 'index.html'), encoding='utf-8').read()
     s = s[s.index('<div id="root">'):]
+    s = re.sub(r'<script>\(function\(\)\{document\.querySelectorAll\("\.kc"\).*?</script>', ' ', s, flags=re.S)   # สคริปต์แถบเลื่อนรูปอยู่กลางบทความ ไม่ใช่ท้ายหน้า
     s = re.split(r'<script', s)[0]
     s = re.sub(r'<header.*?</header>|<footer.*?</footer>|<form.*?</form>', ' ', s, flags=re.S)
     s = re.sub(r'<(br|/p|/li|/h\d|/summary|/span|/a|/div)[^>]*>', '\n', s)
