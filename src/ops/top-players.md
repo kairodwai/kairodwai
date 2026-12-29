@@ -19,7 +19,9 @@
 
 ดูแล้ว 29 ธ.ค. บ่าย (WebFetch): carsome.co.th รอบ 2 (หน้าขายรถ + FAQ คนขาย 13 ข้อ) · justcar.co.th รอบ 2 (หน้าแรก + บทความโบนัสปิดไฟแนนซ์) · motorway.co.uk เพิ่มหน้าใบเสร็จขายรถและรายชื่อคู่มือ 35 เรื่อง · motorist.co.th (FAQ ซื้อขายรถ) · one2car.com (บทความสัญญาซื้อขาย)
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 29 ธ.ค. 17:30 (WebFetch): KTC (บทความ 11 เว็บขายรถ + FAQ คนขาย) · one2car.com (7 เทคนิคคนขาย) · edmunds.com อเมริกา (หน้าขายรถ + FAQ) · kbb.com อเมริกา (10 ขั้นขายรถ) · carmax.com รอบ 2 (เห็นแค่รายชื่อคำถาม 19 ข้อ ไม่เห็นคำตอบ) · เปิดไม่ได้: chobrod.com, tcc-rodban.com, 154car.com รอบ 2
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, tcc-rodban, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -153,3 +155,15 @@
 | ลูกค้าไปโอนที่ศูนย์ของเขา | Carsome | ทีมไปหาถึงบ้าน | ไม่เหมาะ: ของเราสะดวกกว่า | https://www.carsome.co.th/faqs |
 | ขายแล้วได้คูปอง 10,000 บาทซื้อรถคันใหม่กับเขา | Carsome | - | ไม่เหมาะ: เราไม่ได้ขายรถ | https://www.carsome.co.th/faqs |
 | ช่วงไหนควรขาย | motorist | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง รวมกับแถว "ขายรถช่วงไหนดี" ของเขาไม่มีแหล่งอ้างอิง | https://www.motorist.co.th/en/article/4836/top-faqs-about-buying-and-selling-cars |
+| จำนำเล่มทะเบียนอยู่ ขายรถได้ไหม (ต่างจากติดไฟแนนซ์: ชื่อในเล่มยังเป็นเจ้าของ แต่เล่มอยู่กับบริษัทสินเชื่อ) | เจอตอนไล่ KTC ที่ชวนจำนำเล่มแทนขาย | ไม่มีเลยทุกหน้า มีแค่ "ไม่รับรถหลุดจำนำ" ซึ่งคนละเรื่องและอ่านแล้วอาจเข้าใจผิด | ทำเลยหลัง 9 ม.ค. ใน /finance/ (ล็อกรอวัดผล) ทำพร้อมแถว "ผ่อนไม่ถึงปี" · ข้อเท็จจริงที่หาไว้แล้ว: ศรีสวัสดิ์บอกว่าชื่อในเล่มไม่เปลี่ยน คืนเล่มใน 10 วันทำการหลังปิดยอด · เงินติดล้อบอกราว 7 วันใน กทม. ปริมณฑล ( https://www.tidlor.com/th/article/financial/debt-management/return-the-car-registration-book ) · ส่วนที่บอกว่าทีมเรารับไหม รอมอส | https://sawad.co.th/article/what-is-car-title-loan-everything-you-need-to-know |
+| รถอยู่ในรายการเรียกคืนถุงลมทาคาตะ ขายได้ไหม | ไม่มีเจ้าไหนตอบ (KBB ก็ไม่พูดถึง) คิดเพิ่มเอง | ไม่มี | ไม่เหมาะ: รายชื่อรุ่นที่ Sanook ลงไว้มีปี 2016 แค่ Mitsubishi Lancer รุ่นเดียว ที่เหลือเก่ากว่าเกณฑ์รับซื้อของเรา | https://www.sanook.com/auto/97280/ |
+| ลองขับให้ปลอดภัย: นั่งไปด้วย ขอดูใบขับขี่ | KBB | /guide/where-to-sell-car/ และ /guide/sell-car-scams/ | ทำแล้ว | https://www.kbb.com/car-advice/10-steps-for-selling-your-car/ |
+| ดูเงินเข้าจริงก่อนส่งกุญแจ อย่าดูแค่สลิป | KBB, KTC | /guide/sell-car-fast/ และ /guide/sell-car-scams/ | ทำแล้ว · เรื่องเช็คธนาคารปลอมไม่ใส่ ของเราโอนเข้าบัญชี | https://www.kbb.com/car-advice/10-steps-for-selling-your-car/ |
+| ซ่อมก่อนขายไหม โอนลอยได้ไหม เล่มหายทำยังไง ภาษีเงินได้จากการขายรถ | KTC | /check-price/ /documents/ /guide/lost-registration-book/ /guide/sell-car-income-tax/ | ทำแล้ว | https://www.ktc.co.th/article/auto/car/places-to-sell-second-hand-car-atpb |
+| รายชื่อ 11 เว็บขายรถ ไม่มีเรา | KTC | ส่งเมลหา KTC แล้ว ตาม 6 ม.ค. | รอคำตอบเมล | https://www.ktc.co.th/article/auto/car/places-to-sell-second-hand-car-atpb |
+| ให้ราคาเท่าเจ้าอื่นไหม (Edmunds ตอบตรงๆ ว่าไม่มีนโยบายนี้) | Edmunds | บอกวิธีเทียบราคาหลายเจ้า แต่ไม่ได้บอกว่าเราสู้ราคาไหม | รอมอส: รวมกับเรื่องยืนราคากี่วัน | https://www.edmunds.com/sellmycar |
+| ราคาใช้ได้ 7 วัน | Edmunds, KBB | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar | https://www.edmunds.com/sellmycar |
+| ชื่อในเล่มสองคนต้องเซ็นทั้งคู่ · ยอดหนี้สูงกว่าราคารถ | Edmunds | /guide/sell-car-not-in-my-name/ และ /finance/ | ทำแล้ว | https://www.edmunds.com/sellmycar |
+| ขายได้โดยไม่ต้องซื้อรถกับเขา · ไปรับรถถึงที่ | CarMax | เราไม่ขายรถอยู่แล้ว และทีมไปถึงบ้านทุกคัน | ทำแล้ว | https://www.carmax.com/faq/selling-a-car |
+| ขายรถบริษัททีละหลายคัน | CarMax | /guide/sell-company-car/ ไม่ได้พูดเรื่องหลายคัน | รอมอส: เรื่องเดิม ทีมรับทีละหลายคันไหม | https://www.carmax.com/faq/selling-a-car |
+| คำศัพท์ในประกาศขายรถ (มือเดียว ไม่แก๊ส) | One2car | ไม่มี | ไม่เหมาะ: เป็นความรู้ทั่วไปสำหรับคนลงประกาศเอง เลิกเขียนแนวนี้แล้วตั้งแต่ 19 ธ.ค. | https://www.one2car.com/ข่าว/tips-on-how-to-sell-a-car-131600/131600 |
