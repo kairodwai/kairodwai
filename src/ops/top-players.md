@@ -17,7 +17,9 @@
 
 ดูแล้ว 29 ธ.ค. เที่ยง (WebFetch): rodpromptkai.com ไทย (หน้าแรก + 3 บทความคนขาย) · motorway.co.uk รอบ 2 (วันรับรถ การรับเงิน หลังขาย รายชื่อคำถาม 30 ข้อ หน้าแรกของรายการ) · heydealer.com เกาหลี (คำถามคนขาย + บทความโอนชื่อ) · autotrader.co.uk อังกฤษ (บทความขายไม่ออกหน้าเดียว) · โซเชียลของทั้ง 4 เจ้ายังไม่ได้เปิดดู
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก carsome.co.th · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 29 ธ.ค. บ่าย (WebFetch): carsome.co.th รอบ 2 (หน้าขายรถ + FAQ คนขาย 13 ข้อ) · justcar.co.th รอบ 2 (หน้าแรก + บทความโบนัสปิดไฟแนนซ์) · motorway.co.uk เพิ่มหน้าใบเสร็จขายรถและรายชื่อคู่มือ 35 เรื่อง · motorist.co.th (FAQ ซื้อขายรถ) · one2car.com (บทความสัญญาซื้อขาย)
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -144,3 +146,10 @@
 | ประกันรถหลังขาย ยกเลิกวันไหน | Heydealer | /guide/sell-car-insurance/ | ทำแล้ว · กฎเกาหลีไม่เหมือนไทย ไม่เอามาใช้ | https://www.heydealer.com/qna |
 | ดูราคาฟรี ไม่ต้องขายก็ได้ | Heydealer | FAQ ใน /check-price/ | ทำแล้ว | https://www.heydealer.com/qna |
 | ให้เต็นท์ประมูล 48 ชม. | Heydealer | ซื้อเอง | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://www.heydealer.com/qna |
+| สัญญาหรือใบเสร็จขายรถต้องเขียนอะไรบ้าง | Motorway, One2car | บอกแค่ให้ทำสัญญา 2 ฉบับ ไม่มีรายการ | ✅ ทำแล้ว 29 ธ.ค. /guide/sell-car-scams/ (888c2c6) 7 รายการ + ป.พ.พ. 456 + ฎีกา 1025/2522 ไม่แตะ title/H1 | https://motorway.co.uk/sell-my-car/guides/how-to-write-a-receipt-when-selling-a-car · https://www.one2car.com/ข่าว/car-sale-and-purchase-agreement-138640/138640 |
+| ปิดไฟแนนซ์เองก่อนขาย หรือขายทั้งที่ยังผ่อน เทียบเงินที่ต้องสำรอง | justcar | /finance/ ยังไม่เทียบสองทางนี้ | ทำเลยหลัง 9 ม.ค. เพราะ /finance/ ล็อกรอวัดผล ทำพร้อมแถว "ผ่อนไม่ถึงปี" ของ car2gold | https://justcar.co.th/bonus-car-payoff/ |
+| ขายแทนเจ้าของ เงินเข้าบัญชีชื่อเจ้าของในเล่ม | Carsome | /documents/ มอบอำนาจ · /guide/sell-car-scams/ บอกว่าโอนเข้าบัญชีเจ้าของรถ | ทำแล้ว | https://www.carsome.co.th/faqs |
+| รถบริษัท รถติดไฟแนนซ์ รถตู้ ไม่มีค่าใช้จ่าย เอกสารที่ใช้ | Carsome | /guide/sell-company-car/ /finance/ /hyundai/ /documents/ | ทำแล้ว | https://www.carsome.co.th/faqs |
+| ลูกค้าไปโอนที่ศูนย์ของเขา | Carsome | ทีมไปหาถึงบ้าน | ไม่เหมาะ: ของเราสะดวกกว่า | https://www.carsome.co.th/faqs |
+| ขายแล้วได้คูปอง 10,000 บาทซื้อรถคันใหม่กับเขา | Carsome | - | ไม่เหมาะ: เราไม่ได้ขายรถ | https://www.carsome.co.th/faqs |
+| ช่วงไหนควรขาย | motorist | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง รวมกับแถว "ขายรถช่วงไหนดี" ของเขาไม่มีแหล่งอ้างอิง | https://www.motorist.co.th/en/article/4836/top-faqs-about-buying-and-selling-cars |
