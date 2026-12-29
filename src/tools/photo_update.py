@@ -1,6 +1,6 @@
 # หน้า kairodwai.com/photo-update/ (Moss 30 พ.ย. 69): ทีมอัปรูปส่งมอบรถรายจังหวัด → Apps Script เก็บลง Drive + ชีท "รูปส่งมอบ" (รอเบลอ)
 # → Claude เบลอหน้าลูกค้า/ป้ายทะเบียน → portfolio.py → ขึ้นเว็บ. รันใหม่ทุกครั้งที่ portfolio เปลี่ยน: python3 src/tools/photo_update.py
-import os, sys, json, html, hashlib
+import os, re, sys, json, html, hashlib
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.join(ROOT, 'src', 'site-src'))
 import portfolio, provinces_all
@@ -23,6 +23,26 @@ other = [p for p in ALL if p not in seen and p not in been]
 groups = [('จังหวัดที่ไปบ่อย', FREQ), ('จังหวัดอื่นที่มีหน้าเว็บ', HUBS), ('จังหวัดที่เคยไปรับ', been), ('จังหวัดอื่น', other)]
 data = [{'g': gi, 'k': p, 'l': SHORT.get(p, p), 'c': by.get(p, [])} for gi, (_, ps) in enumerate(groups) for p in ps]
 tot = len(portfolio.CARS); provs = len(by)
+
+# รุ่นที่ยังไม่มีรูปบนเว็บ (มอส 29 ธ.ค. "ต้องครบเลย จะให้ลูกน้องคอยอัพ") = รายการรับซื้อทั้งหมด ลบรุ่นที่มีรูปแล้ว
+ALIAS = {'C350e': 'C-Class', 'CLA 250': 'CLA', 'GLA 200': 'GLA', 'GLA 250': 'GLA', 'GLC 250d': 'GLC', 'SLC 300': 'SLC',
+         '320i': 'Series 3', '330e': 'Series 3', '528i': 'Series 5', '3': 'MG3', '2': 'Mazda2', 'Yaris Ativ': 'Yaris ATIV'}
+_h = open(os.path.join(ROOT, 'src', 'design', 'project', 'Price.dc.html')).read()
+CARS_ALL = json.JSONDecoder().raw_decode(_h[_h.index('var CARS = ') + 11:])[0]
+def _has(brand):
+    out = set()
+    for c in portfolio.CARS:
+        if c['brand'] != brand: continue
+        m = re.sub('^' + re.escape(brand) + r'\s*', '', c['model'])
+        m = next((v for k, v in ALIAS.items() if m == k or (len(k) > 2 and m.startswith(k))), m)
+        hit = [x for x in CARS_ALL[brand] if m.lower() == x.lower() or m.lower().startswith(x.lower() + ' ') or x.lower() == 'corolla ' + m.lower()]
+        if hit: out.add(max(hit, key=len))
+
+    return out
+MISS = [(b, len(ms), [m for m in ms if m not in _has(b)]) for b, ms in CARS_ALL.items()]
+MISS = [(b, n, ms) for b, n, ms in MISS if ms]
+nmiss = sum(len(ms) for _, _, ms in MISS); nall = sum(len(m) for m in CARS_ALL.values())
+need = ''.join(f'<section><h3>{b}<span>{"ยังไม่มีเลย" if len(ms) == n else "ขาด " + str(len(ms)) + " จาก " + str(n)}</span></h3><ul>' + ''.join(f'<li>{m}</li>' for m in ms) + '</ul></section>' for b, n, ms in MISS)
 
 page = r'''<!doctype html>
 <html lang="th"><head><meta charset="utf-8">
@@ -56,6 +76,13 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:Kanit,'Noto Sans 
 .empty{height:64px;border:1.5px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--mut);font-size:14px}
 .btn{height:48px;border:0;border-radius:12px;background:var(--green);color:#fff;font:600 17px Kanit,system-ui,sans-serif;width:100%;cursor:pointer}
 .btn:active{filter:brightness(.92)} .btn:disabled{opacity:.5}
+.need{max-width:560px;margin:14px auto 0;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.need details{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.need summary{min-height:56px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;font-weight:600;cursor:pointer;list-style:none}.need summary::-webkit-details-marker{display:none}
+.need summary span{color:var(--amber);font-weight:500;font-size:14px;white-space:nowrap}
+.need .in{padding:0 14px 16px;display:flex;flex-direction:column;gap:16px}.need .in p{margin:0;color:var(--mut);font-size:14px;line-height:1.5}
+.need h3{margin:0 0 8px;font-size:16px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline;gap:8px}.need h3 span{font-size:13px;font-weight:400;color:var(--mut);white-space:nowrap}
+.need ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}.need li{border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
 .none{color:var(--mut);text-align:center;padding:24px 8px;font-size:15px}
 /* sheet */
 .dim{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20}
@@ -89,6 +116,7 @@ label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px
 <form id="gf"><input id="gp" class="inp" type="password" autocomplete="current-password" placeholder="รหัสทีม"><button class="btn">เข้าใช้</button><p id="ge" class="msg err"></p></form></div>
 <div class="hdr"><h1>รูปส่งมอบ</h1><p id="sum">ขึ้นเว็บแล้ว __TOT__ รูป · __PROVS__ จังหวัด</p>
 <input id="q" class="search" type="search" placeholder="ค้นหาจังหวัด" autocomplete="off"></div>
+<div class="need"><details><summary>รุ่นที่ยังไม่มีรูป<span>__NMISS__ รุ่น · กดดู</span></summary><div class="in"><p>ซื้อคันไหนในนี้ ถ่ายหน้ารถ 1 รูปแล้วอัปที่จังหวัดนั้น อัปเฉพาะคันที่เราซื้อจริง พอรูปขึ้นเว็บ ชื่อรุ่นจะหายไปจากรายการเอง</p>__NEED__</div></details></div>
 <div class="list" id="list"></div>
 <div class="dim" id="dim" hidden></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="st">
@@ -155,7 +183,7 @@ $('send').addEventListener('click',async function(){
  else{$('sm').className='msg err';$('sm').textContent=(n-ok)+' รูปส่งไม่ผ่าน เน็ตอาจหลุด กดส่งรูปอีกครั้ง';this.disabled=false;render()}
 });
 </script></body></html>'''
-page = (page.replace('__API__', API).replace('__HASH__', HASH).replace('__HASH2__', HASH2).replace('__TOT__', str(tot)).replace('__PROVS__', str(provs))
+page = (page.replace('__NEED__', need).replace('__NMISS__', str(nmiss)).replace('__API__', API).replace('__HASH__', HASH).replace('__HASH2__', HASH2).replace('__TOT__', str(tot)).replace('__PROVS__', str(provs))
         .replace('__DATA__', json.dumps(data, ensure_ascii=False)).replace('__GROUPS__', json.dumps([g for g, _ in groups], ensure_ascii=False)))
 os.makedirs(os.path.join(ROOT, 'photo-update'), exist_ok=True)
 open(os.path.join(ROOT, 'photo-update', 'index.html'), 'w').write(page)
