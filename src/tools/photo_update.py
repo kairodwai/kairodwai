@@ -44,6 +44,18 @@ MISS = [(b, n, ms) for b, n, ms in MISS if ms]
 nmiss = sum(len(ms) for _, _, ms in MISS); nall = sum(len(m) for m in CARS_ALL.values())
 need = ''.join(f'<section><h3>{b}<span>{"ยังไม่มีเลย" if len(ms) == n else "ขาด " + str(len(ms)) + " จาก " + str(n)}</span></h3><ul>' + ''.join(f'<li>{m}</li>' for m in ms) + '</ul></section>' for b, n, ms in MISS)
 
+# หน้าเว็บ (อยู่ใน sitemap) ที่ยังไม่มีรูปส่งมอบเลย = ส่งก่อน (มอส 29 ธ.ค. "หน้าที่เหลือตามขึ้นให้ครบ") รูปแรกมา หน้านั้นขึ้นเซกชัน "รับซื้อล่าสุด" เองตอน build
+_sm = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
+BP = {'Toyota': 'toyota', 'Honda': 'honda', 'Mercedes-Benz': 'benz', 'BMW': 'bmw', 'MG': 'mg', 'Porsche': 'porsche', 'Mazda': 'mazda', 'Nissan': 'nissan',
+      'Hyundai': 'hyundai', 'Audi': 'audi', 'BYD': 'byd', 'Lexus': 'lexus', 'Mitsubishi': 'mitsubishi'}
+PP = {'สระบุรี': 'saraburi', 'พระนครศรีอยุธยา': 'ayutthaya', 'อุดรธานี': 'udon-thani', 'บุรีรัมย์': 'buriram', 'อุบลราชธานี': 'ubon', 'สงขลา': 'hat-yai', 'ชลบุรี': 'chonburi',
+      'ระยอง': 'rayong', 'พิษณุโลก': 'phitsanulok', 'เชียงใหม่': 'chiang-mai', 'เชียงราย': 'chiang-rai', 'ขอนแก่น': 'khon-kaen', 'ประจวบคีรีขันธ์': 'prachuap', 'นครราชสีมา': 'korat'}
+_live = lambda slug: f'kairodwai.com/{slug}/<' in _sm
+e_b = [b for b, s in BP.items() if _live(s) and not any(c['bslug'] == s for c in portfolio.CARS)]
+e_p = [SHORT.get(p, p) for p, s in PP.items() if _live(s) and not any(c['pslug'] == s for c in portfolio.CARS)]
+_ul = lambda t, xs: f'<h3>{t}</h3><ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>' if xs else ''
+first = (f'<section class="first"><h2>ส่งก่อน<span>{len(e_b) + len(e_p)} หน้าเว็บยังไม่มีรูปเลย</span></h2>' + _ul('ยี่ห้อ', e_b) + _ul('จังหวัด', e_p) + '</section>') if e_b or e_p else ''
+
 page = r'''<!doctype html>
 <html lang="th"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -77,6 +89,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:Kanit,'Noto Sans 
 .btn{height:48px;border:0;border-radius:12px;background:var(--green);color:#fff;font:600 17px Kanit,system-ui,sans-serif;width:100%;cursor:pointer}
 .btn:active{filter:brightness(.92)} .btn:disabled{opacity:.5}
 .need{max-width:560px;margin:14px auto 0;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.need .first{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}.need .first h2{margin:0 0 12px;font-size:17px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.need .first h2 span{color:var(--amber);font-weight:500;font-size:14px;white-space:nowrap}.need .first h3{font-size:14px;font-weight:400;color:var(--mut)}.need .first ul+h3{margin-top:14px}
 .need details{background:var(--card);border:1px solid var(--line);border-radius:16px}
 .need summary{min-height:56px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;font-weight:600;cursor:pointer;list-style:none}.need summary::-webkit-details-marker{display:none}
 .need summary span{color:var(--amber);font-weight:500;font-size:14px;white-space:nowrap}
@@ -124,7 +137,7 @@ label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px
 <form id="gf"><input id="gp" class="inp" type="password" autocomplete="current-password" placeholder="รหัสทีม"><button class="btn">เข้าใช้</button><p id="ge" class="msg err"></p></form></div>
 <div class="hdr"><h1>รูปส่งมอบ</h1><p id="sum">ขึ้นเว็บแล้ว __TOT__ รูป · __PROVS__ จังหวัด</p>
 <input id="q" class="search" type="search" placeholder="ค้นหาจังหวัด" autocomplete="off"></div>
-<div class="need"><details><summary>รุ่นที่ยังไม่มีรูป<span>__NMISS__ รุ่น · กดดู</span></summary><div class="in"><p>ซื้อคันไหนในนี้ ถ่ายหน้ารถ 1 รูปแล้วอัปที่จังหวัดนั้น อัปเฉพาะคันที่เราซื้อจริง พอรูปขึ้นเว็บ ชื่อรุ่นจะหายไปจากรายการเอง</p>__NEED__</div></details></div>
+<div class="need">__FIRST__<details><summary>รุ่นที่ยังไม่มีรูป<span>__NMISS__ รุ่น · กดดู</span></summary><div class="in"><p>ซื้อคันไหนในนี้ ถ่ายหน้ารถ 1 รูปแล้วอัปที่จังหวัดนั้น อัปเฉพาะคันที่เราซื้อจริง พอรูปขึ้นเว็บ ชื่อรุ่นจะหายไปจากรายการเอง</p>__NEED__</div></details></div>
 <div class="list" id="list"></div>
 <div class="dim" id="dim" hidden></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="st">
@@ -195,8 +208,8 @@ $('send').addEventListener('click',async function(){
  else{$('sm').className='msg err';$('sm').textContent=(n-ok)+' รูปส่งไม่ผ่าน เน็ตอาจหลุด กดส่งรูปอีกครั้ง';this.disabled=false;render()}
 });
 </script></body></html>'''
-page = (page.replace('__NEED__', need).replace('__NMISS__', str(nmiss)).replace('__API__', API).replace('__HASH__', HASH).replace('__HASH2__', HASH2).replace('__TOT__', str(tot)).replace('__PROVS__', str(provs))
+page = (page.replace('__FIRST__', first).replace('__NEED__', need).replace('__NMISS__', str(nmiss)).replace('__API__', API).replace('__HASH__', HASH).replace('__HASH2__', HASH2).replace('__TOT__', str(tot)).replace('__PROVS__', str(provs))
         .replace('__DATA__', json.dumps(data, ensure_ascii=False)).replace('__GROUPS__', json.dumps([g for g, _ in groups], ensure_ascii=False)))
 os.makedirs(os.path.join(ROOT, 'photo-update'), exist_ok=True)
 open(os.path.join(ROOT, 'photo-update', 'index.html'), 'w').write(page)
-print('photo-update/index.html', len(page) // 1024, 'KB', tot, 'cars', provs, 'provinces')
+print('photo-update/index.html', len(page) // 1024, 'KB', tot, 'cars', provs, 'provinces', '· ยังไม่มีรูป:', e_b, e_p)
