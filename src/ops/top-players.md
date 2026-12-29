@@ -13,7 +13,9 @@
 
 ดูแล้ว 28 ธ.ค. 20:28 (WebFetch): carvago.com เช็ก (หน้าขายรถ มี 3 คำถามที่ไม่เห็นคำตอบ) · carsales.com.au ออสเตรเลีย (Instant Offer + ศูนย์ช่วยเหลือ สำเนา ต.ค.) · carbar.com.au ออสเตรเลีย (หน้าขายรถ + FAQ) · CarGurus อเมริกา (หน้าเอกสารอย่างเดียว)
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · CarGurus อีก 4 หน้า · wekauto ออสเตรเลีย ยังไม่ได้เปิด · หรือวนรอบ 2 จาก webuyanycar · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 29 ธ.ค. เช้า (WebFetch): CarGurus เพิ่ม 2 หน้า (วิธีขาย + ขายรถติดไฟแนนซ์ สำเนา พ.ย.) · webuyanycar รอบ 2 (FAQ 14 ข้อ) · cars4us.com.au (FAQ 8 ข้อ) · Roddonjai ไทย (ข่าวเปิดบริการผู้ช่วยลงขาย เว็บเขาเองยังไม่ได้เปิด) · cars24.com.au หน้า FAQ มีแต่เรื่องคนซื้อ · wekauto ค้นแล้วไม่เจอเว็บเขา
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorway · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -120,3 +122,11 @@
 | โอนประกันและแจ้งบัตรทางด่วนหลังขาย | carbar | /guide/sell-car-insurance/ | ทำแล้ว | https://www.carbar.com.au/sell-a-car |
 | จ่ายวันทำการถัดไป | carsales | รับเงินทันทีหลังตรวจเสร็จ | ไม่เหมาะ: ของเราเร็วกว่า | https://www.carsales.com.au/instant-offer |
 | ประมูลให้เต็นท์ เก็บค่าบริการ CZK 2,990 | carvago | ซื้อเอง ไม่มีค่าหัวคิว | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://carvago.com/sell |
+| ตอบว่ากุญแจเหลือดอกเดียวขายได้ไหม | webuyanycar | มีแค่บอกให้หากุญแจสำรอง | ✅ ทำแล้ว 29 ธ.ค. FAQ ใน /check-price/ (5c7002f) ไม่ใส่ตัวเลขค่ากุญแจ เพราะยังไม่มีแหล่งไทยที่ยืนยัน | https://cms.webuyanycar.com/frequently-asked-questions/ |
+| ขายแทนคนอื่น เจ้าของเสียชีวิต ติดไฟแนนซ์ เล่มหาย | webuyanycar | มีคู่มือแยกทุกเรื่อง | ทำแล้ว | https://cms.webuyanycar.com/frequently-asked-questions/ |
+| เก็บค่าธรรมเนียมขาย และเก็บเพิ่มถ้าอยากได้เงินเร็ว | webuyanycar | ไม่มีค่าธรรมเนียม รับเงินหลังตรวจเสร็จ | ไม่เหมาะ: ของเราฟรีและเร็วกว่า | https://cms.webuyanycar.com/frequently-asked-questions/ |
+| รับรถสตาร์ทไม่ติดและภาษีขาด | webuyanycar | ไม่เคยเขียน | รอมอส: เรื่องเดียวกับแถวรถสตาร์ทไม่ติดของ carwow | https://cms.webuyanycar.com/frequently-asked-questions/ |
+| โอนเงินเข้าก่อน แล้วค่อยรับรถและโอนชื่อ | cars4us | เว็บสอนให้เช็กเงินก่อนส่งกุญแจ แต่ขั้นที่ 3 เขียน "เซ็น ส่งกุญแจ รับเงิน" | รอมอส: หน้างานจริงโอนเงินก่อนรับกุญแจใช่ไหม ใช่แล้วแก้ลำดับทั้ง 3 ภาษา | https://www.cars4us.com.au/faqs |
+| ตกลงขายแล้วขอใช้รถต่ออีกสัปดาห์ | cars4us | ลูกค้าเลือกวันนัดเอง ยังไม่มีคำตอบเรื่องนี้ | รอมอส: รวมกับเรื่องยืนราคากี่วัน | https://www.cars4us.com.au/faqs |
+| ยอดปิดสูงกว่าราคารถ ทำยังไง | CarGurus | /finance/ | ทำแล้ว | https://www.cargurus.com/research/articles/how-to-sell-a-car-with-a-lien |
+| ช่วยถ่ายรูปและลงประกาศให้ฟรี ตรวจ 274 จุด | Roddonjai | ทีมไปดูรถและรับซื้อเลย | ไม่เหมาะ: เราไม่ใช่เว็บประกาศ ส่วนจำนวนจุดตรวจรอมอส เรื่องเดิม | https://www.thaipr.net/?p=3496480 |

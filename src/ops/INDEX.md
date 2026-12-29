@@ -5,19 +5,19 @@
 ## 1. เราทำอะไรอยู่บ้าง
 | # | เรื่อง | ตอนนี้ | รายละเอียด | รอใคร |
 |---|---|---|---|---|
-| 1 | เว็บภาษาไทย (หน้าแรก จังหวัด ยี่ห้อ รุ่น บทความ) | 58 หน้า ทุกบทความเป็นหน้าขาย | src/README.md · seo-queue.md | - |
+| 1 | เว็บภาษาไทย (หน้าแรก จังหวัด ยี่ห้อ รุ่น บทความ) | 59 หน้า ทุกบทความเป็นหน้าขาย | src/README.md · seo-queue.md | - |
 | 2 | เว็บภาษาอังกฤษ /en/ และจีน /zh/ | ขึ้น 26 ธ.ค. | src/site-src/intl.py · foreign.md | ลูกค้าต่างชาติคนแรก |
 | 3 | อันดับ Google + AI (SEO/GEO) | อันดับ 7 จาก 47 คำ ติดหน้าแรก 15 คำ | seo-queue.md | - |
 | 4 | ไล่ปิดช่องว่างคู่แข่ง | ทำวันละ 3 รอบ เช็กใหม่ทุกเสาร์ | competitor-gaps.md · competitors/ | - |
 | 5 | Pantip หนุ่มใหญ่รักรถ | อัตโนมัติ สูงสุดวันละ 5 | pantip-rules.md | - |
 | 6 | โพสต์เพจ Facebook | วันละ 1 ตั้งเวลาไว้ถึง 8 ม.ค. | outreach/fb-posts.md | - |
-| 7 | เมลขอให้เว็บอื่นพูดถึง | ส่ง 10 เว็บ ตามอีกครั้ง 5 ม.ค. | outreach/emails.md · backlink-plan.md | 10 เว็บตอบ |
+| 7 | เมลขอให้เว็บอื่นพูดถึง | ส่ง 11 เว็บ ตามอีกครั้ง 5 ม.ค. (KTC 6 ม.ค.) | outreach/emails.md · backlink-plan.md | 10 เว็บตอบ |
 | 8 | คลิปสั้น TikTok YouTube Instagram | รอคลิปถ่ายแก้ | clip-kit.md · clip-style.md · clip-posting-kit.md | เสก |
 | 9 | ลูกค้าจากเว็บ + แจ้งเตือนกลุ่มไลน์ | เช็กทุกวัน | ชีตฟอร์มเว็บ · notes.md | ทีมโทร |
 | 10 | รูปส่งมอบขึ้นเว็บ | เบลอแล้วขึ้นทุกวันที่มีรูปใหม่ | src/tools/blur_delivery.py | ทีมส่งรูป |
 | 11 | รีวิวลูกค้า | 13 รีวิวบนเพจ | competitor-gaps.md ข้อ 3 | ทีมขอรีวิว |
 | 13 | หน้าดูอันดับ (ติ๊ดเปิดดูเอง) | https://claude.ai/artifact/F5nfv1pTY4J5amqMhPw8ex | src/tools/rank_board.py + board/ อัปเดตทุกเสาร์หลังเก็บอันดับ | - |
-| 14 | Mos Hub หน้าเดียวรวม 25 Grams / ขายรถไว / PODM / MILÙLU | https://claude.ai/artifact/QQkR2qWREuQieFG4V4t7M2 | งาน "Hub : Daily update" ทุกวัน 08:11 อ่านไฟล์นี้กับ notes.md ไปลงแถว units/kairodwai · แชทนี้ทำงานจริงเสร็จให้อัปเดตแถวของขายรถไวด้วย (ArtifactData) ห้ามแตะแถวธุรกิจอื่น | - |
+| 14 | Mos Hub หน้าเดียวรวม 25 Grams / ขายรถไว / PODM / MILÙLU | https://claude.ai/artifact/QQkR2qWREuQieFG4V4t7M2 | งาน "Hub : Daily update" ทุกวัน 07:11 อ่านไฟล์นี้กับ notes.md ไปลงแถว units/kairodwai · แชทนี้ทำงานจริงเสร็จให้อัปเดตแถวของขายรถไวด้วย (ArtifactData) ห้ามแตะแถวธุรกิจอื่น | - |
 | 17 | เช็ก /seo ทุกวัน แข่งกับทุกเว็บ (ติ๊ดสั่ง 27 ธ.ค.) | 06:26 ในแชทหลัก ตัวเลข Google 7 วัน + อันดับจริงวันละ 8 คำ + กระดานแข่ง ไม่แก้หน้าเพราะขยับวันเดียว | daily-seo.csv | - |
 | 15 | เทียบกับเว็บอื่นและข่าว AI ทุกวัน | งาน "Kairodwai : Daily hub" 06:53 ไม่น้อยกว่าเว็บอื่น เจ้าท็อปไทยและโลก | hub.md (กฎ 27 ธ.ค.) · top-players.md | - |
 | 15ก | ไม่ปล่อยเวลาทิ้ง (ติ๊ดสั่ง 27 ธ.ค.) | วันละ 5 รอบ: 06:53 Daily hub · 12:08 Noon leader check · 14:17 17:17 20:17 SEO gap check · ไม่มีงานค้าง = เปิดดูเจ้าท็อปเพิ่ม ห้ามจบเปล่า ห้ามแก้หน้าให้ดูเหมือนมีงาน | top-players.md · competitor-gaps.md | - |
