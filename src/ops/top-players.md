@@ -15,7 +15,9 @@
 
 ดูแล้ว 29 ธ.ค. เช้า (WebFetch): CarGurus เพิ่ม 2 หน้า (วิธีขาย + ขายรถติดไฟแนนซ์ สำเนา พ.ย.) · webuyanycar รอบ 2 (FAQ 14 ข้อ) · cars4us.com.au (FAQ 8 ข้อ) · Roddonjai ไทย (ข่าวเปิดบริการผู้ช่วยลงขาย เว็บเขาเองยังไม่ได้เปิด) · cars24.com.au หน้า FAQ มีแต่เรื่องคนซื้อ · wekauto ค้นแล้วไม่เจอเว็บเขา
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorway · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 29 ธ.ค. เที่ยง (WebFetch): rodpromptkai.com ไทย (หน้าแรก + 3 บทความคนขาย) · motorway.co.uk รอบ 2 (วันรับรถ การรับเงิน หลังขาย รายชื่อคำถาม 30 ข้อ หน้าแรกของรายการ) · heydealer.com เกาหลี (คำถามคนขาย + บทความโอนชื่อ) · autotrader.co.uk อังกฤษ (บทความขายไม่ออกหน้าเดียว) · โซเชียลของทั้ง 4 เจ้ายังไม่ได้เปิดดู
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก carsome.co.th · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -130,3 +132,15 @@
 | ตกลงขายแล้วขอใช้รถต่ออีกสัปดาห์ | cars4us | ลูกค้าเลือกวันนัดเอง ยังไม่มีคำตอบเรื่องนี้ | รอมอส: รวมกับเรื่องยืนราคากี่วัน | https://www.cars4us.com.au/faqs |
 | ยอดปิดสูงกว่าราคารถ ทำยังไง | CarGurus | /finance/ | ทำแล้ว | https://www.cargurus.com/research/articles/how-to-sell-a-car-with-a-lien |
 | ช่วยถ่ายรูปและลงประกาศให้ฟรี ตรวจ 274 จุด | Roddonjai | ทีมไปดูรถและรับซื้อเลย | ไม่เหมาะ: เราไม่ใช่เว็บประกาศ ส่วนจำนวนจุดตรวจรอมอส เรื่องเดิม | https://www.thaipr.net/?p=3496480 |
+| ลงประกาศเองแล้วขายไม่ออก ทำยังไง | rodpromptkai, autotrader.co.uk | ไม่มีเลยทุกหน้า | ✅ ทำแล้ว 29 ธ.ค. /guide/where-to-sell-car/ (2a49fde) แยก 3 อาการ: เห็นแต่ไม่ทัก ทักแต่ไม่มาดู มาดูแล้วไม่ซื้อ · ไม่ใส่ตัวเลขเผื่อต่อราคา 5–10% ของเขา เพราะไม่บอกที่มา | https://www.rodpromptkai.com/news-detail/why-your-car-not-selling |
+| บทความ "ขายรถที่ไหนดี" ชวนลงขายกับตัวเองอย่างเดียว (Google อันดับ 3 คำ "ขายรถที่ไหนดี" 29 ธ.ค.) | rodpromptkai | /guide/where-to-sell-car/ เทียบ 4 ทาง | ทำแล้ว · ของเราเนื้อหาครบกว่า | https://www.rodpromptkai.com/news-detail/where-is-a-good-place-to-sell-used-cars-in-2025 |
+| เช็กลิสต์เอกสาร มอบอำนาจ ชื่อไม่ตรงบัตร ติดไฟแนนซ์ | rodpromptkai | /documents/ | ทำแล้ว | https://www.rodpromptkai.com/news-detail/documents-to-sell-used-car |
+| รับฝากขาย ลงประกาศให้ 120 วัน | rodpromptkai | ซื้อเอง | ไม่เหมาะ: เราเป็นร้านรับซื้อ ไม่ได้รับฝากขาย | https://www.rodpromptkai.com/news-detail/where-is-a-good-place-to-sell-used-cars-in-2025 |
+| ลำดับวันรับรถ: ตรวจรถ เงินเข้า แล้วค่อยเอารถไป | Motorway | มีขั้นตอน แต่ขั้นที่ 3 เขียนส่งกุญแจก่อนรับเงิน | รอมอส: เรื่องเดียวกับแถว cars4us | https://motorway.co.uk/sell-my-car/guides/what-happens-on-collection-day |
+| รับเงินให้ปลอดภัย: ดูยอดเข้าก่อนส่งกุญแจ ระวังโอนเกินแล้วขอคืน นัดที่คนเยอะ | Motorway | /guide/sell-car-scams/ | ทำแล้ว | https://motorway.co.uk/sell-my-car/guides/receiving-payment |
+| รถเพิ่งซื้อมาไม่ถึง 3 เดือน ขายได้ไหม | Motorway | ไม่มีคำตอบ รวมถึงรถป้ายแดงที่ยังไม่ได้เล่ม | รอมอส: ทีมรับรถที่ยังเป็นป้ายแดงหรือยังไม่ได้เล่มไหม ตอบแล้วค่อยเขียน | https://help.motorway.co.uk/hc/en-gb/articles/4516228072988-Do-I-need-to-have-owned-my-vehicle-for-a-certain-amount-of-time-before-I-can-sell-it-on-Motorway |
+| ลดราคาหน้างานได้เฉพาะตามเกณฑ์ที่ประกาศ จุดที่บอกไว้แล้วหักซ้ำไม่ได้ | Heydealer | /check-price/ บอกว่าบอกตำหนิก่อนแล้วราคาจะใกล้กัน แต่ไม่ได้รับปาก | รอมอส: เรื่องเดียวกับแถวการันตีราคา | https://www.heydealer.com/qna |
+| แจ้งคนขายเมื่อยื่นโอนแล้ว รับปากโอนใน 48 ชม. | Heydealer | ไม่เคยเขียนบนเว็บ | รอมอส: เรื่องเดียวกับแถวส่งรูปเล่มที่โอนแล้วของ cars24 | https://www.heydealer.com/qna |
+| ประกันรถหลังขาย ยกเลิกวันไหน | Heydealer | /guide/sell-car-insurance/ | ทำแล้ว · กฎเกาหลีไม่เหมือนไทย ไม่เอามาใช้ | https://www.heydealer.com/qna |
+| ดูราคาฟรี ไม่ต้องขายก็ได้ | Heydealer | FAQ ใน /check-price/ | ทำแล้ว | https://www.heydealer.com/qna |
+| ให้เต็นท์ประมูล 48 ชม. | Heydealer | ซื้อเอง | ไม่เหมาะ: เรารับซื้อตรง ไม่ผ่านนายหน้า | https://www.heydealer.com/qna |
