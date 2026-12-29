@@ -88,16 +88,24 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:Kanit,'Noto Sans 
 .dim{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;background:var(--bg);border-radius:22px 22px 0 0;border-top:1px solid var(--line);max-height:92vh;overflow-y:auto;
  padding:10px max(20px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:14px;max-width:560px;margin:0 auto}
+.sheet>*{flex:none}
 .grab{width:40px;height:5px;border-radius:3px;background:#3A3632;margin:0 auto 2px}
 .shead{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .shead h3{margin:0;font-size:20px;font-weight:600}
 .x{width:44px;height:44px;border:0;border-radius:22px;background:var(--card);color:var(--fg);font-size:22px;cursor:pointer;flex:none}
 .sub{margin:-8px 0 0;color:var(--mut);font-size:14px}
-.picked{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.picked div{aspect-ratio:1;border-radius:10px;background:#2A2724;overflow:hidden;position:relative}
-.picked img{width:100%;height:100%;object-fit:cover;display:block}
-.picked .add{display:grid;place-items:center;border:1.5px dashed var(--line);background:none;color:var(--mut);font-size:26px;cursor:pointer}
-.picked .st{position:absolute;inset:auto 4px 4px auto;font-size:11px;border-radius:6px;padding:1px 6px;background:var(--green);color:#fff}
+.picked{display:flex;flex-direction:column;gap:16px}
+.ph{display:flex;flex-direction:column;gap:8px}
+.ph .im{position:relative;border-radius:12px;overflow:hidden;background:#2A2724}
+.ph img{width:100%;max-height:46vh;object-fit:contain;display:block}
+.ph .ask{margin:2px 0 0;font-size:16px;font-weight:500;text-align:center}.ph .ask small{display:block;font-size:13px;font-weight:400;color:var(--mut)}
+.side{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.side button{height:52px;border-radius:12px;border:1.5px solid #4A4540;background:var(--card);color:var(--fg);font:600 17px Kanit,system-ui,sans-serif;cursor:pointer}
+.side button.no{grid-column:1/-1;height:44px;font-weight:400;font-size:15px;color:var(--mut)}
+.side button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#1a1a1a}
+.ph.miss .side button[aria-pressed=false]{border-color:var(--red)}
+.picked .add{height:56px;border-radius:12px;display:grid;place-items:center;border:1.5px dashed #4A4540;color:var(--fg);font-size:16px;cursor:pointer}
+.picked .st{position:absolute;inset:auto 8px 8px auto;font-size:11px;border-radius:6px;padding:1px 6px;background:var(--green);color:#fff}
 label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px}
 .inp{height:48px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--fg);font:400 16px Kanit,system-ui,sans-serif;padding:0 14px}
 .inp::placeholder{color:#77736C}
@@ -123,7 +131,7 @@ label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px
  <div class="grab"></div>
  <div class="shead"><h3 id="st">อัปรูป</h3><button class="x" id="close" aria-label="ปิด">×</button></div>
  <p class="sub">เลือกได้หลายรูป ระบบย่อรูปให้เองก่อนส่ง</p>
- <div class="picked" id="picked"><div class="add" id="add" role="button" tabindex="0" aria-label="เลือกรูป">+</div></div>
+ <div class="picked" id="picked"><div class="add" id="add" role="button" tabindex="0" aria-label="เลือกรูป">+ เลือกรูป</div></div>
  <input id="file" type="file" accept="image/*" multiple hidden>
  <label>รุ่นรถ<input id="model" class="inp" placeholder="เช่น Honda Civic e:HEV" autocomplete="off"></label>
  <label>เลข KR (ไม่ใส่ก็ได้)<input id="kr" class="inp" placeholder="เช่น KR-1182" autocomplete="off"></label>
@@ -167,16 +175,20 @@ $('close').onclick=closeSheet;$('dim').onclick=closeSheet;
 function pick(){$('file').click()}$('add').onclick=pick;$('add').onkeydown=function(e){if(e.key==='Enter')pick()};
 $('file').addEventListener('change',function(){[].forEach.call(this.files,function(f){if(/^image\//.test(f.type))files.push({f:f,url:URL.createObjectURL(f),done:false})});this.value='';drawPicked()});
 function drawPicked(){var P=$('picked');[].slice.call(P.children).forEach(function(n){if(n.id!=='add')n.remove()});
- files.forEach(function(x){var d=el('div'),im=el('img');im.src=x.url;im.alt='';d.appendChild(im);if(x.done)d.appendChild(el('span','st','ส่งแล้ว'));P.insertBefore(d,$('add'))})}
+ files.forEach(function(x){var d=el('div','ph'+(x.miss?' miss':'')),w=el('div','im'),im=el('img');im.src=x.url;im.alt='';w.appendChild(im);if(x.done)w.appendChild(el('span','st','ส่งแล้ว'));d.appendChild(w);
+  if(!x.done){var a=el('p','ask','ทีมงานเรายืนฝั่งไหน');a.appendChild(el('small',null,'ซ้ายหรือขวาตามที่เห็นในรูปบนจอ'));d.appendChild(a);var g=el('div','side');
+   [['ซ้าย','ซ้าย'],['ขวา','ขวา'],['ไม่มี','ไม่มีทีมงานในรูป']].forEach(function(o){var b=el('button',o[0]==='ไม่มี'?'no':'',o[1]);b.type='button';b.setAttribute('aria-pressed',String(x.side===o[0]));b.onclick=function(){x.side=o[0];x.miss=false;$('sm').textContent='';d.classList.remove('miss');[].forEach.call(g.children,function(c){c.setAttribute('aria-pressed',String(c===b))})};g.appendChild(b)});d.appendChild(g)}
+  P.insertBefore(d,$('add'))});$('add').textContent=files.length?'+ เพิ่มรูป':'+ เลือกรูป'}
 function shrink(f){return new Promise(function(res,rej){var im=new Image();im.onload=function(){var m=2000,w=im.naturalWidth,h=im.naturalHeight,s=Math.min(1,m/Math.max(w,h));
  var cv=document.createElement('canvas');cv.width=Math.round(w*s);cv.height=Math.round(h*s);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);res(cv.toDataURL('image/jpeg',.85).split(',')[1])};im.onerror=rej;im.src=URL.createObjectURL(f)})}
 $('send').addEventListener('click',async function(){
  var model=$('model').value.trim(),todo=files.filter(function(x){return !x.done});
  if(!todo.length){$('sm').className='msg err';$('sm').textContent='เลือกรูปก่อน';return}
  if(!model){$('sm').className='msg err';$('sm').textContent='ใส่รุ่นรถก่อน';$('model').focus();return}
+ var ns=todo.filter(function(x){return !x.side});if(ns.length){ns.forEach(function(x){x.miss=true});drawPicked();$('sm').className='msg err';$('sm').textContent='กดก่อนว่าทีมงานเรายืนซ้ายหรือขวา';document.querySelector('.ph.miss').scrollIntoView({block:'center'});return}
  this.disabled=true;$('progw').hidden=false;$('sm').textContent='';var n=todo.length,ok=0;
  for(var i=0;i<n;i++){$('pt').textContent='กำลังส่ง '+(i+1)+' / '+n+' รูป';$('pp').textContent=Math.round(i/n*100)+'%';$('pb').style.width=(i/n*100)+'%';
-  try{var data=await shrink(todo[i].f);var r=await api({type:'deliv',prov:cur.k,model:model,kr:$('kr').value.trim(),i:i,data:data});
+  try{var data=await shrink(todo[i].f);var r=await api({type:'deliv',prov:cur.k,model:model,kr:($('kr').value.trim().slice(0,10)+' ทีม'+todo[i].side).trim(),i:i,data:data});
    if(r&&r.ok){todo[i].done=true;ok++;PEND.push({prov:cur.k,model:model});drawPicked()}else if(r&&r.err==='code'){$('sm').className='msg err';$('sm').textContent='รหัสทีมถูกเปลี่ยน ปิดหน้าแล้วเข้าใหม่';break}}catch(e){}}
  $('pb').style.width='100%';$('pp').textContent='100%';$('pt').textContent='ส่งแล้ว '+ok+' / '+n+' รูป';
  if(ok===n){$('sm').className='msg ok';$('sm').textContent='อัปแล้ว ✓ รูปรอเบลอก่อนขึ้นเว็บ';render();setTimeout(closeSheet,1600)}
