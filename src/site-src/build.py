@@ -466,6 +466,8 @@ def extras():
     for _h in provinces.HUBS:
         if _h['slug'] in provinces.HOLD_HUBS: continue
         _llms.append(f"- [{_h['h1'].replace('<br>',' ')}]({DOMAIN}/{_h['slug']}/)")
+    _llms += ['', '## รับซื้อรถรายยี่ห้อ']
+    for _b in brands.B: _llms.append(f"- [รับซื้อรถ {_b['name']} ({_b['th']}) มือสอง]({DOMAIN}/{_b['slug']}/)")
     _llms += ['', '## บทความและเครื่องคิดเลข']
     for _g in guides.G:
         if _g.get('slug') == 'mazda2': _llms.append(f"- [รับซื้อ Mazda2 มือสอง]({DOMAIN}/mazda/mazda2/)"); continue

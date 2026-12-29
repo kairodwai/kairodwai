@@ -215,10 +215,10 @@ def common(body, full=None):
                 p0 = body.find('<p ', h2e); p1 = body.find('</p>', p0) + len('</p>')
                 gs = [x for x in (body.find('<div style="display: grid;', a), body.find('<div class="kc"', a)) if x >= 0]
                 assert gs and h2e <= p0 < p1 < min(gs), ('recent intro', full)
-                body = body[:p0] + P.format(portfolio.intro(cars, 'ใน' + short)) + body[p1:]
+                body = body[:p0] + P.format(portfolio.intro(cars, 'ใน' + short, sum(c['pslug'] == cars[0]['pslug'] for c in portfolio.CARS))) + body[p1:]
             else:
                 h2e = body.find('</h2>', a) + len('</h2>')
-                body = body[:h2e] + P.format(portfolio.intro(cars, '')) + body[h2e:]
+                body = body[:h2e] + P.format(portfolio.intro(cars, '', sum(c['bslug'] == cars[0]['bslug'] for c in portfolio.CARS))) + body[h2e:]
             continue
         body = body[:a] + body[b + len('</section>'):]
     return body
@@ -296,7 +296,8 @@ def apply(name, body, logic, full=None):
         body = body[:a] + head + body[b + len('<span style="font-size: 14px; color: #55534E;">{{ countText }}</span>'):]
         a = body.index('<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px;">\n<sc-for list="{{ items }}"')
         b = body.index('ดูเพิ่ม</button>') + len('ดูเพิ่ม</button>')
-        body = body[:a] + cards + body[b:]
+        import sell as _sell   # ทุกหน้าต้องมีปุ่มไลน์ (กฎ INDEX ข้อ 2.1 · 29 ธ.ค. 69)
+        body = body[:a] + _sell.CTA.format('อยากรู้ว่ารถคุณขายได้เท่าไหร่') + cards + body[b:]
         logic, n = re.subn(r'var ITEMS = \[.*?\];.*?class Component extends DCLogic \{.*?\n\}', 'class Component extends DCLogic { renderVals() { return {}; } }', logic, count=1, flags=re.S)
         assert n == 1, 'portfolio logic'
     if name == 'Privacy':   # PDPA ม.23 (Moss 7 พ.ย. 69): ผู้ควบคุมข้อมูล = บุคคลธรรมดา (เจ้าของ) + สถานที่ติดต่อ — ชื่อนี้อยู่หน้านี้หน้าเดียว ไม่ใส่ใน schema/ท้ายเว็บ
@@ -415,7 +416,7 @@ def apply(name, body, logic, full=None):
                   ('ตัวอย่าง 1,500 ซีซี', '600 × 0.50 + 900 × 1.50 = 1,650 บาทต่อปี'),
                   ('รถอายุเกิน 5 ปี', 'ปีที่ 6 ลด 10% แล้วลดเพิ่มปีละ 10% จนถึง 50% ตั้งแต่ปีที่ 10'),
                   ('รถไฟฟ้า', 'คิดจากน้ำหนักรถ ไม่ได้คิดจากซีซี')])
-            + '<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #55534E;">ข้อมูลอ้างอิง: กรมการขนส่งทางบก, สำนักงานตำรวจแห่งชาติ · ปรับปรุงล่าสุด พฤศจิกายน 2569</p>')
+            + '<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #55534E;">ข้อมูลอ้างอิง: กรมการขนส่งทางบก, สำนักงานตำรวจแห่งชาติ · ปรับปรุงล่าสุด 28 ธันวาคม 2569</p>')
         end_ul = '</ul>\n</div></section>'
         assert body.count(end_ul) == 1, 'docs list end'
         import guides

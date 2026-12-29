@@ -73,9 +73,11 @@ def brand_meta(c):
     return where(c)
 
 
-def intro(cars, label):
+def intro(cars, label, total=0):
     # ประโยคเปิดเซกชัน "รับซื้อล่าสุด" ต่อหน้า — ใส่รายชื่อรุ่นจริง จะได้ไม่ซ้ำกับหน้าอื่น (ด่าน ai-screen)
-    return f"{len(cars)} คันที่ทีมไปรับถึงบ้าน{label}: " + ', '.join(c['model'] for c in cars) + ' ถ่ายตอนส่งมอบ เบลอป้ายทะเบียนและหน้าลูกค้า'
+    # total: จำนวนจริงทั้งหมดของหน้านั้น — การ์ดโชว์ไม่เกิน 8/12 คัน อย่าให้เลขขัดกับหน้าผลงาน (29 ธ.ค. 69)
+    n = f"{len(cars)} คันล่าสุดจาก {total} คัน" if total and total > len(cars) else f"{len(cars)} คัน"
+    return f"{n}ที่ทีมไปรับถึงบ้าน{label}: " + ', '.join(c['model'] for c in cars) + ' ถ่ายตอนส่งมอบ เบลอป้ายทะเบียนและหน้าลูกค้า'
 
 
 def chips(linkable):
