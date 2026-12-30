@@ -96,6 +96,29 @@
 })();
 
 
+/* คลิป: เลื่อนถึงแล้วเล่นเองแบบปิดเสียง เลื่อนพ้นแล้วหยุด · กด "เปิดเสียง" = เริ่มใหม่พร้อมเสียง · คนกดหยุดเอง/เปิดโหมดประหยัดเน็ต/ลดการเคลื่อนไหว = ไม่เล่นเอง (มอส 30 ธ.ค. 69) */
+(function () {
+  if (!window.IntersectionObserver) return;
+  var c = navigator.connection || {}, still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var off = still || c.saveData || /2g/.test(c.effectiveType || '');
+  function setup(v) {
+    if (v._auto) return; v._auto = true;
+    var btn = v.parentNode.querySelector('[data-snd]'), seen = false, ours = false, stop = off, sound = false;
+    function pill() { if (btn) btn.hidden = !(v.muted && !v.paused && !sound); }
+    function go() { if (stop || !seen || !v.paused || document.hidden) return; if (!sound) { v.muted = true; v.loop = true; } var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    function halt() { if (!v.paused) { ours = true; v.pause(); } }
+    v.addEventListener('play', function () { ours = false; stop = false; pill(); });
+    v.addEventListener('pause', function () { if (!ours && !v.ended) stop = true; ours = false; pill(); });
+    v.addEventListener('ended', function () { stop = true; });
+    v.addEventListener('volumechange', function () { if (!v.muted) { sound = true; v.loop = false; } pill(); });
+    if (btn) btn.addEventListener('click', function () { sound = true; v.loop = false; v.muted = false; v.currentTime = 0; stop = false; var p = v.play(); if (p && p.catch) p.catch(function () {}); pill(); });
+    new IntersectionObserver(function (es) { seen = es[es.length - 1].intersectionRatio >= 0.5; if (seen) go(); else if (es[es.length - 1].intersectionRatio < 0.2) halt(); }, { threshold: [0, 0.2, 0.5] }).observe(v);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) halt(); else go(); });
+  }
+  function scan() { [].forEach.call(document.querySelectorAll('video[data-auto]'), setup); }
+  scan(); new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+})();
+
 /* เครื่องคิดเลขในหน้าคู่มือ (/guide/transfer-fee/, /guide/car-tax/) — ฟังจาก document เพราะ dc.js วาดหน้าใหม่ทั้งหน้า */
 (function () {
   function num(id) { var e = document.getElementById(id); return e ? Number(String(e.value).replace(/[^\d.]/g, '')) || 0 : 0; }
