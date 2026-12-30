@@ -28,6 +28,7 @@ PAGES = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import provinces, brands, guides, intl
+import videos
 PAGES.update(brands.pages())      # หน้ายี่ห้อ (Brand = Toyota, Brand@<slug> = ยี่ห้ออื่น)
 PAGES.update(provinces.pages())
 PAGES.update(guides.pages())     # บทความคู่มือ /guide/<slug>/ (สร้างจาก Docs)   # หน้าจังหวัด (Province = เชียงใหม่, Province@<slug> = จังหวัดอื่น)
@@ -320,13 +321,13 @@ def json_ld(name, pre_html):
         if base == 'Province':
             pd = provinces.BY[path.strip('/')]
             svc['areaServed'] = {'@type': 'AdministrativeArea', 'name': pd['prov']}
-            v = provinces.VIDEO.get(path.strip('/'))
-            if v:   # คลิปที่อยู่บนหน้าจริง (video_block)
-                f = f"{DOMAIN}/video/rub-sue-rot-{path.strip('/')}"
-                g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': provinces.video_name(path.strip('/')), 'description': v['p'], 'thumbnailUrl': [f + '.jpg'],
-                          'uploadDate': '2026-12-23T21:00:00+07:00', 'duration': f"PT{v['sec']}S", 'contentUrl': f + '.mp4', 'inLanguage': 'th',
-                          'publisher': {'@id': DOMAIN + '/#org'}})
         g.append(svc)
+    vk = videos.own(path)
+    if vk:   # คลิปที่อยู่บนหน้าจริง
+        v, f = videos.REG[vk], DOMAIN + videos.src(vk)
+        g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': v['name'], 'description': v['p'], 'thumbnailUrl': [f + '.jpg'],
+                  'uploadDate': v['date'] + 'T21:00:00+07:00', 'duration': f"PT{v['sec']}S", 'contentUrl': f + '.mp4', 'inLanguage': 'th',
+                  'publisher': {'@id': DOMAIN + '/#org'}})
     qa = re.findall(r'<summary[^>]*>\s*<span>(.*?)</span>.*?</summary>\s*<p[^>]*>(.*?)</p>', pre_html or '', re.S)
     clean = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t)).strip()
     if qa:
@@ -386,6 +387,7 @@ def main():
         if base in ('Docs', 'Finance'):   # หน้าขายใช้สไตล์ฟอร์มของหน้าแรก
             helmet = split_page(os.path.join(DESIGN, 'project', 'Main.dc.html'))[0]
         body, logic = patches.apply(base, body, logic, name)
+        body = videos.place(body, base, PAGES[name][0]).replace('%%CLIP%%', videos.inline(PAGES[name][0], base) if '%%CLIP%%' in body else '')   # ฟอร์ม → คลิป → รูปส่งมอบ (videos.py)
         global HERO_PRELOAD; HERO_PRELOAD = ''
         c = Compiler(); c.feed(body); c.close()
         strip_ws(c.root)
@@ -503,10 +505,11 @@ TH_MONTH = 'มกราคม กุมภาพันธ์ มีนาคม
 
 def video_row(slug, page):
     """คลิปที่อยู่บนหน้าจริง → บอก Google ใน sitemap ด้วย (ข้อความชุดเดียวกับ VideoObject)"""
-    v = provinces.VIDEO.get(slug); f = f'/video/rub-sue-rot-{slug}'
-    if not v or f + '.mp4' not in page: return ''
-    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}.jpg</video:thumbnail_loc><video:title>{html.escape(provinces.video_name(slug))}</video:title><video:description>{html.escape(v["p"])}</video:description>'
-            f'<video:content_loc>{DOMAIN}{f}.mp4</video:content_loc><video:duration>{v["sec"]}</video:duration><video:publication_date>2026-12-23T21:00:00+07:00</video:publication_date></video:video>')
+    k = videos.own(slug)
+    if not k or videos.src(k) + '.mp4' not in page: return ''
+    v, f = videos.REG[k], videos.src(k)
+    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}.jpg</video:thumbnail_loc><video:title>{html.escape(v["name"])}</video:title><video:description>{html.escape(v["p"])}</video:description>'
+            f'<video:content_loc>{DOMAIN}{f}.mp4</video:content_loc><video:duration>{v["sec"]}</video:duration><video:publication_date>{v["date"]}T21:00:00+07:00</video:publication_date></video:video>')
 
 
 def image_sitemap():

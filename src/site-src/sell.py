@@ -42,7 +42,7 @@ def wrap(name, body, full):
     if MARK not in body:   # /documents/ /finance/ : ใต้ย่อหน้าแรกหลัง h1
         p = body.index('</p>', body.index('</h1>')) + 4
         body = body[:p] + MARK + body[p:]
-    sell = '<div id="top" style="display: flex; flex-direction: column; gap: 20px; width: 100%;">' + form + REVIEW + (ul if name != 'Finance' else '') + '</div>'
+    sell = '<div id="top" style="display: flex; flex-direction: column; gap: 20px; width: 100%;">' + form + '%%CLIP%%' + REVIEW + (ul if name != 'Finance' else '') + '</div>'
     if full in (None, 'Docs') and name == 'Docs':   # /documents/ รายการเอกสารอยู่ใต้ฟอร์มแล้ว ต้องมีหัวข้อของมันเอง
         sell += '<h2 style="margin: 12px 0 0; font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: clamp(24px, 3.5vw, 30px); line-height: 1.3;">ขายกับเรา เตรียม 3 อย่างนี้</h2>'
     # การ์ดแอดไลน์คั่นกลางเนื้อหา: ก่อนหัวข้อที่ 3 ของส่วนหลัก (ถ้าเนื้อหายาวพอ)
