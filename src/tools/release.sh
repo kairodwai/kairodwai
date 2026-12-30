@@ -20,6 +20,7 @@ h=$(node src/tools/handoff.js 2>&1); echo "$h" | tail -3
 echo "$h" | grep -q "desktop qr svg: 1" || { echo "FAIL: QR คอม"; exit 1; }
 echo "$h" | grep -q "done shown: true" || { echo "FAIL: ทางไม่มีไลน์"; exit 1; }
 node src/tools/intl.js || { echo "FAIL: หน้าอังกฤษ/จีน (node src/tools/intl.js)"; exit 1; }
+if grep -rlE '__[A-Z][A-Z0-9_]+__' --include=index.html . | grep -v '^./src/'; then echo "FAIL: มีโค้ดค้างโชว์บนหน้า (__XXX__)"; exit 1; fi   # 30 ธ.ค. 69: ปุ่มไลน์หน้าผลงานโชว์ __LINE_SVG__
 grep -q "application/ld+json" index.html || { echo "FAIL: ไม่มี structured data"; exit 1; }
 [ "$(sed 's/<[^>]*>//g' index.html | grep -c 'ขายรถไว')" -gt 3 ] || { echo "FAIL: เนื้อหาไม่อยู่ใน HTML (prerender)"; exit 1; }
 python3 src/tools/ai-screen.py | tail -1 || { echo "FAIL: เนื้อหาซ้ำแม่แบบ/คำติดปาก AI (python3 src/tools/ai-screen.py)"; exit 1; }
