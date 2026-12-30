@@ -31,7 +31,9 @@
 
 ดูแล้ว 30 ธ.ค. 17:30 (WebFetch): dubizzle.com ดูไบ (หน้าเลือกวิธีขาย + ศูนย์ช่วยเหลือ CashAssist) · cashyourcaruae.com ดูไบ (คู่มือขายรถ) · motorist.co.th (บทความขายรถเกิน 10 ปี) · Roddonjai รอบ 2 (โปรคนขาย ก.พ. 2568 กับข่าว พ.ย. 2567 เว็บเขาเองยังไม่ได้เปิด) · คุณพ้ง หน้า LINE (สำเนา 19 ต.ค. เพื่อน 278,731 ไม่มี FAQ) · กระทู้คนขายจริงใน headlightmag มิ.ย. 2567 · ค้น auto2car masterusedcar kdusedcar kkpauto แล้วไม่ขึ้น ต้องใช้เบราว์เซอร์
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, tcc-rodban, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 30 ธ.ค. 20:30 (WebFetch): tcc-rodban.com สระบุรี (หน้ารับซื้อ FAQ 5 ข้อ เปิดได้แล้ว) · webuyanycarusa.com อเมริกา (รายชื่อ FAQ ทั้งหมด เห็นคำตอบ 2 ข้อ ที่เหลือขออนุญาตแล้วไม่มีคนกด + หน้าวิธีขาย) · 154car.com รอบ 2 (หน้าขั้นตอน) · justcar.co.th, autovilla.co.th, motorist.co.th (บทความช่วงไหนควรขาย) · ดัชนีราคารถมือสองของ ธปท. · ค้น mgoodprice kkcarbuyer masterusedcar kdusedcar carsbycash แล้วไม่ขึ้น
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -57,7 +59,7 @@
 | บอกว่าป้ายทะเบียนและรูปรถที่ลูกค้าส่งมาถูกดูแลยังไง | motorist | มีแค่ในนโยบายความเป็นส่วนตัว | ✅ ทำแล้ว 27 ธ.ค. ใน /about/ (b865121) | https://www.motorist.co.th/en/car-valuation |
 | ตอบว่าราคาออนไลน์กับตอนดูรถจริงต่างกันไหม | autohero (และเป็นเรื่องที่คนบ่นใน ADAC) | FAQ ใน /check-price/ | ทำแล้ว | https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/test-wirkaufendeinauto/ |
 | ยืนราคาออนไลน์ 7 วัน | autohero | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar | https://www.autohero.com/de/auto-verkaufen/ |
-| บทความ "ขายรถช่วงไหนดี" | autohero, motorist | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง ต่อจากหน้ารถจอดนาน · ต้องมีแหล่งไทยยืนยันก่อน ห้ามแต่งเลขราคาตก | https://www.motorist.co.th/en/article/4836/top-faqs-about-buying-and-selling-cars |
+| บทความ "ขายรถช่วงไหนดี" | autohero, motorist | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง ต่อจากหน้ารถจอดนาน · ได้แหล่งไทยแล้ว 30 ธ.ค. ดูแถว "ดัชนีราคารถมือสองของ ธปท." ท้ายตาราง ห้ามแต่งเลขราคาตก | https://www.motorist.co.th/en/article/4836/top-faqs-about-buying-and-selling-cars |
 | เช็กลิสต์ก่อนขาย 10 ข้อ | wirkaufendeinauto | กุญแจ สมุดเช็คระยะ ของส่วนตัว เอกสาร ประกัน อยู่ในหน้าแรก /documents/ /guide/sell-car-insurance/ | ทำแล้ว | https://www.wirkaufendeinauto.de/static/pdf/checkliste-autoverkauf.pdf |
 | คู่มือ 16 เรื่อง (รถมรดก เล่มหาย รถชน ติดไฟแนนซ์ กลโกง ฯลฯ) | autohero | มีเรื่องที่ใช้กับไทยแล้ว | ทำแล้ว · ขายไปต่างประเทศไม่เหมาะ เราซื้อในไทย | https://www.autohero.com/de/auto-verkaufen/ |
 | รีวิว 487 อัน 5.0 + วิดีโอลูกค้า 3 คลิป | motorist | 13 รีวิวบนเพจ ยังไม่มีวิดีโอ | รอทีมขอรีวิว | https://www.motorist.co.th/en/testimonials/sell-car |
@@ -228,3 +230,15 @@
 | ลำดับลองขับ รับเงิน โอน เก็บของออกจากรถ ยกเลิกประกัน | cashyourcaruae | /guide/sell-car-scams/ /guide/sell-car-insurance/ | ทำแล้ว | https://cashyourcaruae.com/how-sell-any-car-in-dubai-uae.aspx |
 | รถเกิน 10 ปี ขายที่ไหน ซ่อมก่อนไหม | motorist | รับปี 2016 ขึ้นไป · เรื่องซ่อมก่อนขายมีใน /check-price/ | ไม่เหมาะ: รถเก่ากว่าเกณฑ์ไม่ใช่รถที่เรารับ | https://www.motorist.co.th/en/article/5356/selling-a-car-over-10-years-old-the-complete-guide-2025-2026-edition |
 | ตรวจ 274 จุด แพ็กเกจลงขายฟรี แจกบัตรกำนัล | Roddonjai | ประเมินฟรี ไปดูรถฟรี | ไม่เหมาะ: เป็นโปรของเว็บลงประกาศ และหมดเขตแล้ว | https://www.autospinn.com/2025/02/roddonjai-promotion-141755 |
+| ช่วงไหนควรขาย: ก่อนสิ้นปี ก่อนมอเตอร์โชว์ ก่อนรถครบ 5 ปี | justcar, motorist, autovilla | ไม่มี | ทำเลยเมื่อโควตาหน้าใหม่ว่าง (แชทหลักเป็นคนเปิด) · สามเจ้าไม่มีตัวเลขหรือแหล่งยืนยัน และพูดไม่ตรงกัน (justcar ให้ขายก่อนสิ้นปี motorist ให้ขาย ม.ค.–มี.ค.) ห้ามเอาตัวเลขเขามาใช้ ใช้แถวถัดไปแทน | https://justcar.co.th/sell-car-year-end-reasons/ · https://www.motorist.co.th/article/5443/selling-sedans-vs-suvs-vs-pickup-trucks-market-trends-and-timing-for-early-2026 · https://autovilla.co.th/en/used-car-price-drop-trends |
+| ดัชนีราคารถมือสองของ ธปท. (แหล่งไทยที่ขาดอยู่) รถยนต์นั่ง ปี 2558 = 100: ธ.ค. 68 84.46 · ม.ค. 69 96.60 · ก.พ. 99.62 · มี.ค. 99.38 · เม.ย. 86.68 · พ.ค. 87.78 (เบื้องต้น) | ธปท. กับสหการประมูล · ไม่มีเจ้าไหนใน 3 เจ้าข้างบนอ้าง | ไม่มี | ทำเลย พร้อมหน้าช่วงไหนควรขาย · ข้อจำกัด: มาจากราคาประมูล ไม่ใช่ราคาที่เต็นท์ให้ · หน้าที่เปิดได้อัปเดตถึง 30 มิ.ย. 2569 ต้องดูเดือนล่าสุดก่อนเขียน · ห้ามสรุปว่าเป็นแบบนี้ทุกปี มีครบแค่ช่วงเดียว · บล.กสิกรไทยโทษน้ำมันแพงกับเศรษฐกิจตอน เม.ย. ไม่ใช่ฤดูกาล | https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?reportID=919&language=TH · https://www.kasikornsecurities.com/th/research/thai-stocks/sector/research-20260616-618 |
+| ราคาที่ได้ไปหลายเดือนแล้ว ยังใช้ได้ไหม · ข้อเสนออยู่ 7 วัน | webuyanycar อเมริกา (เห็นแค่คำถาม) | ไม่มี | รอมอส: เรื่องเดียวกับแถวการันตีราคาของ webuyanycar ไม่ใช่คำถามใหม่ | https://webuyanycarusa.com/faq |
+| ไม่ใช่เจ้าของรถ เงินเข้าบัญชีใคร | webuyanycar อเมริกา (เห็นแค่คำถาม) | /documents/ บอกว่าโอนเข้าบัญชีชื่อเจ้าของรถเท่านั้น | ทำแล้ว | https://webuyanycarusa.com/faq |
+| ชื่อในเล่มมีสองคน หย่ากัน ชื่อไม่ตรงบัตร เล่มหาย รถบริษัท รถแต่ง เจ้าของเสียชีวิต | webuyanycar อเมริกา | มีคู่มือแยกเรื่อง และ /documents/ | ทำแล้ว | https://webuyanycarusa.com/faq |
+| เว็บราคากลางบอกราคาสูงกว่า ทำไม | webuyanycar อเมริกา (เห็นแค่คำถาม) | /check-price/ มีส่วนราคากลางกับราคารับซื้อต่างกันยังไง | ทำแล้ว | https://webuyanycarusa.com/faq |
+| รถวิ่งไม่ได้ ซื้อไหม | webuyanycar อเมริกา (เห็นแค่คำถาม) | ไม่มี | รวมกับแถวรถจอดนาน ต้องถามทีมก่อนว่ารับรถสตาร์ทไม่ติดไหม | https://webuyanycarusa.com/faq |
+| ขายแล้วกลับบ้านยังไง ไปสาขาไหน เลื่อนนัดยังไง | webuyanycar อเมริกา | ทีมไปหาถึงบ้าน | ไม่เหมาะ: คนขายไม่ต้องไปสาขา เลื่อนนัดคุยในไลน์ | https://webuyanycarusa.com/faq |
+| วิธีขายแยกรายรัฐ 50 หน้า | webuyanycar อเมริกา | หน้าจังหวัดที่มีข้อมูลจริง | ไม่เหมาะ: กฎหมายไทยเหมือนกันทั้งประเทศ ทำแยกทุกจังหวัดจะเป็นหน้าซ้ำ | https://webuyanycarusa.com/faq |
+| เอกสาร ติดไฟแนนซ์ รถต่างจังหวัด (FAQ 5 ข้อ) | tcc-rodban | /documents/ /finance/ /guide/sell-car-other-province/ | ทำแล้ว ของเราละเอียดกว่า | https://www.tcc-rodban.com/รับซื้อรถ/ |
+| อ้างประสบการณ์ 20 ปี ปรึกษา 24 ชม. เทียบราคากับราคากลางธนาคาร | tcc-rodban | บอกเวลาตอบจริง 8:00–20:00 | ไม่เหมาะ: เขียนเฉพาะเวลาที่ทีมตอบได้จริง | https://www.tcc-rodban.com/รับซื้อรถ/ |
+| ขั้นตอน 7 ขั้น ส่งไลน์ นัดดู เซ็น รับเงิน ปิดไฟแนนซ์ จบวันเดียว | 154car | หน้าแรก /about/ /finance/ | ทำแล้ว | https://www.154car.com/17004984/ขั้นตอนการรับซื้อรถ |
