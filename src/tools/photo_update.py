@@ -53,12 +53,19 @@ for s in _sm:
         m = PLAN['models'].get(s) or dict(label=s.split('/')[-1], match=re.escape(s.split('/')[-1]), say=s.split('/')[-1])
         add(s, m['label'], 'รุ่น', [c for c in portfolio.CARS if re.search(m['match'], c['model'])], m['say'])
 PAGES.sort(key=lambda x: ORDER.index(x['s']) if x['s'] in ORDER else 99)
+# ผลงานที่เผยแพร่แล้ว (มอส 30 ธ.ค. 69: ให้เห็นว่าตัดเสร็จเป็นยังไง ไว้ตรวจซ้ำ) ใหม่สุดก่อน · รูปใหม่ได้วันที่ของวันที่รันสคริปต์นี้ครั้งแรก
+_df = os.path.join(ROOT, 'src', 'site-src', 'data', 'portfolio-dates.json'); _pd = json.load(open(_df)); _today = __import__('datetime').date.today().isoformat()
+for c in portfolio.CARS: _pd.setdefault(c['img'], _today)
+json.dump(_pd, open(_df, 'w'), indent=0)
+LAB = {x['s']: x['l'] for x in PAGES}
+DONE = dict(v=[[videos.src(k), LAB.get(k, v['name']), v['date'], '/' if k == 'main' else f'/{k}/'] for k, v in sorted(videos.REG.items(), key=lambda x: x[1]['date'], reverse=True)],
+            p=[[c['img'], c['model'], _pd[c['img']], f"/{c['pslug'] if c['pslug'] in provinces.BY else c['bslug'] or 'portfolio'}/", SHORT.get(c['prov'], c['prov'])] for c in sorted(portfolio.CARS, key=lambda c: _pd[c['img']], reverse=True)])
 PROVS = sorted(set(ALL) | {c['prov'] for c in portfolio.CARS}, key=lambda p: (p not in {x['p'] for x in PAGES}, p))
 
 page = open(os.path.join(ROOT, 'src', 'tools', 'photo_update.html'), encoding='utf-8').read()
 J = lambda x: json.dumps(x, ensure_ascii=False).replace('<', '\\u003c')
 for k, v in {'__NEED__': need, '__NMISS__': str(nmiss), '__API__': API, '__HASH__': HASH, '__HASH2__': HASH2, '__PAGES__': J(PAGES),
-             '__PROVS__': J(PROVS), '__SC__': J(PLAN['scenes']), '__SETUP__': J(PLAN['setup']), '__NEVER__': J(PLAN['never'])}.items():
+             '__PROVS__': J(PROVS), '__SC__': J(PLAN['scenes']), '__SETUP__': J(PLAN['setup']), '__NEVER__': J(PLAN['never']), '__DONE__': J(DONE)}.items():
     assert k in page, k
     page = page.replace(k, v)
 os.makedirs(os.path.join(ROOT, 'photo-update'), exist_ok=True)
