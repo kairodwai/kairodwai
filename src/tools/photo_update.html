@@ -158,7 +158,7 @@ function wall(){
  var R=$('grid');R.textContent='';R.classList.toggle('in',first);first=false;
  var L=PAGES.map(function(p,i){return [p,S[i]]}).filter(function(r){var p=r[0],s=r[1];if(q)return (p.l+' '+p.s+' '+(p.p||'')).toLowerCase().indexOf(q)>=0;return (F==='ทั้งหมด'||p.g===F)&&(!kind||(kind==='clip'?s.need:s.pm))}).sort(function(a,b){return a[1].done-b[1].done});if(!L.length)R.appendChild(el('p','none',q?'ไม่พบข้อมูล':'ไม่มีรายการค้าง'));L.forEach(function(r,i){var p=r[0],s=r[1],b=el('button','tl'),t=thumb(p),m=el('span','im'+(t?'':' no'),t?null:'ไม่มีรูป');b.type='button';b.style.setProperty('--i',Math.min(i,11));
   b.setAttribute('aria-label',p.l+' คลิป'+(s.wait?'รอตัดต่อ':s.need?'ไม่มีข้อมูล':'มีแล้ว')+(p.need?' รูป '+p.n+' จาก '+p.need:''));
-  if(t){var im=el('img');im.src=t;im.alt='';im.loading='lazy';im.decoding='async';m.appendChild(im)}
+  if(t){var im=el('img');im.src=t;if(p.clip&&p.v)im.style.objectPosition='50% 12%';im.alt='';im.loading='lazy';im.decoding='async';m.appendChild(im)}
   if(s.re)m.appendChild(el('span','tag','ถ่ายใหม่'));else if(s.wait||s.pw)m.appendChild(el('span','tag w',s.wait?'รอตัดต่อ':'รอเบลอ'));
   b.appendChild(m);b.appendChild(el('b',null,p.l));var k=lack(p,s);b.appendChild(el('small',k[1],k[0]));b.onclick=function(){openPg(p,m)};R.appendChild(b)})}
 
