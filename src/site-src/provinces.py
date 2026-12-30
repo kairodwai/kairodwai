@@ -349,7 +349,8 @@ def _areas(body, d, slug, _r=None):
     else:
         body = body[:a] + body[a:body.index('>', a) + 1] + ''.join(li + pre + x + '</li>' for x in d['areas']) + body[b:]
     e = body.index('</section>', a) + len('</section>')
-    body = body[:e] + cover_block(slug) + pattaya_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + video_block(slug) + body[e:]
+    sa = body.rfind('<section', 0, a)   # คลิปต่อจากฟอร์มทันที (มอส 30 ธ.ค. 69: คลิปน่าดูกว่ารูปมาก เดิมอยู่จอที่ 4)
+    body = body[:sa] + video_block(slug) + body[sa:e] + cover_block(slug) + pattaya_block(slug) + local_block(slug) + near_block(slug) + metro_block(slug) + body[e:]
     return body
 
 
