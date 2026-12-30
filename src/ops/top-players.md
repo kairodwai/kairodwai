@@ -25,6 +25,8 @@
 
 ดูแล้ว 30 ธ.ค. เช้า (WebFetch): clutch.ca แคนาดา (FAQ คนขาย 49 คำถาม เห็นแค่คำถาม ไม่เห็นคำตอบ) · Carro มาเลเซีย หน้าขายรถติดไฟแนนซ์ที่ทำร่วมกับ paultan.org · Carro ไทย (มีแต่บทความโฆษณาปี 2563 ข้อมูลเก่า หน้าของ Carro เองค้นไม่เจอ) · ไม่ได้ดูโซเชียลกับคลิปของ 3 เจ้านี้
 
+ดูแล้ว 30 ธ.ค. เที่ยง (WebFetch): carswitch.com ดูไบ (หน้าขายรถ + FAQ คนขาย 8 ข้อ) · toyota.jp โตโยต้ารับซื้อรถ ญี่ปุ่น (FAQ คนขาย 12 ข้อ) · anwb.nl เนเธอร์แลนด์ (FAQ คนขาย 23 ข้อ) · Kira Car เชียงใหม่ รอบ 2 (FAQ ใน LINE เห็นครบ 10 ข้อ) · Carro มาเลเซีย หน้าขายด่วนกับ paultan.org · เปิดไม่ได้: chobrod.com, carsbycash ค้นชื่อแล้วไม่ขึ้น, หน้าของ car2gold ไม่ขึ้นในผลค้น · โซเชียลกับคลิปเห็นแค่ลิงก์บนเว็บ carswitch ไม่ได้เปิดดู
+
 ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, tcc-rodban, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
@@ -187,3 +189,16 @@
 | หน้าแยกเรื่องขายรถที่ยังผ่อนอยู่ บอกว่าราคาต่ำกว่าหนี้ต้องเติมส่วนต่าง | Carro มาเลเซีย | /finance/ | ทำแล้ว | https://paultan.org/sell/car-with-loan/ |
 | ศูนย์ตรวจรถ 27 แห่ง ค้นตามเมือง | Carro มาเลเซีย | ทีมไปหาลูกค้า | ไม่เหมาะ: เราไม่มีศูนย์ตรวจ | https://paultan.org/sell/car-with-loan/ |
 | ยืนยันเบอร์ด้วยรหัส 6 หลักก่อนรับราคา | Carro มาเลเซีย | ไม่มี | ไม่เหมาะ: เพิ่มขั้นให้คนขาย และทีมโทรหาทุกคันอยู่แล้ว | https://paultan.org/sell/car-with-loan/ |
+| ไมล์ไม่ตรงหรือไม่ทราบไมล์จริง ทำยังไง คนซื้อระวังขึ้นแค่ไหน | ANWB | ไม่มีเลยทุกหน้า | ✅ ทำแล้ว 30 ธ.ค. (d92b624) เพิ่มใน /guide/sell-crashed-car/ พร้อมข่าว สคบ. 16 พ.ย. 2569 · หน้านี้มีคนส่งรถเข้ามาจริงแล้ว 1 คัน (KR-1221) | https://www.anwb.nl/auto/verkopen/verkoopservice/veelgestelde-vragen |
+| ราคาใช้ได้ 5 วันทำการ แล้วมีเวลา 14 วันทำการเอารถมาส่ง | ANWB | ไม่มี | รอมอส: รวมกับเรื่องยืนราคากี่วัน | https://www.anwb.nl/auto/verkopen/verkoopservice/veelgestelde-vragen |
+| ต้องถือรถมาอย่างน้อย 3 เดือน | ANWB | ไม่มี | รอมอส: เรื่องเดียวกับรถป้ายแดงหรือยังไม่ได้เล่ม | https://www.anwb.nl/auto/verkopen/verkoopservice/veelgestelde-vragen |
+| รถเจ้าของเสียชีวิต ขายแทนคนอื่น รถบริษัท รถติดไฟแนนซ์ เล่มหาย | ANWB, Toyota ญี่ปุ่น, CarSwitch | มีหน้าแยกทุกเรื่อง | ทำแล้ว | https://www.anwb.nl/auto/verkopen/verkoopservice/veelgestelde-vragen |
+| ค่ารับรถถึงบ้าน 249 ยูโร หักจากราคา | ANWB | ทีมไปถึงบ้านฟรี | ทำแล้ว ของเราดีกว่า | https://www.anwb.nl/auto/verkopen/verkoopservice/veelgestelde-vragen |
+| ทำไมราคาเทิร์นต่างจากราคาขายขาด | Toyota ญี่ปุ่น | /guide/where-to-sell-car/ บอกให้เทียบราคาเทิร์นกับร้านรับซื้อ | ทำแล้ว | https://toyota.jp/akaitori/faq/ |
+| ซ่อมก่อนขายไหม · ลบข้อมูลในรถ · กุญแจสำรองและสมุดเข้าศูนย์ | Toyota ญี่ปุ่น, CarSwitch | /guide/sell-crashed-car/ /guide/sell-car-insurance/ /guide/sell-car-fast/ และหน้ายี่ห้อ | ทำแล้ว | https://toyota.jp/akaitori/faq/ |
+| คืนภาษีรถส่วนที่ยังไม่ได้ใช้ รวมในราคา | Toyota ญี่ปุ่น | ไม่มี | ไม่เหมาะ: เป็นระบบภาษีของญี่ปุ่น | https://toyota.jp/akaitori/faq/ |
+| ให้เลือกขายไวกับคนรับซื้อ หรือขายช้าแต่ได้ราคากับคนซื้อทั่วไป คิดค่าคอม | CarSwitch | /guide/where-to-sell-car/ เทียบ 4 ทาง | ไม่เหมาะ: เรารับซื้อเอง ไม่ฝากขาย ส่วนการเทียบมีแล้ว | https://carswitch.com/sell |
+| วิดีโออธิบายขั้นตอนบนหน้าขายรถ | CarSwitch | มีคลิป 4 จังหวัด ยังไม่มีคลิปขั้นตอน | รอเสกส่งคลิปถ่ายแก้ | https://carswitch.com/sell |
+| คะแนน Google 4.8 พร้อมรีวิวล่าสุดบนหน้า | CarSwitch | 13 รีวิวบนเพจ | รอทีมขอรีวิว | https://carswitch.com/sell |
+| ตอบแชทใน 72 ชั่วโมง · โอนเงินที่หน้าร้านใน 5 นาที | Kira Car | ทีมโทรกลับพร้อมราคาภายใน 5 นาที โอนตอนตรวจเสร็จที่บ้าน | ทำแล้ว ของเราไวกว่า | https://page.line.me/482ztrdl/faq/829811116319679 |
+| ค่าตรวจรถกับขั้นตอนหลังส่งข้อมูล | Carro มาเลเซีย | บอกแล้วว่าประเมินฟรี ทีมไปดูฟรี และขั้นตอน 3 ขั้น | ทำแล้ว | https://paultan.org/sell/fast-cash/ |
