@@ -1,4 +1,4 @@
-# หน้า kairodwai.com/photo-update/ : ทีมส่งรูป + คลิป ของทุกหน้าเว็บ มีแดชบอร์ดครบ/ขาด/เลยกำหนด (มอส 30 ธ.ค. 69) · แผนวันส่ง+บทถ่าย = site-src/data/team-plan.json
+# หน้า kairodwai.com/photo-update/ : ทีมส่งรูป + คลิป ของทุกหน้าเว็บ ยอดรวมทั้งทีมข้างบน แล้วเลือกหน้าเอง ไม่มีวันกำหนดไม่มีคิว (มอส 30 ธ.ค. 69) · ลำดับโชว์+บทถ่าย = site-src/data/team-plan.json
 # คลิป: เบราว์เซอร์ส่งตรงเข้า Drive (Apps Script clipStart/clipDone) → ชีท "คลิปทีม" สถานะ รอตัด → ตัดเสร็จขึ้น data/videos.json แล้วเปลี่ยนเป็น "ขึ้นเว็บแล้ว" · ต้องถ่ายใหม่ = "ถ่ายใหม่: เหตุผล" จะโชว์ให้ทีมเห็น
 # รูป (Moss 30 พ.ย. 69): ทีมอัปรูปส่งมอบรถรายจังหวัด → Apps Script เก็บลง Drive + ชีท "รูปส่งมอบ" (รอเบลอ)
 # → Claude เบลอหน้าลูกค้า/ป้ายทะเบียน → portfolio.py → ขึ้นเว็บ. รันใหม่ทุกครั้งที่ portfolio เปลี่ยน: python3 src/tools/photo_update.py
@@ -38,12 +38,10 @@ need = ''.join(f'<section><h3>{b}<span>{"ยังไม่มีเลย" if l
 # ---------- ทุกหน้าเว็บที่ต้องมีคลิปกับรูป (อ่านจาก sitemap = หน้าใหม่ขึ้นเอง) ----------
 PLAN = json.load(open(os.path.join(ROOT, 'src', 'site-src', 'data', 'team-plan.json'), encoding='utf-8'))
 _sm = [m.strip('/') for m in re.findall(r'<loc>https://kairodwai\.com(/[^<]*)</loc>', open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read())]
-DUE = {s: d for d, ss in PLAN['batches'] for s in ss}
-_last = __import__('datetime').date.fromisoformat(PLAN['batches'][-1][0]) + __import__('datetime').timedelta(days=7)
-ORDER = [s for _, ss in PLAN['batches'] for s in ss]
+ORDER = PLAN['order']
 PAGES = []
 def add(slug, label, g, cars, who, prov=None):
-    PAGES.append(dict(s=slug, l=label, g=g, due=DUE.get(slug, _last.isoformat()), clip=int(slug in videos.REG), need=PLAN['photos_need'] if g != 'กลาง' else 0,
+    PAGES.append(dict(s=slug, l=label, g=g, clip=int(slug in videos.REG), need=PLAN['photos_need'] if g != 'กลาง' else 0,
                       n=len(cars), c=[[c['img'], c['model']] for c in cars[:12]], p=prov, w=who, v=videos.src(slug) if slug in videos.REG else ''))
 add('main', 'หน้าแรก', 'กลาง', [], '')
 for s in _sm:
@@ -54,7 +52,7 @@ for s in _sm:
     elif s in PLAN['models'] or s.split('/')[0] in brands.BY:
         m = PLAN['models'].get(s) or dict(label=s.split('/')[-1], match=re.escape(s.split('/')[-1]), say=s.split('/')[-1])
         add(s, m['label'], 'รุ่น', [c for c in portfolio.CARS if re.search(m['match'], c['model'])], m['say'])
-PAGES.sort(key=lambda x: (x['due'], ORDER.index(x['s']) if x['s'] in ORDER else 99))
+PAGES.sort(key=lambda x: ORDER.index(x['s']) if x['s'] in ORDER else 99)
 PROVS = sorted(set(ALL) | {c['prov'] for c in portfolio.CARS}, key=lambda p: (p not in {x['p'] for x in PAGES}, p))
 
 page = open(os.path.join(ROOT, 'src', 'tools', 'photo_update.html'), encoding='utf-8').read()
@@ -65,4 +63,4 @@ for k, v in {'__NEED__': need, '__NMISS__': str(nmiss), '__API__': API, '__HASH_
     page = page.replace(k, v)
 os.makedirs(os.path.join(ROOT, 'photo-update'), exist_ok=True)
 open(os.path.join(ROOT, 'photo-update', 'index.html'), 'w', encoding='utf-8').write(page)
-print('photo-update/index.html', len(page) // 1024, 'KB', len(PAGES), 'หน้า · คลิป', sum(x['clip'] for x in PAGES), '· รูปครบ', sum(x['need'] and x['n'] >= x['need'] for x in PAGES), '· นอกแผน', [x['s'] for x in PAGES if x['s'] not in DUE and not x['clip']])
+print('photo-update/index.html', len(page) // 1024, 'KB', len(PAGES), 'หน้า · คลิป', sum(x['clip'] for x in PAGES), '· รูปครบ', sum(x['need'] and x['n'] >= x['need'] for x in PAGES))
