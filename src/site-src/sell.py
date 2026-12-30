@@ -65,4 +65,5 @@ def wrap(name, body, full):
         c = CTA.format('ผ่อนอยู่ จะเหลือเงินเท่าไหร่')
         body = body[:x.start()] + c + body[x.end():]; a += len(c) - (x.end() - x.start()); b += len(c) - (x.end() - x.start())
     tail = body[b:]; assert tail.count('</footer>') == 1, (name, 'footer')
-    return body[:a] + ASK + steps + cars + band + tail.replace('</footer>', '</footer>' + BAR), MAIN['logic']
+    # กล่อง 'ถาม 3 ข้อ' (ASK) เอาออก 30 ธ.ค. 69 มอส: เว็บพูดเยอะเหมือนไล่ลูกค้าไปถามเจ้าอื่น
+    return body[:a] + steps + cars + band + tail.replace('</footer>', '</footer>' + BAR), MAIN['logic']
