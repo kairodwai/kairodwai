@@ -45,7 +45,7 @@ PAGES = []
 def add(slug, label, g, cars, who, prov=None):
     PAGES.append(dict(s=slug, l=label, g=g, due=DUE.get(slug, _last.isoformat()), clip=int(slug in videos.REG), need=PLAN['photos_need'] if g != 'กลาง' else 0,
                       n=len(cars), c=[[c['img'], c['model']] for c in cars[:12]], p=prov, w=who, v=videos.src(slug) if slug in videos.REG else ''))
-add('main', 'คลิปกลาง', 'กลาง', [], '')
+add('main', 'หน้าแรก', 'กลาง', [], '')
 for s in _sm:
     if s in provinces.BY:
         d = provinces.BY[s]; add(s, SHORT.get(d['prov'], d['prov']), 'จังหวัด', [c for c in portfolio.CARS if c['pslug'] == s], d['short'], 'กรุงเทพฯ' if s == 'bangkok' else d['prov'])

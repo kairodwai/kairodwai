@@ -2,7 +2,7 @@
  "note": "แผนส่งคลิป/รูปของทีม (มอส 30 ธ.ค. 69) อ่านโดย src/tools/photo_update.py · เรียงตามที่มารถจริง ชุดละ 5 คลิป · หน้าใหม่ที่ไม่อยู่ในนี้ขึ้นเองในชุดท้ายสุด + 7 วัน",
  "photos_need": 3,
  "batches": [
-  ["2027-01-09", ["main", "chonburi", "byd", "rayong", "toyota"]],
+  ["2027-01-09", ["chonburi", "byd", "main", "rayong", "toyota"]],
   ["2027-01-16", ["phitsanulok", "bangkok", "honda", "mg", "udon-thani"]],
   ["2027-01-23", ["chiang-mai", "bmw", "nissan", "hyundai", "porsche"]],
   ["2027-01-30", ["benz", "mazda", "toyota/alphard-vellfire", "saraburi", "ayutthaya"]],
