@@ -30,7 +30,7 @@ def _tag(k):
     return ('<div style="position: relative; width: 300px; max-width: 100%; margin: 0 auto;">'
             f'<video data-auto="1" controls="controls" playsinline="playsinline" preload="none" poster="{f}.webp" src="{f}.mp4" width="540" height="960" aria-label="{REG[k]["h"]}" '
             'style="display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 20px; background: #141414;"></video>'
-            '<button type="button" data-snd="1" hidden="hidden" style="position: absolute; top: 12px; right: 12px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 22px; background: rgba(20, 20, 20, 0.78); color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer;">เปิดเสียง</button></div>')
+            '<button type="button" data-snd="1" hidden="hidden" style="position: absolute; bottom: 76px; left: 50%; transform: translateX(-50%); white-space: nowrap; min-height: 44px; padding: 0 16px; border: 0; border-radius: 22px; background: rgba(20, 20, 20, 0.78); color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer;">เปิดเสียง</button></div>')
 
 
 H2 = '<h2 style="margin: 0; font-family: \'Kanit\', sans-serif; font-weight: 600; font-size: clamp(26px, 3.5vw, 32px); line-height: 1.3;">{}</h2>'
