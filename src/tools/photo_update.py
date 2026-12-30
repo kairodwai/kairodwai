@@ -33,7 +33,7 @@ def _has(brand):
 MISS = [(b, len(ms), [m for m in ms if m not in _has(b)]) for b, ms in CARS_ALL.items()]
 MISS = [(b, n, ms) for b, n, ms in MISS if ms]
 nmiss = sum(len(ms) for _, _, ms in MISS); nall = sum(len(m) for m in CARS_ALL.values())
-need = ''.join(f'<section><h3>{b}<span>{"ยังไม่มีเลย" if len(ms) == n else "ขาด " + str(len(ms)) + " จาก " + str(n)}</span></h3><ul>' + ''.join(f'<li>{m}</li>' for m in ms) + '</ul></section>' for b, n, ms in MISS)
+need = ''.join(f'<section><h3>{b}<span>{"ไม่มีรูป" if len(ms) == n else "ขาด " + str(len(ms)) + " จาก " + str(n)}</span></h3><ul>' + ''.join(f'<li>{m}</li>' for m in ms) + '</ul></section>' for b, n, ms in MISS)
 
 # ---------- ทุกหน้าเว็บที่ต้องมีคลิปกับรูป (อ่านจาก sitemap = หน้าใหม่ขึ้นเอง) ----------
 PLAN = json.load(open(os.path.join(ROOT, 'src', 'site-src', 'data', 'team-plan.json'), encoding='utf-8'))
