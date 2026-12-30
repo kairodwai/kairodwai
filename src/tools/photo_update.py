@@ -10,7 +10,7 @@ import portfolio, provinces, provinces_all, brands, videos
 API = 'https://script.google.com/macros/s/AKfycbxNPhptcN66kGl4Bm6eiwsQSp-TrAnTsCn3GDosZFSn0Q5XYKdPozMqyXEBrHLWrxS_/exec'
 HASH = 'b749698f5421420ddbf30d5d018e91db619285004bdd06b52c798f7479da3d66'   # SHA-256 รหัสทีม (Apps Script เช็คซ้ำฝั่งเซิร์ฟเวอร์)
 HASH2 = '3c62ea9a18c97b1314001d8830f7033d9829214d49ce11687b01cb21a89760dc'   # SHA-256 ของกุญแจในลิงก์ทีม (มอส 28 ธ.ค.: ไม่ต้องพิมพ์รหัส) ลิงก์ = /photo-update/#k=<กุญแจ> · ห้ามเขียนกุญแจตรงๆ ใน repo
-SHORT = {'กรุงเทพฯ': 'กรุงเทพฯ', 'นครราชสีมา': 'โคราช', 'พระนครศรีอยุธยา': 'อยุธยา', 'สงขลา': 'หาดใหญ่ สงขลา'}
+SHORT = {'กรุงเทพฯ': 'กรุงเทพฯ', 'กรุงเทพมหานคร': 'กรุงเทพฯ', 'นครราชสีมา': 'โคราช', 'พระนครศรีอยุธยา': 'อยุธยา', 'สงขลา': 'หาดใหญ่ สงขลา'}
 ALL = (['กรุงเทพฯ', 'นนทบุรี', 'สมุทรปราการ', 'สมุทรสาคร', 'ชลบุรี', 'ระยอง', 'สระบุรี', 'นครราชสีมา', 'ขอนแก่น', 'อุบลราชธานี',
         'เชียงใหม่', 'เชียงราย', 'พิษณุโลก', 'สงขลา', 'ภูเก็ต'] + [p for _, p, _ in provinces_all.NEW])
 
@@ -44,11 +44,11 @@ ORDER = [s for _, ss in PLAN['batches'] for s in ss]
 PAGES = []
 def add(slug, label, g, cars, who, prov=None):
     PAGES.append(dict(s=slug, l=label, g=g, due=DUE.get(slug, _last.isoformat()), clip=int(slug in videos.REG), need=PLAN['photos_need'] if g != 'กลาง' else 0,
-                      n=len(cars), c=[[c['img'], c['model']] for c in cars[:12]], p=prov, w=who))
+                      n=len(cars), c=[[c['img'], c['model']] for c in cars[:12]], p=prov, w=who, v=videos.src(slug) if slug in videos.REG else ''))
 add('main', 'คลิปกลาง', 'กลาง', [], '')
 for s in _sm:
     if s in provinces.BY:
-        d = provinces.BY[s]; add(s, SHORT.get(d['prov'], d['prov']), 'จังหวัด', [c for c in portfolio.CARS if c['pslug'] == s], d['short'], d['prov'])
+        d = provinces.BY[s]; add(s, SHORT.get(d['prov'], d['prov']), 'จังหวัด', [c for c in portfolio.CARS if c['pslug'] == s], d['short'], 'กรุงเทพฯ' if s == 'bangkok' else d['prov'])
     elif s in brands.BY:
         add(s, brands.BY[s]['name'], 'ยี่ห้อ', [c for c in portfolio.CARS if c['bslug'] == s], brands.BY[s]['name'])
     elif s in PLAN['models'] or s.split('/')[0] in brands.BY:
