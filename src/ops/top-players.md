@@ -35,6 +35,8 @@
 
 ดูแล้ว 31 ธ.ค. เช้า (WebFetch): autodeal.com.ph ฟิลิปปินส์ (FAQ คนขาย 12 ข้อ) · paultan.org กับ Carro มาเลเซีย (หน้าต่างชาติขายรถก่อนย้ายประเทศ + หน้าขายรถไฟฟ้า) · carsome.my (บทความต่างชาติขายรถ) · oneshift.com สิงคโปร์ (วิธีขายผ่าน Carousell) · คุณพ้ง (บทความจ่ายเงินในผู้จัดการ 29 เม.ย. พูดเรื่องคนซื้ออย่างเดียว) · ค้น chobrod ขึ้นแล้วแต่ยังไม่ได้เปิด · โซเชียลเห็นแค่ลิงก์ ไม่ได้เปิดดู
 
+ดูแล้ว 31 ธ.ค. เที่ยง (WebFetch): mobile.de เยอรมัน (หน้าขายให้จุดรับซื้อ FAQ 5 ข้อ) · carwow.co.uk รอบ 2 (หน้าขายรับเงินไว FAQ 14 ข้อ) · wirkaufendeinauto.de (ผ่านบทความ dealdoktor ที่เป็นโฆษณา หน้าของเขาเองยังไม่ได้เปิด) · autohero.com รอบ 2 (เช็กลิสต์คนขาย 2026) · checkraka.com ไทย (บทความโอนรถ แก้ล่าสุด ก.ค. 2568) · autovilla (บทความเตรียมรถก่อนขายใน thaipr ก.ค. 2567) · เปิดไม่ได้: chobrod.com 2 บทความ (ค้นขึ้น แต่เว็บเขาไม่ตอบ), บทความโอนรถของ kaidee.co (ขออนุญาตแล้วไม่มีคนกด) · โซเชียลเห็นแค่รายชื่อช่องบนเว็บ carwow กับ checkraka ไม่ได้เปิดดู
+
 ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
@@ -253,3 +255,19 @@
 | บอกเหตุผลที่ขาย ประวัติศูนย์ ของแต่ง | AutoDeal | ประวัติศูนย์กับของแต่งมีแล้ว ไม่ถามเหตุผลที่ขาย | ทำแล้ว · เหตุผลที่ขายไม่เหมาะ: เราแนะนำให้คนขายไม่ต้องบอกว่ารีบ | https://www.autodeal.com.ph/articles/car-features/faqs-selling-your-car-autodeal |
 | ขายเองเทียบกับให้ดีลเลอร์ประมูล ได้ข้อเสนอใน 3 วัน จบใน 5–7 วัน | AutoDeal, Carousell | /guide/where-to-sell-car/ เทียบ 4 ทาง | ทำแล้ว · ระบบประมูลไม่เหมาะ: เรารับซื้อเอง | https://www.autodeal.com.ph/articles/car-features/faqs-selling-your-car-autodeal |
 | ลงประกาศเสียเงิน ปุ่ม WhatsApp ในประกาศ | AutoDeal, Carousell | ปุ่มไลน์ทุกหน้า ฟรี | ทำแล้ว · ลงประกาศเสียเงินไม่เหมาะ | https://www.oneshift.com/articles/guides/step-by-step-guide-how-to-sell-your-car-on-carousell/ |
+| ราคาที่ให้ออนไลน์เก็บไว้ 5–7 วัน | wirkaufendeinauto | ไม่มี | รอมอส: เรื่องเดียวกับยืนราคากี่วัน ไม่ใช่คำถามใหม่ | https://www.dealdoktor.de/magazin/wirkaufendeinauto/ |
+| ราคาหน้างานไม่เท่าราคาออนไลน์ เพราะตำหนิที่ไม่ได้บอก (เป็นเรื่องที่คนขายบ่นถึงเขาด้วย) | wirkaufendeinauto | FAQ ใน /check-price/ บอกให้บอกตำหนิก่อน | ทำแล้ว | https://www.dealdoktor.de/magazin/wirkaufendeinauto/ |
+| ประเมินฟรี ไม่ตกลงก็เอารถกลับได้ | wirkaufendeinauto | /about/ บอกว่าประเมินและไปดูรถฟรี ได้ราคาแล้วไม่ขายก็ได้ | ทำแล้ว | https://www.dealdoktor.de/magazin/wirkaufendeinauto/ |
+| เงินเข้าใน 1–3 วันทำการ คนขายหาทางกลับบ้านเอง | wirkaufendeinauto | ทีมไปถึงบ้าน เงินเข้าบัญชีก่อนส่งกุญแจ | ทำแล้ว ของเราดีกว่า | https://www.dealdoktor.de/magazin/wirkaufendeinauto/ |
+| รถวิ่งไม่ได้ รถเสีย มีบริการไปรับฟรีบางร้าน | mobile.de | ไม่มี | รวมกับแถวรถจอดนาน ต้องถามทีมก่อนว่ารับรถสตาร์ทไม่ติดไหม | https://www.mobile.de/verkaufen/auto/ankauf/ |
+| รายชื่อจุดรับซื้อแยกเมือง | mobile.de | หน้าจังหวัดที่มีรถรับจริง | ทำแล้ว · ไม่ทำหน้าเมืองที่ไม่มีข้อมูลจริง | https://www.mobile.de/verkaufen/auto/ankauf/ |
+| ขายเต็นท์ต่างจากขายเองยังไง เอกสารอะไรบ้าง ระวังมิจฉาชีพ | mobile.de | /guide/where-to-sell-car/ /documents/ /guide/sell-car-scams/ | ทำแล้ว | https://www.mobile.de/verkaufen/auto/ankauf/ |
+| รีวิวบนหน้าขาย: 4.3 จาก 87,290 รีวิว | carwow | 13 รีวิวบนเพจ | รอทีมขอรีวิว | https://www.carwow.co.uk/sell-my-car/for-cash |
+| ช่อง YouTube กับ TikTok ของแบรนด์ | carwow, checkraka | มีคลิป 4 จังหวัดบนเว็บ | รอเสกส่งคลิปถ่ายแก้ | https://www.carwow.co.uk/sell-my-car/for-cash |
+| วันรับรถเตรียมหัวขันน็อตล้อกันขโมยไว้ด้วย | carwow | ไม่มี | ไม่เหมาะ: คนขายไม่ได้ถาม ทีมบอกตอนนัดได้ และกฎพูดให้น้อยลง (INDEX 0ข) | https://www.carwow.co.uk/sell-my-car/for-cash |
+| เก็บเลขทะเบียนเดิม ขายแทนคนอื่น ติดไฟแนนซ์ แจ้งประกันหลังขาย | carwow | มีคู่มือแยกทุกเรื่อง | ทำแล้ว | https://www.carwow.co.uk/sell-my-car/for-cash |
+| ลบข้อมูลในจอรถก่อนส่งมอบ | autohero | /guide/sell-car-insurance/ | ทำแล้ว | https://www.autohero.com/de/auto-verkaufen/checkliste/ |
+| ปิดป้ายทะเบียนในรูปประกาศ ทำใบให้คนซื้อเซ็นก่อนลองขับ ไม่รับผ่อนจ่าย | autohero | ไม่มี | ไม่เหมาะ: เป็นเรื่องคนลงประกาศขายเอง ไม่ใช่คนขายให้เรา | https://www.autohero.com/de/auto-verkaufen/checkliste/ |
+| แจ้งโอนภายใน 15 วัน ปรับไม่เกิน 2,000 บาท ค่าโอนแต่ละรายการ | checkraka | /guide/transfer-fee/ และ /guide/sell-car-not-in-my-name/ | ทำแล้ว · เขาเขียน 15 วันทำการหลังทำสัญญา ของเราอ้างมาตรา 17 ว่า 15 วันนับจากวันโอน ไม่แก้ตามเขา | https://www.checkraka.com/car/article/129946 |
+| คำเตือนเรื่องโอนลอย | checkraka | เขียนว่าชื่อในเล่มยังเป็นของคนขายจนกว่าจะโอน | ไม่เหมาะจะเพิ่ม: มอสสั่ง 30 ธ.ค. ไม่เพิ่มคำอธิบายเรื่องนี้ ข้อเท็จจริงที่กระทบคนขายยังอยู่ครบ | https://www.checkraka.com/car/article/129946 |
+| ซ่อมรอยก่อนขาย ล้างรถ ถ่ายวิดีโอให้คนซื้อดู | autovilla | /check-price/ บอกว่าอะไรควรทำเอง อะไรไม่คุ้มซ่อม | ทำแล้ว · วิดีโอไม่เหมาะ: รูป 5 มุมพอให้ทีมตีราคา | https://www.thaipr.net/?p=3492709 |
