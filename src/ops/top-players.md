@@ -41,7 +41,7 @@
 
 ดูแล้ว 31 ธ.ค. 17:23 (WebFetch): Turners นิวซีแลนด์ (FAQ คนขาย 16 ข้อ หน้าไม่ระบุวันที่ ท้ายหน้าเขียน 2022) · Trade Me นิวซีแลนด์ (เช็กลิสต์คนขาย) · motorist.co.th รอบ 2 (บทความขายรถติดไฟแนนซ์ 3 ก.พ. 2569 สำเนา 23 ธ.ค. กับเอกสารขายรถ 15 ม.ค. 2569) · sanook (5 เทคนิคขายรถ ปี 2564) · legardy (เอกสารโอนรถ ต.ค. 2569) · ค้น carsbycash kkcarbuyer mgoodprice แล้วไม่ขึ้นเหมือนเดิม · ไม่ได้ดูโซเชียล
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก autohero (carsome justcar motorist ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (chobrod ข้าม อ่าน robots.txt ไม่ได้) · วนรอบ 2 ต่อจาก autohero (carsome justcar motorist ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
