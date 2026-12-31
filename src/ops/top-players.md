@@ -33,6 +33,8 @@
 
 ดูแล้ว 30 ธ.ค. 20:30 (WebFetch): tcc-rodban.com สระบุรี (หน้ารับซื้อ FAQ 5 ข้อ เปิดได้แล้ว) · webuyanycarusa.com อเมริกา (รายชื่อ FAQ ทั้งหมด เห็นคำตอบ 2 ข้อ ที่เหลือขออนุญาตแล้วไม่มีคนกด + หน้าวิธีขาย) · 154car.com รอบ 2 (หน้าขั้นตอน) · justcar.co.th, autovilla.co.th, motorist.co.th (บทความช่วงไหนควรขาย) · ดัชนีราคารถมือสองของ ธปท. · ค้น mgoodprice kkcarbuyer masterusedcar kdusedcar carsbycash แล้วไม่ขึ้น
 
+ดูแล้ว 31 ธ.ค. เช้า (WebFetch): autodeal.com.ph ฟิลิปปินส์ (FAQ คนขาย 12 ข้อ) · paultan.org กับ Carro มาเลเซีย (หน้าต่างชาติขายรถก่อนย้ายประเทศ + หน้าขายรถไฟฟ้า) · carsome.my (บทความต่างชาติขายรถ) · oneshift.com สิงคโปร์ (วิธีขายผ่าน Carousell) · คุณพ้ง (บทความจ่ายเงินในผู้จัดการ 29 เม.ย. พูดเรื่องคนซื้ออย่างเดียว) · ค้น chobrod ขึ้นแล้วแต่ยังไม่ได้เปิด · โซเชียลเห็นแค่ลิงก์ ไม่ได้เปิดดู
+
 ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
@@ -242,3 +244,12 @@
 | เอกสาร ติดไฟแนนซ์ รถต่างจังหวัด (FAQ 5 ข้อ) | tcc-rodban | /documents/ /finance/ /guide/sell-car-other-province/ | ทำแล้ว ของเราละเอียดกว่า | https://www.tcc-rodban.com/รับซื้อรถ/ |
 | อ้างประสบการณ์ 20 ปี ปรึกษา 24 ชม. เทียบราคากับราคากลางธนาคาร | tcc-rodban | บอกเวลาตอบจริง 8:00–20:00 | ไม่เหมาะ: เขียนเฉพาะเวลาที่ทีมตอบได้จริง | https://www.tcc-rodban.com/รับซื้อรถ/ |
 | ขั้นตอน 7 ขั้น ส่งไลน์ นัดดู เซ็น รับเงิน ปิดไฟแนนซ์ จบวันเดียว | 154car | หน้าแรก /about/ /finance/ | ทำแล้ว | https://www.154car.com/17004984/ขั้นตอนการรับซื้อรถ |
+| ต่างชาติจะย้ายกลับ: บอกวันบินมา แล้วนับถอยหลังจัดนัด ตรวจ จ่ายเงิน ให้ทัน | Carro กับ paultan | /en/ /zh/ มีคำถามนี้ แต่ไม่เคยบอกให้แจ้งวันออกจากไทย | ✅ ทำแล้ว 31 ธ.ค. เพิ่มในคำตอบเดิมทั้งสองภาษา ไม่ได้เพิ่มข้อใหม่ | https://paultan.org/sell/expats/ |
+| ต่างชาติ: พาสปอร์ต เล่ม กุญแจ เช็กใบสั่งก่อนขาย | Carsome มาเลเซีย | /en/ /zh/ มีเล่ม พาสปอร์ต หลักฐานที่อยู่ · เรื่องใบสั่งมีแต่หน้าไทย | ไม่เหมาะจะเพิ่มตอนนี้: กฎพูดให้น้อยลง และหน้ารอวัดผล 9 ม.ค. ทีมบอกในไลน์ได้ | https://www.carsome.my/news/item/how-to-sell-car-in-malaysia-as-an-expat |
+| จ่ายเงินใน 24 ชม. / 72 ชม. หลังเซ็น | Carro, Carsome | โอนเข้าบัญชีตอนนั้น ก่อนส่งกุญแจ | ทำแล้ว ของเราเร็วกว่า | https://paultan.org/sell/expats/ |
+| หน้าขายรถไฟฟ้าแยก: ดูแบตกับประกันที่เหลือตอนตีราคา | Carro กับ paultan | /byd/ และ /byd/atto-3/ มีเรื่องแบตกับประกัน | ทำแล้วในหน้า BYD · หน้ารับซื้อรถไฟฟ้ารวมอยู่ในคิวหน้าใหม่ 18–24 ม.ค. | https://paultan.org/sell/ev/ |
+| ค่าตรวจรถอาจมีคิดเงินตามโปร | Carro กับ paultan | ประเมินฟรี ไปดูรถฟรี | ทำแล้ว ของเราชัดกว่า | https://paultan.org/sell/ev/ |
+| ถ่ายรูปมุมหน้า หลัง ภายใน และรอยตำหนิ | AutoDeal | รูป 5 มุม + บอกให้ถ่ายรอย | ทำแล้ว | https://www.autodeal.com.ph/articles/car-features/faqs-selling-your-car-autodeal |
+| บอกเหตุผลที่ขาย ประวัติศูนย์ ของแต่ง | AutoDeal | ประวัติศูนย์กับของแต่งมีแล้ว ไม่ถามเหตุผลที่ขาย | ทำแล้ว · เหตุผลที่ขายไม่เหมาะ: เราแนะนำให้คนขายไม่ต้องบอกว่ารีบ | https://www.autodeal.com.ph/articles/car-features/faqs-selling-your-car-autodeal |
+| ขายเองเทียบกับให้ดีลเลอร์ประมูล ได้ข้อเสนอใน 3 วัน จบใน 5–7 วัน | AutoDeal, Carousell | /guide/where-to-sell-car/ เทียบ 4 ทาง | ทำแล้ว · ระบบประมูลไม่เหมาะ: เรารับซื้อเอง | https://www.autodeal.com.ph/articles/car-features/faqs-selling-your-car-autodeal |
+| ลงประกาศเสียเงิน ปุ่ม WhatsApp ในประกาศ | AutoDeal, Carousell | ปุ่มไลน์ทุกหน้า ฟรี | ทำแล้ว · ลงประกาศเสียเงินไม่เหมาะ | https://www.oneshift.com/articles/guides/step-by-step-guide-how-to-sell-your-car-on-carousell/ |
