@@ -37,6 +37,8 @@
 
 ดูแล้ว 31 ธ.ค. เที่ยง (WebFetch): mobile.de เยอรมัน (หน้าขายให้จุดรับซื้อ FAQ 5 ข้อ) · carwow.co.uk รอบ 2 (หน้าขายรับเงินไว FAQ 14 ข้อ) · wirkaufendeinauto.de (ผ่านบทความ dealdoktor ที่เป็นโฆษณา หน้าของเขาเองยังไม่ได้เปิด) · autohero.com รอบ 2 (เช็กลิสต์คนขาย 2026) · checkraka.com ไทย (บทความโอนรถ แก้ล่าสุด ก.ค. 2568) · autovilla (บทความเตรียมรถก่อนขายใน thaipr ก.ค. 2567) · เปิดไม่ได้: chobrod.com 2 บทความ (ค้นขึ้น แต่เว็บเขาไม่ตอบ), บทความโอนรถของ kaidee.co (ขออนุญาตแล้วไม่มีคนกด) · โซเชียลเห็นแค่รายชื่อช่องบนเว็บ carwow กับ checkraka ไม่ได้เปิดดู
 
+ดูแล้ว 31 ธ.ค. 14:22 (WebFetch): We Want Any Car อังกฤษ (หน้าขายรถ FAQ 6 ข้อ สำเนาไม่ระบุวันที่) · cazoo.co.uk (หน้าขายรถ) · webuyanycarusa.com รอบ 2 (ขั้นตอนขายที่บ้าน) · chase.com อเมริกา (คำแนะนำคนขาย) · one2car.com (บทความ 10 เต็นท์ ก.ย. 2569 พูดเรื่องคนซื้ออย่างเดียว) · tcc-rodban หน้า LINE (FAQ 3 ข้อ เรื่องคนซื้อทั้งหมด) · เปิดไม่ได้: chobrod.com 2 บทความ, webuycars.co.za หน้า FAQ, webuyanycar.com หน้าช่วยเหลือ (เด้งไปเว็บอเมริกา) · ค้น carsbycash mgoodprice pp2car แล้วไม่ขึ้น · ไม่ได้ดูโซเชียล
+
 ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice, chobrod (ค้นแล้วไม่ขึ้น WebFetch เปิดไม่ได้ ต้องใช้เบราว์เซอร์) · วนรอบ 2 ต่อจาก motorist.co.th (carsome justcar ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
@@ -271,3 +273,12 @@
 | แจ้งโอนภายใน 15 วัน ปรับไม่เกิน 2,000 บาท ค่าโอนแต่ละรายการ | checkraka | /guide/transfer-fee/ และ /guide/sell-car-not-in-my-name/ | ทำแล้ว · เขาเขียน 15 วันทำการหลังทำสัญญา ของเราอ้างมาตรา 17 ว่า 15 วันนับจากวันโอน ไม่แก้ตามเขา | https://www.checkraka.com/car/article/129946 |
 | คำเตือนเรื่องโอนลอย | checkraka | เขียนว่าชื่อในเล่มยังเป็นของคนขายจนกว่าจะโอน | ไม่เหมาะจะเพิ่ม: มอสสั่ง 30 ธ.ค. ไม่เพิ่มคำอธิบายเรื่องนี้ ข้อเท็จจริงที่กระทบคนขายยังอยู่ครบ | https://www.checkraka.com/car/article/129946 |
 | ซ่อมรอยก่อนขาย ล้างรถ ถ่ายวิดีโอให้คนซื้อดู | autovilla | /check-price/ บอกว่าอะไรควรทำเอง อะไรไม่คุ้มซ่อม | ทำแล้ว · วิดีโอไม่เหมาะ: รูป 5 มุมพอให้ทีมตีราคา | https://www.thaipr.net/?p=3492709 |
+| เจ้าอื่นตรวจรถแล้วให้มากกว่า จะให้เท่ากัน | We Want Any Car | /check-price/ บอกวิธีเทียบหลายเจ้า ไม่ได้บอกว่าเราสู้ราคาไหม | รอมอส: เรื่องเดียวกับแถวของ Edmunds ไม่ใช่คำถามใหม่ | https://wwac.uk.coxautoinc.com/sell-my-car |
+| ได้ราคาตามที่บอกไหม ขึ้นกับว่าบอกสภาพตรงหรือเปล่า | We Want Any Car | FAQ ใน /check-price/ บอกให้บอกตำหนิก่อน | ทำแล้ว | https://wwac.uk.coxautoinc.com/sell-my-car |
+| รับรถแบบไหน ไม่รับแบบไหน | We Want Any Car | /about/ และ /check-price/ มีรายการรับกับไม่รับ | ทำแล้ว | https://wwac.uk.coxautoinc.com/sell-my-car |
+| วันนัดใช้เวลานานไหม (เขาบอกราว 1 ชั่วโมงรวมเอกสาร) | webuyanycar อเมริกา | /bangkok/ บอกว่าตรวจไม่ถึง 30 นาที หน้าอื่นไม่มี | ไม่เหมาะจะเพิ่มตอนนี้: เลข 30 นาทีเป็นเวลาตรวจอย่างเดียว ยังไม่มีเวลาจริงของทั้งนัด ห้ามเดา และกฎพูดให้น้อยลง | https://www.webuyanycarusa.com/faq/answer/92/what-is-the-process-for-selling-my-car-at-home |
+| จ่ายเงินแล้วมีรถขนส่งมารับรถภายใน 5 วันทำการ | webuyanycar อเมริกา | เงินเข้าแล้วส่งกุญแจตอนนั้น | ทำแล้ว ของเราจบในนัดเดียว | https://www.webuyanycarusa.com/faq/answer/92/what-is-the-process-for-selling-my-car-at-home |
+| ยกเลิกได้ทุกตอน ไม่มีข้อผูกมัด | webuyanycar อเมริกา, We Want Any Car | /about/ บอกว่าได้ราคาแล้วไม่ขายก็ได้ | ทำแล้ว | https://www.webuyanycarusa.com/faq/answer/92/what-is-the-process-for-selling-my-car-at-home |
+| ล้างรถ แก้รอยเล็ก รวมเล่มกับประวัติศูนย์ก่อนขาย | cazoo, chase | /check-price/ และ /documents/ | ทำแล้ว | https://cazoo.co.uk/sell |
+| ทำข้อตกลงราคาเป็นหนังสือ ยกเลิกประกันหลังส่งรถ | cazoo, chase | /guide/sell-car-scams/ มีส่วนสัญญา · /guide/sell-car-insurance/ | ทำแล้ว | https://cazoo.co.uk/sell |
+| ตั้งราคาต่ำสุดในใจ ให้คนซื้อเสนอก่อน วิธีต่อราคา | cazoo, chase | /guide/where-to-sell-car/ มีวิธีตั้งราคาตอนลงประกาศเอง | ไม่เหมาะจะเพิ่ม: เป็นเรื่องคนลงประกาศขายเอง และหน้าล็อกรอวัดผล 12 ม.ค. | https://chase.com/personal/auto/education/selling/sell-my-car |
