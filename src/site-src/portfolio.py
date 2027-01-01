@@ -33,8 +33,13 @@ def by_brand(slug, n=8):
     return [c for c in CARS if c['bslug'] == slug][:n]
 
 
+# 1 ม.ค. 70 (มอส: คำเชียงใหม่ พิษณุโลก อันดับตก ต้องแก้): หน้าที่มีรถจริงคันเดียว โชว์รถที่ทีมไปรับในจังหวัดใกล้ๆ ด้วย · ทุกการ์ดบอกจังหวัดจริง ห้ามทำให้เข้าใจว่าเป็นจังหวัดของหน้า
+NEAR = {'chiang-mai': ['ลำปาง', 'เชียงราย'], 'phitsanulok': ['กำแพงเพชร', 'ลำปาง']}
+
+
 def by_prov(slug, n=12):
-    return [c for c in CARS if c['pslug'] == slug][:n]
+    own = [c for c in CARS if c['pslug'] == slug]
+    return (own + [c for p in NEAR.get(slug, []) for c in CARS if c['prov'] == p])[:n]
 
 
 CAR_ITEM = '<div class="kc-i" style="flex: 0 0 86%; min-width: 0; scroll-snap-align: start; display: flex;">{}</div>'

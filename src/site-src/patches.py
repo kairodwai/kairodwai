@@ -202,20 +202,21 @@ def common(body, full=None):
             g0 = body.find('<div style="display: grid;', a); g1 = body.rfind('</article>', g0, b) + len('</article></div>')
             assert a < g0 < g1 < b and body[g1 - 6:g1] == '</div>', ('recent grid', full)
             is_prov = full.startswith('Province')
-            body = body[:g0] + portfolio.carousel(cars, 'h3', portfolio.prov_meta if is_prov else portfolio.brand_meta) + body[g1:]
+            body = body[:g0] + portfolio.carousel(cars, 'h3', portfolio.prov_meta if is_prov and (slug or 'chiang-mai') not in portfolio.NEAR else portfolio.brand_meta) + body[g1:]
             P = '<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #55534E; ">{}</p>'
             if is_prov:   # ดีไซน์มี <p> ใต้หัวข้ออยู่แล้ว → แทนข้อความ · หัวข้อยังเป็น "เชียงใหม่" จากต้นแบบ (provinces.transform ไม่แตะเซกชันนี้) → ใส่ชื่อจังหวัดจริง
                 import provinces
                 short = provinces.BY[slug or 'chiang-mai']['short']
+                near = portfolio.NEAR.get(slug or 'chiang-mai', [])
                 h2 = 'รถที่รับซื้อในเชียงใหม่ล่าสุด'
                 h2e = body.find('</h2>', a) + len('</h2>')
                 assert body.count(h2, a, h2e) == 1, ('recent h2', full)
-                body = body[:a] + body[a:h2e].replace(h2, f'รถที่รับซื้อใน{short}ล่าสุด') + body[h2e:]
+                body = body[:a] + body[a:h2e].replace(h2, f'รถที่รับซื้อใน{short}' + ('และจังหวัดใกล้เคียง' if near else 'ล่าสุด')) + body[h2e:]
                 h2e = body.find('</h2>', a) + len('</h2>')
                 p0 = body.find('<p ', h2e); p1 = body.find('</p>', p0) + len('</p>')
                 gs = [x for x in (body.find('<div style="display: grid;', a), body.find('<div class="kc"', a)) if x >= 0]
                 assert gs and h2e <= p0 < p1 < min(gs), ('recent intro', full)
-                body = body[:p0] + P.format(portfolio.intro(cars, 'ใน' + short, sum(c['pslug'] == cars[0]['pslug'] for c in portfolio.CARS))) + body[p1:]
+                body = body[:p0] + P.format(portfolio.intro(cars, 'ใน' + ' '.join([short] + near), 0 if near else sum(c['pslug'] == cars[0]['pslug'] for c in portfolio.CARS))) + body[p1:]
             else:
                 h2e = body.find('</h2>', a) + len('</h2>')
                 body = body[:h2e] + P.format(portfolio.intro(cars, '', sum(c['bslug'] == cars[0]['bslug'] for c in portfolio.CARS))) + body[h2e:]
