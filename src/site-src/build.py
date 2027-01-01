@@ -325,7 +325,7 @@ def json_ld(name, pre_html):
     vk = videos.own(path)
     if vk:   # คลิปที่อยู่บนหน้าจริง
         v, f = videos.REG[vk], DOMAIN + videos.src(vk)
-        g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': v['name'], 'description': v['p'], 'thumbnailUrl': [f + '.jpg'],
+        g.append({'@type': 'VideoObject', '@id': url + '#video', 'name': v['name'], 'description': v['p'], 'thumbnailUrl': ([f + '-wide.jpg'] if videos.wide(vk) else []) + [f + '.jpg'],
                   'uploadDate': v['date'] + 'T21:00:00+07:00', 'duration': f"PT{v['sec']}S", 'contentUrl': f + '.mp4', 'inLanguage': 'th',
                   'publisher': {'@id': DOMAIN + '/#org'}})
     qa = re.findall(r'<summary[^>]*>\s*<span>(.*?)</span>.*?</summary>\s*<p[^>]*>(.*?)</p>', pre_html or '', re.S)
@@ -508,7 +508,7 @@ def video_row(slug, page):
     k = videos.own(slug)
     if not k or videos.src(k) + '.mp4' not in page: return ''
     v, f = videos.REG[k], videos.src(k)
-    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}.jpg</video:thumbnail_loc><video:title>{html.escape(v["name"])}</video:title><video:description>{html.escape(v["p"])}</video:description>'
+    return (f'<video:video><video:thumbnail_loc>{DOMAIN}{f}{'-wide' if videos.wide(k) else ''}.jpg</video:thumbnail_loc><video:title>{html.escape(v["name"])}</video:title><video:description>{html.escape(v["p"])}</video:description>'
             f'<video:content_loc>{DOMAIN}{f}.mp4</video:content_loc><video:duration>{v["sec"]}</video:duration><video:publication_date>{v["date"]}T21:00:00+07:00</video:publication_date></video:video>')
 
 

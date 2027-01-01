@@ -10,6 +10,11 @@ def src(key):
     return '/video/' + REG[key].get('file', 'rub-sue-rot-' + key.replace('/', '-'))
 
 
+def wide(key):
+    """มีรูปแนวนอน 1280x720 ไหม (ทำด้วย src/tools/clip/thumb_wide.js) · Google ใช้รูปนี้โชว์ในผลค้น ปกแนวตั้งใช้บนหน้าเว็บเหมือนเดิม"""
+    return os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..') + src(key) + '-wide.jpg')
+
+
 def key_for(path, base):
     """คลิปที่หน้านี้ใช้: ของตัวเอง → ยี่ห้อแม่ → คลิปกลาง"""
     p = path.strip('/')
