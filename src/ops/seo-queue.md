@@ -17,7 +17,7 @@
 - หน้าแรกไม่บางกว่าหน้าจังหวัดที่ติด (ตัวอักษร ~4,900 vs โคราช ~4,200) และมีลิงก์ภายใน "รับซื้อรถมือสอง ถึงบ้าน" ทุกหน้าแล้ว → อย่าแก้หน้าแรกแก้เกม
 
 ## คิวขอ index Google (วันละ 3 หน้า · ที่เดียว ห้ามจดคิวไว้ที่อื่น)
-/chiang-mai/ → /phitsanulok/ → /prachuap/ → /porsche/ → /toyota/ → /honda/ → /benz/ → /bmw/ → /guide/sell-car-scams/ · ขอแล้วลบออกจากแถวนี้ (1 ม.ค. 13:4x ขอแล้วครบ 3: /guide/car-loan-paid-off-transfer/ /en/ /hyundai/)
+/porsche/ → /toyota/ → /honda/ → /benz/ → /bmw/ → /guide/sell-car-scams/ → /guide/sell-car-keep-plate-number/ · ขอแล้วลบออกจากแถวนี้ (2 ม.ค. 06:3x ขอแล้วครบ 3: /chiang-mai/ /phitsanulok/ /prachuap/ · 1 ม.ค. 13:4x ขอแล้วครบ 3: /guide/car-loan-paid-off-transfer/ /en/ /hyundai/)
 
 ## ทำแล้ว (10 บรรทัดล่าสุด · ที่เก่ากว่าอยู่ src/docs/claude/seo-done-archive.md)
 - 1 ม.ค. 17:22 /guide/sell-car-keep-plate-number/ เพิ่มตารางค่าธรรมเนียมป้ายขาวดำกับป้ายประมูลจากกรมการขนส่งทางบก แก้เรื่องพื้นที่ยื่น กับเรื่องรถติดไฟแนนซ์ (71f9b28 1e89b19) ไม่แตะ title/H1 · ยังไม่ได้ส่ง IndexNow หรือขอ index · วัดผล 15 ม.ค.
