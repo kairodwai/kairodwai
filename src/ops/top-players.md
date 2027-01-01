@@ -45,7 +45,9 @@
 
 ดูแล้ว 1 ม.ค. เช้า (WebFetch): ครูหนึ่งรถสวย เชียงใหม่ (หน้าขายรถ) · KRK Autotrade เชียงใหม่ (หน้าแรก แก้ล่าสุด ต.ค. 2565) · รับซื้อรถใกล้ฉัน หน้าเชียงใหม่ (พ.ค. 2569) · Kira Car FAQ รอบ 3 ไม่มีของใหม่ · viaBOVAG เนเธอร์แลนด์ (FAQ คนขาย 27 ข้อ) · autohero.com เนเธอร์แลนด์ (หน้าขายรถ สำเนา 31 ต.ค. 2569) · ผู้ตรวจ C อ่านเพิ่ม: justcar หน้าเชียงรายกับอยุธยา, thailovercars จันทบุรี, goodcarrodzing บุรีรัมย์, car2gold หน้าขายรถ, mgoodprice หน้าขั้นตอน ไม่เจอเรื่องที่ควรเติม · เปิดไม่ได้: siamautorent.com · ค้น carsbycash แล้วไม่ขึ้นเหมือนเดิม · โซเชียลเห็นแค่รายชื่อช่องของครูหนึ่งกับ KRK ไม่ได้เปิดดู
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (chobrod ข้าม อ่าน robots.txt ไม่ได้) · วนรอบ 2 ต่อจาก autohero (carsome justcar motorist ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 1 ม.ค. เที่ยง (WebFetch): boy2car.com ไทย (หน้าแรก FAQ 2 ข้อ) · cash24car.com ไทย (หน้าแรก) · one2one-car.com ไทย (หน้าแรก) · sthomecar.com ไทย (หน้าแรก แก้ล่าสุด ส.ค. 2568) · weelee.co.za แอฟริกาใต้ (บทความเอกสารคนขาย 2 หน้า สำเนา 12 พ.ย.) · webuycars.co.za รอบ 2 เห็นแต่เมนู · เปิดไม่ได้: autotrader.co.za (อ่าน robots.txt ไม่ได้) · ค้น carsbycash kkcarbuyer mgoodprice แล้วไม่ขึ้นเหมือนเดิม · โซเชียลเห็นแค่ลิงก์บนเว็บ ไม่ได้เปิดดู
+
+ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (chobrod ข้าม อ่าน robots.txt ไม่ได้) · วนรอบ 2 ต่อจาก autohero (carsome justcar motorist ดูแล้ว) · psbuyusedcar.com, vtabien.com ยังไม่เคยดู (ค้นเจอ 1 ม.ค. เที่ยง) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -322,3 +324,13 @@
 | ขายแทนเจ้าของ ต้องมีใบมอบอำนาจ | viaBOVAG | /documents/ กับ /guide/sell-car-not-in-my-name/ | ทำแล้ว | https://www.viabovag.nl/veelgestelde-vragen/online-autoverkoopservice |
 | คิดค่าบริการขาย 150 ยูโร ไปรับรถอีก 250 | viaBOVAG | ไม่มีค่านายหน้า ไม่มีค่าเดินทาง | ทำแล้ว เราดีกว่า | https://www.viabovag.nl/veelgestelde-vragen/online-autoverkoopservice |
 | รูปคลิปแนวนอนให้อ่านออกใน Google | 25 Grams (Mos Hub) | มีแต่ปกแนวตั้ง | ✅ ทำแล้ว 1 ม.ค. (99b3a09) 4 คลิป | https://claude.ai/artifact/QQkR2qWREuQieFG4V4t7M2 |
+| ได้ราคาจากที่อื่นแล้วไม่พอใจ เอามาให้เพิ่มได้ถ้าทำได้ | boy2car | ไม่มี | ไม่เหมาะจะเขียนเอง: เป็นคำสัญญาเรื่องราคา ต้องให้มอสตัดสินใจก่อน ไม่ตั้งเป็นคำถามใหม่ เพราะเรื่องยืนราคาค้างถามอยู่แล้ว | https://boy2car.com/ |
+| รถกำลังจะโดนยึด ขายได้ไหม | boy2car | /finance/ ยังไม่มี | รอวัดผล: อยู่ใน seo-queue ข้อ 7 ทำหลัง 9 ม.ค. | https://boy2car.com/ |
+| ประเมินและไปดูรถไม่มีค่าใช้จ่าย จ่ายทันทีเมื่อตกลงราคา | boy2car, one2one-car, sthomecar | มีทุกหน้า | ทำแล้ว | https://boy2car.com/ |
+| ไถ่ถอนรถที่ติดจำนำ | cash24car | ไม่มี | รอมอส: เรื่องเดิม (จำนำเล่ม) | https://www.cash24car.com/ |
+| บอกว่าช่วยแก้เรื่องแบล็กลิสต์ได้ | cash24car | ไม่มี | ไม่เหมาะ: เป็นคำสัญญาที่เราทำให้ไม่ได้ | https://www.cash24car.com/ |
+| รีวิว 8 รูปที่ข้อความเหมือนกันหมด | cash24car | 13 รีวิวจริงบนเพจ | ไม่เหมาะ: รีวิวต้องเป็นของจริง | https://www.cash24car.com/ |
+| 3 ขั้น นัดประเมิน ไปดูรถ รับเงิน + หน้าแยกยี่ห้อ | one2one-car | มีทั้งสองอย่าง | ทำแล้ว | https://www.one2one-car.com/ |
+| ตอบกลับภายใน 5–10 นาที | sthomecar | 5 นาที ในเวลา 8:00–20:00 | ทำแล้ว | https://sthomecar.com/ |
+| ให้ดาวน์โหลดเอกสารขายรถ | sthomecar (มีเมนู ไม่ได้เปิดไฟล์ดู) | ทีมเตรียมเอกสารโอนมาให้เซ็นที่บ้าน | ไม่เหมาะ: คนขายไม่ต้องหาแบบฟอร์มเอง | https://sthomecar.com/ |
+| ใช้หลักฐานบัญชีธนาคารของเจ้าของรถ | weelee | /documents/ บอกว่าโอนเข้าบัญชีชื่อเจ้าของรถเท่านั้น | ทำแล้ว | https://weelee.co.za/blog/what-documents-do-i-need-to-sell-my-car-your-simple-weelee-guide/ |
