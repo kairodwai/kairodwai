@@ -47,7 +47,9 @@
 
 ดูแล้ว 1 ม.ค. เที่ยง (WebFetch): boy2car.com ไทย (หน้าแรก FAQ 2 ข้อ) · cash24car.com ไทย (หน้าแรก) · one2one-car.com ไทย (หน้าแรก) · sthomecar.com ไทย (หน้าแรก แก้ล่าสุด ส.ค. 2568) · weelee.co.za แอฟริกาใต้ (บทความเอกสารคนขาย 2 หน้า สำเนา 12 พ.ย.) · webuycars.co.za รอบ 2 เห็นแต่เมนู · เปิดไม่ได้: autotrader.co.za (อ่าน robots.txt ไม่ได้) · ค้น carsbycash kkcarbuyer mgoodprice แล้วไม่ขึ้นเหมือนเดิม · โซเชียลเห็นแค่ลิงก์บนเว็บ ไม่ได้เปิดดู
 
-ถัดไปตามลำดับ: carsbycash, kkcarbuyer, mgoodprice (chobrod ข้าม อ่าน robots.txt ไม่ได้) · วนรอบ 2 ต่อจาก autohero (carsome justcar motorist ดูแล้ว) · psbuyusedcar.com, vtabien.com ยังไม่เคยดู (ค้นเจอ 1 ม.ค. เที่ยง) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 1 ม.ค. 14:24 (WebFetch): carsbycash.com ไทย (หน้าแรก เกี่ยวกับเรา 5 ขั้นขายรถ · เนื้อหาเก่าปี 2563–2564 · ค้นขึ้นแล้วเมื่อใช้โหมดค้นละเอียด) · cashcareasy.com ไทย (3 บทความคนขาย 17 เม.ย. 2569) · talata.co.th ไทย (ขายรถติดไฟแนนซ์ แก้ 22 ธ.ค. 2569) · kitsadagoodcar.com ไทย (ขายรถติดไฟแนนซ์ให้เต็นท์ 12 ม.ค. 2569) · ธปท. หน้าข่าว 4 ธ.ค. 2568 กับหนังสือเวียน 12 ต.ค. 2569 · ค้น kkcarbuyer psbuyusedcar vtabien แล้วไม่ขึ้น (mgoodprice ค้นรวมกับ carsbycash ก็ไม่ขึ้น) · ไม่ได้ดูโซเชียล
+
+ถัดไปตามลำดับ: kkcarbuyer, mgoodprice, psbuyusedcar.com, vtabien.com (ค้นไม่ขึ้น ลองใหม่ด้วยโหมดค้นละเอียดทีละเจ้า ไม่ได้อีกให้รอเบราว์เซอร์ · chobrod ข้าม อ่าน robots.txt ไม่ได้) · talata.co.th ยังมีบทความคนขายที่ไม่ได้เปิด: how-to-sell-used-car, car-sale-contract, estimate-used-car-price · วนรอบ 2 ต่อจาก autohero (carsome justcar motorist ดูแล้ว) · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -334,3 +336,13 @@
 | ตอบกลับภายใน 5–10 นาที | sthomecar | 5 นาที ในเวลา 8:00–20:00 | ทำแล้ว | https://sthomecar.com/ |
 | ให้ดาวน์โหลดเอกสารขายรถ | sthomecar (มีเมนู ไม่ได้เปิดไฟล์ดู) | ทีมเตรียมเอกสารโอนมาให้เซ็นที่บ้าน | ไม่เหมาะ: คนขายไม่ต้องหาแบบฟอร์มเอง | https://sthomecar.com/ |
 | ใช้หลักฐานบัญชีธนาคารของเจ้าของรถ | weelee | /documents/ บอกว่าโอนเข้าบัญชีชื่อเจ้าของรถเท่านั้น | ทำแล้ว | https://weelee.co.za/blog/what-documents-do-i-need-to-sell-my-car-your-simple-weelee-guide/ |
+| ปิดไฟแนนซ์แล้วได้ส่วนลดดอกเบี้ย คืนส่วนนั้นให้ลูกค้า | carsbycash | /finance/ คิดจากราคารถลบยอดปิด ซึ่งยอดปิดหักส่วนลดแล้ว มีตาราง 60/70/ทั้งหมด | ทำแล้ว | https://carsbycash.com/ |
+| ให้คนขายตั้งราคาที่อยากได้มาก่อน | carsbycash | ทีมดูรูปแล้วเสนอราคาเอง | ไม่เหมาะ: คนขายไม่รู้ราคาอยู่แล้วถึงมาถาม เพิ่มช่องกรอกทำให้ฟอร์มยาวขึ้น | https://carsbycash.com/5-steps-sell-used-cars-in-bangkok/ |
+| รถไมล์เกินแสนหรือเกิน 5 ปี ขายได้ไหม (เขาแนะให้ขายก่อน 100,000 กม.) | carsbycash | บอกเกณฑ์ปี 2016 ขึ้นไป ไมล์ไม่เกิน 150,000 กม. ในหน้าแรก /check-price/ และหน้ายี่ห้อ | ทำแล้ว | https://carsbycash.com/ |
+| ขอสเตตเมนต์ 6 เดือนกับหนังสือรับรองเงินเดือนจากคนขาย | carsbycash | /documents/ ไม่ขอ | ไม่เหมาะ: เป็นเอกสารกู้ซื้อรถ ไม่ใช่ของคนขาย | https://carsbycash.com/ |
+| เก็บราคาจาก 3–5 แหล่งก่อนขาย ล้างรถ รวมประวัติศูนย์ | cashcareasy | /check-price/ มีวิธีเทียบราคาและเรื่องอะไรควรทำเอง | ทำแล้ว | https://cashcareasy.com/check-used-car-market-price-2026/ · https://cashcareasy.com/how-to-increase-car-value-before-selling/ |
+| รับทุกสภาพ ไม่จำกัดปี ไม่จำกัดไมล์ | cashcareasy | มีเกณฑ์รับซื้อชัด | ไม่เหมาะ: ไม่ใช่รถที่เรารับ | https://cashcareasy.com/used-car-buying-any-condition-free-valuation/ |
+| ยอดปิดสูงกว่าราคารถ คนขายจ่ายส่วนที่ขาด | talata, kitsadagoodcar | /finance/ กับ 7 หน้าจังหวัด | ทำแล้ว · หน้าที่เหลืออยู่ใน seo-queue ข้อ 10 | https://talata.co.th/th/articles/sell-financed-car · https://www.kitsadagoodcar.com/news/%E0%B8%82%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%96%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%9F%E0%B9%81%E0%B8%99%E0%B8%99%E0%B8%8B%E0%B9%8C%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%95%E0%B9%87%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B8%A3%E0%B8%96-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1-%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9B%E0%B8%B5-2026/ |
+| ค่าเปลี่ยนสัญญาเช่าซื้อไม่เกิน 2,500 บาท (เขาอ้างเกณฑ์ ธปท. เริ่ม 1 มิ.ย. 2569) | talata | /finance/ บอกแค่มีค่าธรรมเนียมตามที่ไฟแนนซ์กำหนด | ไม่เหมาะจะเพิ่ม: เป็นเรื่องคนขายดาวน์ ไม่ใช่คนขายให้เรา · เลข 2,500 เจอในหนังสือเวียน ธปท. 12 ต.ค. 2569 แต่ฉบับนั้นใช้กับสถาบันการเงินเฉพาะกิจเท่านั้น | https://talata.co.th/th/articles/sell-financed-car · https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690214.pdf |
+| เกณฑ์ ธปท. เริ่ม 1 มิ.ย. 2569 แต่ /finance/ เขียน 3 ธ.ค. 2568 เราผิดไหม | เจอตอนเทียบกับ talata | /finance/ พูดเฉพาะเรื่องส่วนลดปิดก่อนกำหนด | ไม่ต้องแก้: ธปท. บอกว่าเพดานดอกเบี้ย ดอกเบี้ยผิดนัด และส่วนลดปิดก่อนกำหนด มีผลทันทีตั้งแต่ลงราชกิจจา ข้ออื่นถึงเริ่ม 1 มิ.ย. 2569 | https://www.bot.or.th/th/news-and-media/news/news-20251204.html |
+| ภาษีขาดเกิน 3 ปี ทะเบียนระงับ ต้องคืนป้ายภายใน 60 วัน | talata | ยังไม่มีหน้าเรื่องนี้ | รอโควตาหน้าใหม่ (แถวรถจอดนาน เรื่องเดิม) | https://talata.co.th/th/articles/sell-financed-car |
