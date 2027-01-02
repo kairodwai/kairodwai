@@ -104,7 +104,8 @@ def models(key):
     return sorted(out, key=lambda x: x[0].lower())
 
 
-GREEN = re.compile(r'e:HEV|\bHEV\b|Hybrid|PHEV|\bEV\b|Electric|electric|e-POWER|e-Power|\d{3} ?e\b|\be\b|^EQ|^i\d|^iX|Taycan|Leaf|Ioniq|e:N|bZ|6e$|S5 EV|Cyberster|^IM\d')
+GREEN = re.compile(r'e:HEV|\bHEV\b|Hybrid|PHEV|\bEV\b|Electric|electric|e-POWER|e-Power|\d{3} ?e\b|\be\b|^EQ|^i\d|^iX|Taycan|Leaf|Ioniq|e:N|bZ|6e$|S5 EV|Cyberster|^IM\d'
+                   r'|\d{3}h\b|^LBX$|xDrive\d\de\b|\d{3}Le\b|^XM$|^MG4|^EP$|^Maxus [79]$|\d{3} de\b')   # 2 ม.ค. 70: เดิมตก Lexus h, BMW X3 X5 XM, MG4 Urban, Maxus, GLE 300 de
 
 
 DIESEL = re.compile(r'\bXD|\b\d{3}d\b|\b\d{3} d\b|[A-Z] \d{3} d\b|Diesel|diesel|CRDi|dCi|\b2\.2 ?D\b|VGS')
@@ -116,7 +117,7 @@ def facts(key):   # ข้อมูลเฉพาะยี่ห้อ ดึ�
     for m, trims in cars.items():
         ys = [y for v in trims.values() for y in v]
         g = sorted({t for t in trims if t and GREEN.search(t)})
-        if GREEN.search(m): green.append(m)
+        if key == 'BYD' or GREEN.search(m): green.append(m)   # BYD ทุกรุ่นชาร์จไฟได้ เดิมหน้าโชว์แค่ e6
         elif g: green.append(f'{m} ({", ".join(g[:3])}{" ฯลฯ" if len(g) > 3 else ""})')
         dz = sorted({t for t in trims if t and DIESEL.search(t)})
         if dz: diesel.append(f'{m} ({", ".join(dz[:2])}{" ฯลฯ" if len(dz) > 2 else ""})')
