@@ -21,6 +21,13 @@ rows = []
 for q, v in now['queries'].items():
     last = q.split()[-1]; g = 'จังหวัด' if last in PROV else 'ยี่ห้อ' if last.isascii() else 'คำใหญ่'
     rows.append({'kw': q, 'short': last if g != 'คำใหญ่' else q, 'group': g, 'rank': rank(v['organic']), 'prev': rank(prev[q]['organic']) if q in prev else None, 'leader': who(v['organic'][0]) if v['organic'] else '', 'date': now['date']})
+# อันดับรอบใหม่ที่เก็บแค่ของเรา (rank-*.json) ทับอันดับ ถ้าใหม่กว่า serp · คำที่ไม่ได้เช็กรอบนั้นคงวันเดิม
+rk = sorted(glob.glob(R + '/src/ops/competitors/rank-*.json'))
+if rk:
+    k = json.load(open(rk[-1]))
+    if k['date'] > now['date']:
+        for r in rows:
+            if r['kw'] in k['ranks']: r['prev'], r['rank'], r['date'] = r['rank'], k['ranks'][r['kw']] or None, k['date']
 rows.sort(key=lambda r: (r['rank'] or 99, r['short']))
 sc = {}
 for v in now['queries'].values():
