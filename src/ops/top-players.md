@@ -61,7 +61,9 @@
 
 ดูแล้ว 2 ม.ค. 17:22 (WebFetch): spinny.com อินเดีย รอบ 2 (FAQ 27 ข้อ) · guazi.com จีน รอบ 2 (ขั้นตอนขาย 17 ส.ค. 2569 + ข่าวคนขายโดนโอนช้า 24 ส.ค. 2569) · kavak.com เม็กซิโก รอบ 2 (หน้า FAQ เปิดได้แล้ว เห็นแค่คำถาม 16 ข้อ ไม่เห็นคำตอบ + บทความเดินเรื่องเอกสาร) · carvana.com รอบ 2 (รายชื่อคำถามคนขาย 26 ข้อ เปิดหน้าย่อย 4 หน้า ไม่มีคำตอบให้อ่าน) · siamcar ใน LINE TODAY (ขายรถติดไฟแนนซ์ 28 ก.ค. 2567) · ไม่ได้ดูโซเชียล
 
-ถัดไปตามลำดับ: วนรอบ 2 ต่อที่ carro.sg กับคำตอบใน FAQ ของ carvana และ kavak (ต้องใช้เบราว์เซอร์) spinny guazi ดูแล้ว · ต่อที่ carvago carsales.com.au carbar · pp2car.com หน้าแรก ค้นไม่ขึ้น ต้องใช้เบราว์เซอร์ · chobrod ข้าม อ่าน robots.txt ไม่ได้ · FAQ ของ webuycars.co.za ต้องใช้เบราว์เซอร์
+ดูแล้ว 2 ม.ค. 20:29 (WebFetch): carsales.com.au รอบ 2 (หน้าช่วยเหลือ Instant Offer สำเนาวันนี้) · carbar.com.au รอบ 2 (หน้าขายรถ FAQ 5 ข้อ) · cars4us.com.au (หลังตกลงขาย 9 ส.ค. 2569) · cars24 อินเดีย (สิ่งที่คนขายเข้าใจผิด 27 ม.ค. 2569) · cardekho.com อินเดีย (FAQ คนขาย 28 ข้อ เปิดได้แล้ว) · carsa.co.uk (มีแต่เรื่องคนซื้อกับรถแลก ไม่เห็นคำตอบ) · checkraka (โอนรถ อ่านซ้ำ) · motorexpo (ปี 2560 เรื่องคนซื้อ) · autospinn (ผู้ค้ำประกันรถ 10 ก.ย. 2568) · ลีสซิ่งกสิกรไทย (ปิดบัญชีและโอนทะเบียน) · เปิดไม่ได้: carvago.com/sell (ขออนุญาตแล้วไม่มีคนกด), ttb กับ krungsriauto · ไม่ได้ดูโซเชียล
+
+ถัดไปตามลำดับ: วนรอบ 2 ต่อที่ CarGurus webuyanycar Roddonjai · ต้องใช้เบราว์เซอร์: carro.sg, carvago, คำตอบใน FAQ ของ carvana kavak webuycars.co.za, pp2car.com หน้าแรก · chobrod ข้าม อ่าน robots.txt ไม่ได้
 
 ## ตาราง
 | เขาทำอะไร | ใคร | เรามีไหม | คำตอบ | หลักฐาน |
@@ -413,3 +415,11 @@
 | ระหว่างขาย ต้องจ่ายค่างวดต่อไหม | carvana (เห็นแค่คำถาม) | มีแค่เตือนเรื่องหักบัญชีซ้ำหลังปิดยอด | ทำเลยหลัง 9 ม.ค. ใน /finance/ (ล็อกรอวัดผล) พร้อมแถว "ผ่อนไม่ถึงปี" | https://www.carvana.com/help/sell-or-trade/should-i-continue-to-make-payments-on-my-loan-selling-my-car/ |
 | ขายแล้วแต่ยังขาดเอกสารหนึ่งใบ | kavak (เห็นแค่คำถาม) | /documents/ มีเอกสารแยกตามกรณี | ทำแล้ว · ส่วนจ่ายบางส่วนก่อน ตอบไปแล้วว่าไม่เหมาะ | https://www.kavak.com/mx/preguntas-frecuentes/vender-un-auto |
 | อยู่วันตรวจไหม เจ้าของต้องอยู่วันรับรถ | spinny | /documents/ มีเรื่องมอบอำนาจ | ไม่แก้: เรื่องเดียวกับแถว cars24 ยังไม่มีกฎจากทีมให้อ้าง | https://www.spinny.com/sell-used-car/?article=NavBar |
+| รถยังผ่อนและมีคนค้ำ ขายแล้วผู้ค้ำพ้นไหม ต้องเซ็นไหม | ไม่มีเจ้าไหนตอบ เจอตอนไล่เรื่องคนขายรถติดไฟแนนซ์ (autospinn พูดแค่เรื่องค้างงวด) | ไม่มีคำว่าผู้ค้ำในหน้าคนขายหลักและบทความ | ทำเลยหลัง 9 ม.ค. ใน /finance/ (ล็อกรอวัดผล) · ที่ยืนยันแล้ว: ป.พ.พ. 698 ผู้ค้ำหลุดพ้นเมื่อหนี้ระงับ คือปิดยอดครบ ไม่ใช่แค่ส่งรถให้คนอื่นผ่อนต่อ · หน้าปิดบัญชีของลีสซิ่งกสิกรไทยบอกให้ผู้เช่าซื้อเซ็น ไม่พูดถึงผู้ค้ำ ห้ามสรุปว่าทุกไฟแนนซ์ไม่ต้องใช้ผู้ค้ำ ให้เขียนว่าถามไฟแนนซ์ตอนขอยอดปิด | https://www.thailawonline.com/th/thai-civil-code/section-698/ · https://www.kasikornleasing.com/th/services/Pages/transfercar-closeaccount.aspx |
+| ถอดบัตรทางด่วน แจ้งประกัน เช็กของใต้เบาะ ถ่ายเลขไมล์วันส่งรถ | cars4us, carbar | /guide/sell-car-insurance/ มีบัตรทางด่วน ประกัน ของในรถ | ทำแล้ว · ไม่เพิ่มเรื่องถ่ายเลขไมล์ เพิ่งแก้หน้านี้วันนี้ 17:25 | https://www.cars4us.com.au/news/what-happens-after-you-accept-an-offer-for-your-car |
+| รอเงินเข้าจริงก่อนส่งรถ สลิปไม่ใช่หลักฐาน | cars4us | /guide/sell-car-scams/ | ทำแล้ว | https://www.cars4us.com.au/news/what-happens-after-you-accept-an-offer-for-your-car |
+| ราคาออนไลน์ไม่ใช่ราคาสุดท้าย ตรวจรถเพื่อเทียบกับที่แจ้ง | cars24, carsales, carbar | FAQ ใน /check-price/ | ทำแล้ว | https://autonauts.cars24.com/blog/car-selling-process |
+| ตกลงแล้วเปลี่ยนใจได้จนกว่าจะเซ็น | carsales | FAQ ใน /check-price/ และ /about/ | ทำแล้ว | https://help.carsales.com.au/hc/en-gb/articles/360020475032-How-does-carsales-Instant-Offer-work |
+| ให้คนขับรถหรือคนในบ้านอยู่แทนวันตรวจ | cardekho | /documents/ มีเรื่องมอบอำนาจ | ไม่แก้: เรื่องเดียวกับแถว cars24 กับ peddle ยังไม่มีกฎจากทีมให้อ้าง | https://www.cardekho.com/sell-used-car/faqs |
+| หักเงินประกันเมื่อเอกสารขาด ปรับเมื่อคนขายช้า | cardekho | ไม่มี | ไม่เหมาะ: เราไม่มีกฎนี้ | https://www.cardekho.com/sell-used-car/faqs |
+| ขายไปแล้วรถมีปัญหา คนขายต้องรับผิดไหม | คำถามใน legardy | /guide/sell-crashed-car/ อ้าง ป.พ.พ. 472–474 | ทำแล้ว | https://legardy.com/free-qna/68867 |
